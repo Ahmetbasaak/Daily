@@ -11,13 +11,18 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install googlenewsdecoder || true
       - run: python test_build.py
-      - run: python build.py
+      - name: Build
+        run: python build.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Commit
         run: |
           git config user.name "gundem-bot"
