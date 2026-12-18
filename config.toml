@@ -9,7 +9,7 @@ summary_sentences = 2    # yapay zekâ yokken özet cümle sayısı
 # Modeller sırayla denenir: biri yoksa ya da günlük limiti dolduysa sıradakine geçilir.
 [ai]
 models = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash"]
-pause = 4                # istekler arası bekleme (sn), dakikalık limiti aşmamak için
+pause = 13                # istekler arası bekleme (sn), dakikalık limiti aşmamak için
 
 # keywords: doluysa haber başlık/özetinde bu kelimelerden biri geçmeli.
 # Feed bazında filter = false yazarsan o kaynak filtrelenmez.
