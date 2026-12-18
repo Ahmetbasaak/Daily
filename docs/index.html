@@ -128,6 +128,9 @@ section h2 small{font:500 13px var(--font);color:var(--mute);letter-spacing:0}
 .hero.noimg::before{content:attr(data-name);position:absolute;right:-8px;top:-6px;font:800 clamp(64px,16vw,120px)/1 var(--font);opacity:.1;letter-spacing:-.05em;pointer-events:none}
 
 .sk{height:128px;border-radius:24px;background:linear-gradient(100deg,var(--glass) 30%,var(--glass2) 50%,var(--glass) 70%);background-size:300% 100%;border:1px solid var(--edge)}
+.notice{margin-top:22px;padding:14px 16px;border-radius:16px;font-size:14px;line-height:1.5}
+.notice b{display:block;margin-bottom:2px}
+.notice span{color:var(--mute);word-break:break-word}
 .empty{padding:64px 0;color:var(--mute)}
 .empty b{display:block;color:var(--ink);font:800 24px var(--font);margin-bottom:6px}
 footer{padding:44px 0 60px;color:var(--mute);font-size:13px;max-width:640px}
@@ -226,7 +229,7 @@ function card(s, t, hero, idx) {
   if (summary) body.append(el("p", { className: "sum", textContent: summary }));
   else (s.alts || []).forEach(a => body.append(el("p", { className: "sum", textContent: a })));
   if ((s.points || []).length) body.append(el("ul", { className: "pts" }, ...s.points.map(p => el("li", { textContent: p }))));
-  if (s.thin) body.append(el("p", { className: "note", textContent: "Haber sayfasının metni alınamadı, bu özet büyük ölçüde manşetlere dayanıyor. Ayrıntı için kaynaklara bak." }));
+  if (s.thin) body.append(el("p", { className: "note", textContent: "Haber sayfasının metni alınamadı, bu özet kaynakların manşet ve kısa açıklamalarından derlendi. Ayrıntı için kaynaklara bak." }));
   const srcs = el("div", { className: "srcs" });
   s.sources.slice(0, 12).forEach(x => srcs.append(el("a", { href: safe(x.url), target: "_blank", rel: "noopener noreferrer", textContent: x.name })));
   body.append(srcs);
@@ -272,6 +275,11 @@ function render() {
     main.append(el("div", { className: "empty" }, el("b", { textContent: "Henüz özet yok" }), "GitHub'da Actions sekmesinden “Günlük özet” akışını elle çalıştır. Sonraki özetler her sabah kendiliğinden gelir."));
     return;
   }
+  const dg = data.diag;
+  if (dg && dg.ai !== "ok") {
+    const why = dg.ai === "off" ? "Gemini anahtarı tanımlı olmadığı için özetler basit yöntemle hazırlandı." : (dg.ai === "partial" ? "Bazı özetler yapay zekâ olmadan hazırlandı." : "Yapay zekâ özetleri bugün kullanılamadı, basit yöntem kullanıldı.");
+    main.append(el("div", { className: "notice glass" }, el("b", { textContent: why }), el("span", { textContent: (dg.notes || []).join(" | ") })));
+  }
   const live = data.topics.filter(t => t.stories.length);
   const all = [{ id: "all", name: "Tümü" }, ...live];
   if (!all.some(t => t.id === tab)) tab = "all";
@@ -300,7 +308,7 @@ async function load(d) {
   $("#days").value = d;
   $("#prev").disabled = i >= dates.length - 1;
   $("#next").disabled = i <= 0;
-  $("#meta").textContent = data ? hm.format(new Date(data.generated)) + "'de hazırlandı, " + data.topics.reduce((n, t) => n + t.stories.length, 0) + " haber" : "";
+  $("#meta").textContent = data ? hm.format(new Date(data.generated)) + "'de hazırlandı, " + data.topics.reduce((n, t) => n + t.stories.length, 0) + " haber" + (data.diag && data.diag.texts ? ", sayfa metni okunan: " + data.diag.texts : "") : "";
   const blobs = [...document.querySelectorAll("#bg i")];
   (data ? data.topics : []).slice(0, 3).forEach((t, k) => blobs[k].style.setProperty("--c", t.color));
   render();

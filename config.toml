@@ -21,6 +21,12 @@ color = "#c4284f"
 keywords = ["trabzonspor", "bordo-mavi", "bordo mavi"]
 feeds = [
   {name = "Google Haberler", url = "https://news.google.com/rss/search?q=Trabzonspor+when:1d&hl=tr&gl=TR&ceid=TR:tr", filter = false},
+  {name = "Bing Haber", url = "https://www.bing.com/news/search?q=Trabzonspor&format=rss&setmkt=tr-TR&setlang=tr", filter = false},
+  {name = "Habertürk", url = "https://www.haberturk.com/rss/spor.xml"},
+  {name = "Milliyet", url = "https://www.milliyet.com.tr/rss/rssnew/sporrss.xml"},
+  {name = "Sözcü", url = "https://www.sozcu.com.tr/feeds-rss-category-spor"},
+  {name = "Fanatik", url = "https://www.fanatik.com.tr/rss/anasayfa"},
+  {name = "A Spor", url = "https://www.aspor.com.tr/rss/anasayfa.xml"},
   {name = "NTV", url = "https://www.ntv.com.tr/spor.rss"},
   {name = "TRT Haber", url = "https://www.trthaber.com/spor_articles.rss"},
   {name = "Hürriyet", url = "https://www.hurriyet.com.tr/rss/spor"},

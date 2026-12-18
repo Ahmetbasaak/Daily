@@ -87,6 +87,17 @@ def test_ai_cluster(monkeypatch=None):
         build.gemini = orig
 
 
+def test_bing_and_junk():
+    x = """<rss xmlns:News="https://www.bing.com/news/search?q=x"><channel><item><title>Haber</title>
+<link>http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;url=https%3a%2f%2fwww.sabah.com.tr%2fspor%2fhaber-1&amp;c=1</link>
+<description>Açıklama metni burada yer alıyor ve yeterince uzun bir cümle.</description><News:Source>Sabah</News:Source><News:Image>http://img/x.jpg</News:Image>
+<pubDate>Fri, 18 Dec 2026 05:00:00 GMT</pubDate></item></channel></rss>""".encode()
+    i = build.parse_feed(x, dict(name="Bing", url="https://www.bing.com/news/search?q=x&format=rss"), NOW)[0]
+    assert i["link"] == "https://www.sabah.com.tr/spor/haber-1" and i["src"] == "Sabah" and i["img"] == "https://img/x.jpg"
+    s = build.summarize(["Enes Sansar 18 Aralık 2026 Güncelleme : 18 Aralık 2026 Fotoğraf : Enes Sansar. Trabzonspor sahasında Galatasaray'ı 80-78 mağlup etti."], "Başlık", 2)
+    assert "Fotoğraf" not in s and "mağlup" in s
+
+
 def test_summary():
     t1 = "Merkez Bankası politika faizini yüzde 38'de sabit tuttu. Karar piyasalarda olumlu karşılandı. Dolar kuru günü düşüşle tamamladı."
     t2 = "Merkez Bankası politika faizini sabit tuttu. Ekonomistler kararın beklentiye uygun olduğunu söyledi."

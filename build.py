@@ -19,6 +19,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from urllib.parse import parse_qs, unquote, urlparse
 
 TR = timezone(timedelta(hours=3))  # Türkiye sabit UTC+3
 UA = "Mozilla/5.0 (compatible; gundem-bot/1.0)"
@@ -27,6 +28,7 @@ KEEP_DAYS = 90
 MAX_ITEMS = 150  # konu başına işlenecek en yeni haber sayısı
 MERGE_SCORE = 4.5  # yedek yöntem: ortak (nadir) kelimelerin toplam ağırlığı bunu geçerse aynı olay
 IMG_EXT = re.compile(r"\.(jpe?g|png|webp|avif)(\?|$)", re.I)
+JUNK = re.compile(r"Fotoğraf\s*:|Foto\s*:|Güncelleme\s*:|Giriş Tarihi|Haberin devamı|©", re.I)  # özet olmayan künye metinleri
 BOILER = re.compile(r"tüm hakları|çerez|cookie|abone ol|bülten|reklam|©|haberi paylaş|yorum yap|kvkk|gizlilik", re.I)
 
 
@@ -79,6 +81,8 @@ def find_img(e, raw):
     for c in e.iter():
         u, typ = c.get("url"), c.get("type") or ""
         n = local(c.tag)
+        if n == "Image" and (c.text or "").startswith("http"):
+            return https(c.text)
         if u and (n == "thumbnail" or (n in ("content", "enclosure") and (typ.startswith("image") or IMG_EXT.search(u)))):
             return https(u)
     m = re.search(r"<img[^>]+src=[\"']([^\"']+)", html.unescape(raw))
@@ -95,6 +99,9 @@ def parse_feed(data, feed, now):
         if gnews and " - " in title:  # "Başlık - Kaynak"
             title, src = title.rsplit(" - ", 1)
         link = text(e, "link").strip()
+        if "bing.com/news/apiclick" in link:  # gerçek adres url= parametresinde
+            link = unquote(parse_qs(urlparse(link).query).get("url", [link])[0])
+            src = clean(text(e, "Source")) or src
         if not link:
             link = next((c.get("href") for c in e if local(c.tag) == "link" and c.get("href")), "")
         raw = "" if gnews else text(e, "encoded", "content", "description", "summary")
@@ -138,7 +145,7 @@ def summarize(texts, title, n=2, maxlen=320):
     for t in texts:
         for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9\"“‘'])", t):
             s = s.strip()
-            if len(s) >= 30 and s not in sents:
+            if len(s) >= 30 and s not in sents and not JUNK.search(s):
                 sents.append(s)
     tk = stems(title)
     fresh = [s for s in sents if len(stems(s) & tk) / max(len(stems(s)), 1) < 0.8]
@@ -205,12 +212,16 @@ def resolve(url):
     """Google Haberler yönlendirme bağlantısını gerçek haber adresine çevir (kütüphane varsa)."""
     if "news.google.com" not in url:
         return url
+    STATS["g_total"] += 1
     try:
         from googlenewsdecoder import gnewsdecoder
         r = gnewsdecoder(url, interval=1)
-        return r["decoded_url"] if r.get("status") else ""
+        if r.get("status") and r.get("decoded_url"):
+            STATS["g_ok"] += 1
+            return r["decoded_url"]
     except Exception:
-        return ""
+        pass
+    return ""
 
 
 def gather(its):
@@ -235,7 +246,10 @@ def gather(its):
 
 # ---------- Gemini ----------
 
+STATS = Counter()  # çalışma özeti: Google bağlantı çözme, metin alınan haber vb.
+NOTES = []  # kullanıcıya gösterilecek kısa tanı notları
 _last_call = [0.0]
+_disc = []  # keşfedilen model adları (bir kez doldurulur)
 _dead = set()  # bu çalıştırmada 404/429 veren modeller tekrar denenmez
 
 
@@ -248,15 +262,57 @@ def parse_json(s):
         return json.loads(s[i:j + 1]) if 0 <= i < j else None
 
 
+def note(msg):
+    print("WARN " + msg, file=sys.stderr)
+    if msg not in NOTES and len(NOTES) < 6:
+        NOTES.append(msg)
+
+
+def discover(key):
+    """Anahtarın kullanabildiği Flash modellerini listele (ayarlı adlar çalışmazsa yedek)."""
+    if not _disc:
+        try:
+            req = urllib.request.Request(f"{GEMINI}/models?pageSize=200", headers={"x-goog-api-key": key})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                found = []
+                for m in json.load(r).get("models", []):
+                    n = m.get("name", "").split("/")[-1]
+                    mm = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-flash(-lite)?(-preview)?", n)
+                    if mm and "generateContent" in m.get("supportedGenerationMethods", []):
+                        found.append((bool(mm.group(2)), bool(mm.group(3)), -float(mm.group(1)), n))
+                _disc.extend(n for *_, n in sorted(found)[:4])
+        except Exception as ex:
+            note(f"gemini model listesi alınamadı: {type(ex).__name__}")
+        _disc.append("")  # tekrar denememek için işaret
+    return [n for n in _disc if n]
+
+
 def gemini(prompt, cfg):
     """Modelleri sırayla dene; ilk geçerli JSON yanıtı döndür. Anahtar yoksa ya da hepsi başarısız olursa None."""
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         return None
     ai = cfg.get("ai", {})
-    for model in ai.get("models", ["gemini-3.5-flash-lite"]):
+    tried = set()
+    for model in [*ai.get("models", ["gemini-3.5-flash-lite"]), None]:
+        if model is None:  # ayarlı modellerin hepsi başarısız: anahtarın gerçekten kullanabildiği modelleri dene
+            todo = [m for m in discover(key) if m not in tried and m not in _dead]
+            if not todo:
+                break
+            models = todo
+        else:
+            models = [model]
+        out = _try_models(models, prompt, ai, key, tried)
+        if out is not None:
+            return out
+    return None
+
+
+def _try_models(models, prompt, ai, key, tried):
+    for model in models:
         if model in _dead:
             continue
+        tried.add(model)
         for json_mode in (True, False):
             gen = {"temperature": 0.2, "maxOutputTokens": 8192}
             if json_mode:
@@ -272,18 +328,22 @@ def gemini(prompt, cfg):
                 out = parse_json("".join(p.get("text", "") for p in parts if not p.get("thought")))
                 if out is not None:
                     return out
-                print(f"WARN gemini {model}: yanıt JSON değil", file=sys.stderr)
+                note(f"gemini {model}: yanıt JSON değil")
                 break
             except urllib.error.HTTPError as e:
                 _last_call[0] = time.time()
-                print(f"WARN gemini {model}: HTTP {e.code}", file=sys.stderr)
-                if e.code in (404, 429):
+                try:
+                    why = json.loads(e.read()).get("error", {}).get("message", "")[:140]
+                except Exception:
+                    why = ""
+                note(f"gemini {model}: HTTP {e.code} {why}".strip())
+                if e.code in (401, 403, 404, 429):  # kalıcı sayılır, bu çalıştırmada tekrar denenmez
                     _dead.add(model)
                 if e.code == 400 and json_mode:
                     continue  # JSON modu desteklenmiyor olabilir, onsuz dene
                 break  # 404/429/5xx: sıradaki modele geç
             except Exception as ex:
-                print(f"WARN gemini {model}: {type(ex).__name__}", file=sys.stderr)
+                note(f"gemini {model}: {type(ex).__name__}")
                 break
     return None
 
@@ -315,8 +375,10 @@ def ai_summarize(stories, cfg):
         b = f"### HABER {s['id']}\nManşetler:\n" + "\n".join(f"- ({src}) {t}" for src, t in s["heads"])
         for src, t in s["texts"]:
             b += f"\nMetin ({src}):\n{t[:3500]}\n"
+        if s.get("snips"):
+            b += "\nKısa açıklamalar (kaynakların RSS özetleri):\n" + "\n".join(f"- ({src}) {d}" for src, d in s["snips"]) + "\n"
         if not s["texts"]:
-            b += "\n(Kaynak metni alınamadı, yalnızca manşetler var.)\n"
+            b += "\n(Haber sayfası metni alınamadı: elindeki manşetler ve kısa açıklamalarla yetin.)\n"
         blocks.append(b)
     out = gemini(
         "Sen bir Türkçe haber editörüsün. Aşağıdaki her HABER için, yalnızca verilen manşet ve metinlere dayanarak, "
@@ -327,7 +389,10 @@ def ai_summarize(stories, cfg):
         '- ana_nokta: manşetin merak ettirdiği asıl sorunun cevabı, tek cümle. Metinde cevap yoksa "Haberde net bir bilgi yok." yaz.\n'
         "- ozet: 2-3 cümle. Ne oldu, kim, nerede, ne zaman, neden önemli.\n"
         "- detaylar: 3-5 kısa madde. Somut bilgiler (isim, tarih, rakam, skor, alınan karar). Tekrar etme.\n"
-        "- Sadece manşet varsa: detaylar boş liste, yeterli=false, ozet manşetlerden çıkarılabilen kadarıyla tek cümle.\n"
+        "- Tam metin yoksa (yalnızca manşet ve kısa açıklama): kaynakların farklı manşetleri ve açıklamaları birbirini tamamlayan bilgiler içerir "
+        "(skor, isim, tarih, karar). Bunları birleştirip olayı o bilgilerle açıkla; ana_nokta ve ozet doldur, detaylar'a manşetlerde geçen somut bilgileri yaz, yeterli=false yap. "
+        "Manşetlerde ve açıklamalarda geçmeyen hiçbir bilgiyi ekleme, tahmin yürütme; bilmediğini yazma.\n"
+        "- Fotoğraf künyesi, tarih, güncelleme saati, 'haberin devamı' gibi ifadeleri özete katma.\n"
         "- Reklam, abonelik, yorum ve site içi yönlendirme metinlerini yok say. Kaynaklar çelişiyorsa belirt.\n"
         'Sadece JSON döndür: {"haberler":[{"id":0,"baslik":"","ana_nokta":"","ozet":"","detaylar":[],"yeterli":true}]}\n\n' + "\n".join(blocks), cfg)
     res = {}
@@ -385,14 +450,17 @@ def build_topic(t, cfg, now, seen):
     with ThreadPoolExecutor(6) as ex:
         infos = list(ex.map(lambda c: gather(c["items"]), ranked))
     heads = lambda its: list(dict.fromkeys((i["src"], i["title"]) for i in its))[:6]
-    ai = ai_summarize([dict(id=n, heads=heads(c["items"]), texts=infos[n][0]) for n, c in enumerate(ranked)], cfg) if ranked else {}
+    snips = lambda its: [(i["src"], i["desc"][:400]) for i in its if len(i["desc"]) > 60 and not JUNK.search(i["desc"])][:3]
+    STATS["stories"] += len(ranked)
+    STATS["with_text"] += sum(bool(i[0]) for i in infos)
+    ai = ai_summarize([dict(id=n, heads=heads(c["items"]), texts=infos[n][0], snips=snips(c["items"])) for n, c in enumerate(ranked)], cfg) if ranked else {}
     stories = []
     for n, c in enumerate(ranked):
         its = sorted(c["items"], key=lambda i: i["ts"], reverse=True)
         lead = max(its, key=lambda i: len(i["desc"]))
         texts, page_img = infos[n]
         a = ai.get(n)
-        fallback = summarize([x for _, x in texts] or [i["desc"] for i in its], lead["title"], 3 if texts else cfg["summary_sentences"])
+        fallback = summarize([x for _, x in texts] or [i["desc"] for i in its], lead["title"], 3 if texts else cfg["summary_sentences"], 600 if texts else 320)
         summary = (a or {}).get("ozet") or fallback
         srcs = {}
         for i in its:
@@ -430,16 +498,23 @@ def main(cfg_path="config.toml", out="docs/data"):
         sys.exit("Hiç haber çekilemedi, dosya yazılmadı.")
     day = now.astimezone(TR).strftime("%Y-%m-%d")
     os.makedirs(out, exist_ok=True)
+    n = sum(len(t["stories"]) for t in topics)
+    n_ai = sum(s["ai"] for t in topics for s in t["stories"])
+    key = bool(os.environ.get("GEMINI_API_KEY"))
+    diag = dict(
+        ai="off" if not key else "ok" if n_ai == n else "partial" if n_ai else "failed",
+        notes=NOTES if key and n_ai < n else (["GEMINI_API_KEY tanımlı değil"] if not key else []),
+        texts=f"{STATS['with_text']}/{STATS['stories']}",
+        google=f"{STATS['g_ok']}/{STATS['g_total']}",
+    )
     with open(f"{out}/{day}.json", "w", encoding="utf-8") as fh:
-        json.dump(dict(date=day, generated=now.astimezone(TR).isoformat(timespec="minutes"), topics=topics), fh, ensure_ascii=False, indent=1)
+        json.dump(dict(date=day, generated=now.astimezone(TR).isoformat(timespec="minutes"), diag=diag, topics=topics), fh, ensure_ascii=False, indent=1)
     days = sorted((f[:-5] for f in os.listdir(out) if re.fullmatch(r"\d{4}-\d\d-\d\d\.json", f)), reverse=True)
     for d in days[KEEP_DAYS:]:
         os.remove(f"{out}/{d}.json")
     with open(f"{out}/index.json", "w") as fh:
         json.dump(dict(dates=days[:KEEP_DAYS]), fh)
-    n = sum(len(t["stories"]) for t in topics)
-    n_ai = sum(s["ai"] for t in topics for s in t["stories"])
-    print(f"{day}: {n} haber, {n_ai} tanesi yapay zekâ özetli" + ("" if os.environ.get("GEMINI_API_KEY") else " (GEMINI_API_KEY yok)"))
+    print(f"{day}: {n} haber, {n_ai} tanesi yapay zekâ özetli ({diag['ai']}), metni alınan haber {diag['texts']}, çözülen Google bağlantısı {diag['google']}")
 
 
 if __name__ == "__main__":
