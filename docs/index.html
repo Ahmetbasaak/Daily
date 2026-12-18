@@ -11,132 +11,237 @@ document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme
 </script>
 <style>
 :root{
-  --bg:#f3f4f6; --bar:rgba(243,244,246,.88); --ink:#13171d; --mute:#5b6572; --line:#d9dde3; --focus:#2a5bd7;
+  --bg:#eef0f4; --card:#fff; --bar:rgba(238,240,244,.85); --ink:#12161c; --mute:#596372; --line:#dadee5; --focus:#2a5bd7; --shadow:0 1px 2px rgba(15,23,42,.06),0 8px 24px -12px rgba(15,23,42,.18);
   --serif:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 [data-theme=dark]{
-  --bg:#0d1117; --bar:rgba(13,17,23,.88); --ink:#e7eaf0; --mute:#8d97a6; --line:#222a35; --focus:#8fb0ff;
+  --bg:#0b0f15; --card:#141a23; --bar:rgba(11,15,21,.85); --ink:#e8ebf1; --mute:#8e98a8; --line:#222b37; --focus:#8fb0ff; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -14px rgba(0,0,0,.7);
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);padding-bottom:env(safe-area-inset-bottom)}
 a{color:inherit}
 button,select{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
-.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 
-header{padding:28px 0 8px}
+/* üst bölüm: yavaş hareket eden renk alanları, konu renkleriyle */
+header{position:relative;overflow:hidden;padding:30px 0 14px}
+.aurora{position:absolute;inset:-40% -10% 0;pointer-events:none;z-index:0;opacity:.55}
+.aurora i{position:absolute;width:46vmax;height:46vmax;max-width:520px;max-height:520px;border-radius:50%;filter:blur(70px);background:var(--c);opacity:.38}
+.aurora i:nth-child(1){left:2%;top:10%;animation:drift1 22s ease-in-out infinite alternate}
+.aurora i:nth-child(2){left:38%;top:-5%;animation:drift2 27s ease-in-out infinite alternate}
+.aurora i:nth-child(3){right:0;top:15%;animation:drift3 31s ease-in-out infinite alternate}
+[data-theme=light] .aurora{opacity:.35}
+@keyframes drift1{to{transform:translate(18vw,8%) scale(1.15)}}
+@keyframes drift2{to{transform:translate(-14vw,22%) scale(.9)}}
+@keyframes drift3{to{transform:translate(-20vw,-6%) scale(1.2)}}
+header .wrap{position:relative;z-index:1}
 .kicker{margin:0;color:var(--mute);font-size:14px}
-h1{margin:2px 0 0;font:700 clamp(34px,9vw,48px)/1.08 var(--serif);letter-spacing:-.02em}
-.tools{display:flex;align-items:center;gap:6px;margin-top:14px}
-.tools button,.tools select{background:none;border:1px solid var(--line);border-radius:8px;height:36px;padding:0 12px;cursor:pointer}
+h1{margin:2px 0 0;font:700 clamp(36px,9vw,60px)/1.05 var(--serif);letter-spacing:-.025em}
+.tools{display:flex;align-items:center;gap:6px;margin-top:16px}
+.tools button,.tools select{background:var(--card);border:1px solid var(--line);border-radius:10px;height:38px;padding:0 12px;cursor:pointer;white-space:nowrap}
 .tools button:disabled{opacity:.35;cursor:default}
-.tools select{min-width:0;flex:0 1 auto}
-.tools button{white-space:nowrap}
+.tools select{min-width:0}
 .tools .sp{flex:1}
 .meta{margin:10px 0 0;color:var(--mute);font-size:13px}
 
-nav{position:sticky;top:0;z-index:5;background:var(--bar);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin-top:12px}
+/* konu kutuları + haber akışı grafiği */
+.pulse{display:flex;gap:10px;margin-top:18px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding:2px 2px 14px;margin-bottom:-12px}
+.pulse>*{flex:0 0 172px;scroll-snap-align:start}
+@media(min-width:900px){.pulse{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));overflow:visible}.pulse>*{flex:none}}
+.tile{all:unset;box-sizing:border-box;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px 10px;box-shadow:var(--shadow);display:block}
+.tile:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.tile b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.tile b::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:7px}
+.tile strong{display:block;font:700 28px/1.1 var(--serif);margin:4px 0 2px}
+.tile small{color:var(--mute);font-size:12px}
+.bars{display:flex;align-items:flex-end;gap:2px;height:30px;margin-top:8px}
+.bars i{flex:1;height:calc(var(--h) * 100%);min-height:2px;background:var(--c);opacity:.4;border-radius:2px 2px 0 0;transform-origin:bottom}
+.bars i:last-child{opacity:1}
+.axis{display:flex;justify-content:space-between;font-size:10.5px;color:var(--mute);margin-top:3px}
+
+nav{position:sticky;top:0;z-index:5;background:var(--bar);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);margin-top:14px}
 nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
-nav button{flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:12px 10px 9px;cursor:pointer;color:var(--mute);font-weight:500}
+nav button{flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:13px 12px 10px;cursor:pointer;color:var(--mute);font-weight:600}
 nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--c,var(--ink))}
 
-section{padding-top:32px}
-section h2{margin:0 0 4px;font:600 15px/1.2 var(--sans);display:flex;align-items:center;gap:8px;color:var(--mute)}
-section h2::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
-.story{padding:18px 0 20px;border-bottom:1px solid var(--line)}
-.story:last-child{border-bottom:0}
-.story h3{margin:0;font:700 19px/1.3 var(--serif);letter-spacing:-.005em;text-wrap:balance}
-.story.lead h3{font-size:clamp(24px,6.4vw,30px);line-height:1.2;letter-spacing:-.015em}
-.story p{margin:8px 0 0;color:var(--mute);font-family:var(--serif);font-size:16.5px;line-height:1.6;max-width:62ch}
-.story.lead p{color:var(--ink);opacity:.85}
-.src{margin:12px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:13px;color:var(--mute)}
-.src a{text-decoration:none;border-bottom:1px solid var(--line)}
-.src a:hover{border-bottom-color:currentColor}
-.dots{display:inline-flex;gap:3px}
+section{padding-top:34px}
+section h2{margin:0 0 14px;font:700 22px/1.2 var(--serif);display:flex;align-items:center;gap:10px}
+section h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}
+section h2 small{font:500 13px var(--sans);color:var(--mute)}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:720px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-column:span 2}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.hero{grid-row:span 2;grid-column:span 2}}
+
+.card{position:relative;display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-content:start;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.card h3{margin:0;grid-column:1;font:700 18px/1.3 var(--serif);text-wrap:balance}
+.card p{margin:0;grid-column:1;color:var(--mute);font:16px/1.55 var(--serif)}
+.card .alts{font:14px/1.45 var(--sans)}
+.card .alts span{display:block;padding-left:10px;border-left:2px solid var(--line);margin-top:4px}
+.thumb{grid-column:2;grid-row:1 / span 2;width:96px;height:96px;border-radius:12px;object-fit:cover;background:var(--line)}
+.src{grid-column:1 / -1;margin-top:6px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12.5px;color:var(--mute)}
+.src a{text-decoration:none;padding:2px 9px;border:1px solid var(--line);border-radius:99px}
+.src a:hover{border-color:var(--c);color:var(--ink)}
+.dots{display:inline-flex;gap:3px;margin-right:4px}
 .dots i{width:7px;height:7px;border-radius:50%;border:1.5px solid var(--c)}
 .dots i.on{background:var(--c)}
 
-.empty{padding:56px 0;color:var(--mute)}
-.empty b{display:block;color:var(--ink);font:700 22px var(--serif);margin-bottom:6px}
-footer{padding:36px 0 48px;color:var(--mute);font-size:13px}
-@media (prefers-reduced-motion:no-preference){nav button{transition:color .15s,border-color .15s}}
+/* büyük kart: görsel arka plan, yoksa konu renginden degrade */
+.hero{display:flex;align-items:flex-end;min-height:300px;padding:0;color:#fff;background:linear-gradient(140deg,var(--c),#0b0f15 85%);border:0}
+.hero .media{position:absolute;inset:0}
+.hero .media img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(4,7,12,.94) 8%,rgba(4,7,12,.35) 62%,rgba(4,7,12,.1))}
+.hero .body{position:relative;padding:22px;display:grid;gap:8px;width:100%}
+.hero h3{font-size:clamp(24px,5.4vw,32px);line-height:1.18;letter-spacing:-.015em}
+.hero p{color:rgba(255,255,255,.86)}
+.hero .alts span{border-color:rgba(255,255,255,.35)}
+.hero .src{color:rgba(255,255,255,.78)}
+.hero .src a{border-color:rgba(255,255,255,.3)}
+.hero .src a:hover{border-color:#fff;color:#fff}
+.hero .dots i{border-color:#fff}
+.hero .dots i.on{background:#fff}
+.hero.noimg::before{content:attr(data-name);position:absolute;right:-8px;top:-6px;font:800 clamp(64px,16vw,120px)/1 var(--serif);opacity:.1;letter-spacing:-.04em;pointer-events:none}
+
+.empty{padding:64px 0;color:var(--mute)}
+.empty b{display:block;color:var(--ink);font:700 24px var(--serif);margin-bottom:6px}
+footer{padding:40px 0 56px;color:var(--mute);font-size:13px}
+
+@media(prefers-reduced-motion:no-preference){
+  .card{transition:transform .25s ease,box-shadow .25s ease}
+  .card:hover{transform:translateY(-3px)}
+  .hero .media img{transition:transform .8s ease}
+  .hero:hover .media img{transform:scale(1.04)}
+  nav button{transition:color .15s,border-color .15s}
+  .tile{transition:transform .2s}
+  .tile:hover{transform:translateY(-2px)}
+  .bars i{animation:grow .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--k) * 22ms)}
+  @keyframes grow{from{transform:scaleY(0)}}
+  .rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease;transition-delay:calc(var(--d,0) * 60ms)}
+  .rv.in{opacity:1;transform:none}
+  .rv.in:hover{transform:translateY(-3px)}
+}
+@media(prefers-reduced-motion:reduce){.aurora i{animation:none}}
 </style>
 </head>
 <body>
-<header class="wrap">
-  <p class="kicker">Günlük gündem</p>
-  <h1 id="date">&nbsp;</h1>
-  <div class="tools">
-    <button id="prev" aria-label="Önceki gün">‹</button>
-    <button id="next" aria-label="Sonraki gün">›</button>
-    <select id="days" aria-label="Tarih seç"></select>
-    <span class="sp"></span>
-    <button id="theme" aria-label="Temayı değiştir"></button>
+<header>
+  <div class="aurora" id="aurora"><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <p class="kicker">Günlük gündem</p>
+    <h1 id="date">&nbsp;</h1>
+    <div class="tools">
+      <button id="prev" aria-label="Önceki gün">‹</button>
+      <button id="next" aria-label="Sonraki gün">›</button>
+      <select id="days" aria-label="Tarih seç"></select>
+      <span class="sp"></span>
+      <button id="theme" aria-label="Temayı değiştir"></button>
+    </div>
+    <p class="meta" id="meta"></p>
+    <div class="pulse" id="pulse"></div>
   </div>
-  <p class="meta" id="meta"></p>
 </header>
 <nav><div class="wrap" role="tablist" id="tabs"></div></nav>
 <main class="wrap" id="main"></main>
-<footer class="wrap">Noktalar, haberi kaç farklı kaynağın verdiğini gösterir. Özetler kaynakların kendi açıklamalarından otomatik seçilir.</footer>
+<footer class="wrap">Noktalar haberi kaç farklı kaynağın verdiğini, çubuklar son 24 saatteki haber akışını gösterir. Özetler kaynakların kendi açıklamalarından otomatik seçilir.</footer>
 
 <script>
 const $ = s => document.querySelector(s);
-const el = (tag, props = {}, ...kids) => {
-  const n = Object.assign(document.createElement(tag), props);
-  n.append(...kids);
-  return n;
-};
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 const safe = u => (/^https?:\/\//i.test(u) ? u : "#");
 const fmt = new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", weekday: "long", timeZone: "Europe/Istanbul" });
 const hm = new Intl.DateTimeFormat("tr-TR", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Istanbul" });
 const getj = async u => { const r = await fetch(u, { cache: "no-cache" }); if (!r.ok) throw new Error(u); return r.json(); };
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 let dates = [], data = null, tab = decodeURIComponent(location.hash.slice(1)) || "all";
 
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -6% 0px" });
+const reveal = (n, i) => { if (still) return; n.classList.add("rv"); n.style.setProperty("--d", i % 6); io.observe(n); };
+
 function ago(iso) {
   const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
-  if (m < 60) return m + " dk önce";
-  if (m < 1440) return Math.round(m / 60) + " sa önce";
-  return Math.round(m / 1440) + " gün önce";
+  return m < 60 ? m + " dk önce" : m < 1440 ? Math.round(m / 60) + " sa önce" : Math.round(m / 1440) + " gün önce";
 }
 
-function story(s, color, lead) {
+function picture(url, cls) {
+  if (!/^https:\/\//i.test(url || "")) return null;
+  const i = el("img", { src: url, loading: "lazy", alt: "", referrerPolicy: "no-referrer", className: cls || "" });
+  i.onerror = () => { const p = i.closest(".media"); (p || i).remove(); const c = i.closest(".card"); if (c && c.classList.contains("hero")) c.classList.add("noimg"); };
+  return i;
+}
+
+function card(s, t, hero, idx) {
   const n = Math.min(s.sources.length, 5);
   const dots = el("span", { className: "dots", title: s.sources.length + " kaynak" });
   for (let i = 0; i < 5; i++) dots.append(el("i", { className: i < n ? "on" : "" }));
   const src = el("div", { className: "src" }, dots);
-  s.sources.slice(0, 5).forEach(x => src.append(el("a", { href: safe(x.url), target: "_blank", rel: "noopener noreferrer", textContent: x.name })));
+  s.sources.slice(0, 4).forEach(x => src.append(el("a", { href: safe(x.url), target: "_blank", rel: "noopener noreferrer", textContent: x.name })));
+  if (s.sources.length > 4) src.append(el("span", { textContent: "+" + (s.sources.length - 4) }));
   src.append(el("span", { textContent: ago(s.time) }));
-  const a = el("article", { className: "story" + (lead ? " lead" : "") }, el("h3", { textContent: s.title }));
-  if (s.summary) a.append(el("p", { textContent: s.summary }));
-  a.append(src);
-  a.style.setProperty("--c", color);
-  return a;
+
+  const parts = [el("h3", { textContent: s.title })];
+  if (s.summary) parts.push(el("p", { textContent: s.summary }));
+  else if ((s.alts || []).length) parts.push(el("p", { className: "alts" }, ...s.alts.map(a => el("span", { textContent: a }))));
+
+  const c = el("article", { className: "card" + (hero ? " hero" : "") });
+  c.style.setProperty("--c", t.color);
+  const img = picture(s.image, hero ? "" : "thumb");
+  if (hero) {
+    c.dataset.name = t.name;
+    if (img) c.append(el("div", { className: "media" }, img)); else c.classList.add("noimg");
+    c.append(el("div", { className: "body" }, ...parts, src));
+  } else {
+    c.append(...parts);
+    if (img) c.append(img);
+    c.append(src);
+  }
+  reveal(c, idx);
+  return c;
 }
 
+function bars(pulse) {
+  const max = Math.max(1, ...pulse);
+  const b = el("div", { className: "bars" });
+  pulse.forEach((v, k) => { const i = el("i", { title: v + " haber" }); i.style.setProperty("--h", v / max); i.style.setProperty("--k", k); b.append(i); });
+  return b;
+}
+
+function tile(t) {
+  const n = t.stories.reduce((a, s) => a + s.sources.length, 0);
+  const b = el("button", { className: "tile" }, el("b", { textContent: t.name }), el("strong", { textContent: t.stories.length }), el("small", { textContent: "öne çıkan haber, " + n + " kaynak" }));
+  if (t.pulse) b.append(bars(t.pulse), el("div", { className: "axis" }, el("span", { textContent: "24 sa önce" }), el("span", { textContent: "şimdi" })));
+  b.style.setProperty("--c", t.color);
+  b.onclick = () => go(t.id);
+  return b;
+}
+
+function go(id) { tab = id; history.replaceState(null, "", "#" + id); render(); scrollTo({ top: 0, behavior: still ? "auto" : "smooth" }); }
+
 function render() {
-  const main = $("#main"), tabs = $("#tabs");
-  main.replaceChildren();
-  tabs.replaceChildren();
+  const main = $("#main"), tabs = $("#tabs"), pulse = $("#pulse");
+  main.replaceChildren(); tabs.replaceChildren(); pulse.replaceChildren();
   if (!data) {
-    main.append(el("div", { className: "empty" }, el("b", { textContent: "Henüz özet yok" }),
-      "GitHub'da Actions sekmesinden “Günlük özet” akışını elle çalıştır. Sonraki özetler her sabah kendiliğinden gelir."));
+    main.append(el("div", { className: "empty" }, el("b", { textContent: "Henüz özet yok" }), "GitHub'da Actions sekmesinden “Günlük özet” akışını elle çalıştır. Sonraki özetler her sabah kendiliğinden gelir."));
     return;
   }
-  const all = [{ id: "all", name: "Tümü" }, ...data.topics.filter(t => t.stories.length)];
+  const live = data.topics.filter(t => t.stories.length);
+  const all = [{ id: "all", name: "Tümü" }, ...live];
   if (!all.some(t => t.id === tab)) tab = "all";
   all.forEach(t => {
     const b = el("button", { role: "tab", textContent: t.name, ariaSelected: String(t.id === tab) });
     b.style.setProperty("--c", t.color || "var(--ink)");
-    b.onclick = () => { tab = t.id; history.replaceState(null, "", "#" + t.id); render(); scrollTo(0, 0); };
+    b.onclick = () => go(t.id);
     tabs.append(b);
   });
-  data.topics.filter(t => t.stories.length && (tab === "all" || tab === t.id)).forEach(t => {
-    const sec = el("section", {}, el("h2", { textContent: t.name }));
+  if (tab === "all") live.forEach(t => pulse.append(tile(t)));
+  live.filter(t => tab === "all" || tab === t.id).forEach(t => {
+    const sec = el("section", {}, el("h2", {}, t.name, el("small", { textContent: t.stories.length + " haber" })));
     sec.style.setProperty("--c", t.color);
-    t.stories.forEach((s, i) => sec.append(story(s, t.color, i === 0)));
+    const g = el("div", { className: "grid" });
+    t.stories.forEach((s, i) => g.append(card(s, t, i === 0, i)));
+    sec.append(g);
     main.append(sec);
   });
 }
@@ -150,13 +255,11 @@ async function load(d) {
   $("#prev").disabled = i >= dates.length - 1;
   $("#next").disabled = i <= 0;
   $("#meta").textContent = data ? hm.format(new Date(data.generated)) + "'de hazırlandı, " + data.topics.reduce((n, t) => n + t.stories.length, 0) + " haber" : "";
+  $("#aurora").replaceChildren(...(data ? data.topics.slice(0, 3) : []).map(t => { const e = el("i"); e.style.setProperty("--c", t.color); return e; }));
   render();
 }
 
-function theme() {
-  const dark = document.documentElement.dataset.theme === "dark";
-  $("#theme").textContent = dark ? "Açık tema" : "Koyu tema";
-}
+function theme() { $("#theme").textContent = document.documentElement.dataset.theme === "dark" ? "Açık tema" : "Koyu tema"; }
 $("#theme").onclick = () => {
   const n = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = n;

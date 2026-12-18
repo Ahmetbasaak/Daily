@@ -37,6 +37,25 @@ def test_cluster():
     assert sorted(len(x["items"]) for x in build.cluster([a, b, c])) == [1, 2]
 
 
+def test_cluster_topic_name():
+    skip = build.stems("Trabzonspor")
+    a = mk("Papara ile Trabzonspor arasındaki sponsorluk sözleşmesi karşılıklı mutabakatla sona erdi")
+    b = mk("Trabzonspor'da Papara dönemi sona erdi: sponsorluk anlaşması feshedildi")
+    c = mk("Trabzonspor, sahasında Galatasaray MCT Technic'i mağlup etti")
+    d = mk("Trabzonspor Galatasaray derbisi öncesi kadro belli oldu")
+    assert sorted(len(x["items"]) for x in build.cluster([a, b, c, d], skip)) == [1, 1, 2]
+
+
+def test_image():
+    x = b"""<rss xmlns:media="http://search.yahoo.com/mrss/"><channel>
+<item><title>A</title><link>http://a/1</link><media:content url="http://cdn/x.jpg" medium="image"/></item>
+<item><title>B</title><link>http://a/2</link><description>&lt;img src="//cdn/y.png"&gt; metin</description></item>
+<item><title>C</title><link>http://a/3</link><enclosure url="http://cdn/v.mp4" type="video/mp4"/></item>
+</channel></rss>"""
+    r = build.parse_feed(x, dict(name="X", url="http://x"), NOW)
+    assert [i["img"] for i in r] == ["https://cdn/x.jpg", "https://cdn/y.png", ""]
+
+
 def test_summary():
     t1 = "Merkez Bankası politika faizini yüzde 38'de sabit tuttu. Karar piyasalarda olumlu karşılandı. Dolar kuru günü düşüşle tamamladı."
     t2 = "Merkez Bankası politika faizini sabit tuttu. Ekonomistler kararın beklentiye uygun olduğunu söyledi."
