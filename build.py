@@ -29,6 +29,7 @@ MAX_ITEMS = 150  # konu başına işlenecek en yeni haber sayısı
 MERGE_SCORE = 4.5  # yedek yöntem: ortak (nadir) kelimelerin toplam ağırlığı bunu geçerse aynı olay
 IMG_EXT = re.compile(r"\.(jpe?g|png|webp|avif)(\?|$)", re.I)
 JUNK = re.compile(r"Fotoğraf\s*:|Foto\s*:|Güncelleme\s*:|Giriş Tarihi|Haberin devamı|©", re.I)  # özet olmayan künye metinleri
+LINKY = re.compile(r"https?://|www\.|pic\.twitter|\(@\w+\)")  # tweet gömmeleri ve bağlantı artıkları
 BOILER = re.compile(r"tüm hakları|çerez|cookie|abone ol|bülten|reklam|©|haberi paylaş|yorum yap|kvkk|gizlilik", re.I)
 
 
@@ -139,13 +140,19 @@ def cluster(items, skip=frozenset()):
     return cl
 
 
+def junky(s):
+    """Özet olmayan cümle: künye, tweet gömmesi, BÜYÜK HARFLİ ara başlık, canlı yayın bandı."""
+    caps = re.findall(r"\b[A-ZÇĞİÖŞÜ]{4,}\b", s)
+    return bool(JUNK.search(s) or LINKY.search(s) or len(caps) >= 3 or re.search(r"\b(EDITION|CANLI)\b", s))
+
+
 def summarize(texts, title, n=2, maxlen=320):
     """TextRank benzeri çıkarımsal özet: metinlerden en merkezi cümleler."""
     sents = []
     for t in texts:
         for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9\"“‘'])", t):
             s = s.strip()
-            if len(s) >= 30 and s not in sents and not JUNK.search(s):
+            if len(s) >= 30 and s not in sents and not junky(s):
                 sents.append(s)
     tk = stems(title)
     fresh = [s for s in sents if len(stems(s) & tk) / max(len(stems(s)), 1) < 0.8]
@@ -184,6 +191,15 @@ def fetch(url, limit=None):
         return r.read(limit)
 
 
+def deticker(t):
+    """Metin 'CANLI' bandıyla başlıyorsa, ilk BÜYÜK HARFLİ yer adına (haber girişi) kadar olan kısmı at."""
+    i = t.find("CANLI", 0, 80)
+    if i < 0:
+        return t
+    m = re.search(r"\b[A-ZÇĞİÖŞÜ]{3,}\b(?=\s+[A-ZÇĞİÖŞÜ][a-zçğıöşü])", t[i + 5:])
+    return t[i + 5 + m.start():] if m else t
+
+
 def article_text(h):
     """Önce JSON-LD articleBody, olmazsa <article>/<p> paragrafları. Yaklaşık 6000 karakter."""
     for m in re.finditer(r'"articleBody"\s*:\s*"((?:[^"\\]|\\.)*)"', h):
@@ -192,11 +208,11 @@ def article_text(h):
         except Exception:
             continue
         if len(t) > 300:
-            return t[:6000]
+            return deticker(t)[:6000]
     h = re.sub(r"(?is)<(script|style|nav|header|footer|aside|form|noscript)[^>]*>.*?</\1>", " ", h)
     a = re.search(r"(?is)<article[^>]*>(.*?)</article>", h)
     ps = [clean(p) for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", a.group(1) if a else h)]
-    return " ".join(dict.fromkeys(p for p in ps if len(p) >= 60 and not BOILER.search(p)))[:6000]
+    return deticker(" ".join(dict.fromkeys(p for p in ps if len(p) >= 60 and not BOILER.search(p))))[:6000]
 
 
 def og_image(h):
@@ -308,43 +324,55 @@ def gemini(prompt, cfg):
     return None
 
 
+def _once(model, prompt, ai, key, json_mode):
+    """Tek istek. (durum, çıktı/neden): durum ok | retry (geçici) | nojson | fatal."""
+    gen = {"temperature": 0.2, "maxOutputTokens": 16384}
+    if json_mode:
+        gen["responseMimeType"] = "application/json"
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gen}).encode()
+    req = urllib.request.Request(f"{GEMINI}/models/{model}:generateContent", body, {"Content-Type": "application/json", "x-goog-api-key": key})
+    time.sleep(max(0, ai.get("pause", 4) - (time.time() - _last_call[0])))  # dakika başına istek sınırına saygı
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            data = json.load(r)
+        _last_call[0] = time.time()
+        parts = data["candidates"][0]["content"]["parts"]
+        out = parse_json("".join(p.get("text", "") for p in parts if not p.get("thought")))
+        return ("ok", out) if out is not None else ("retry", "yanıt JSON değil")
+    except urllib.error.HTTPError as e:
+        _last_call[0] = time.time()
+        try:
+            why = json.loads(e.read()).get("error", {}).get("message", "")[:140]
+        except Exception:
+            why = ""
+        if e.code == 400 and json_mode:
+            return "nojson", ""  # JSON modu desteklenmiyor olabilir, onsuz dene
+        if e.code in (401, 403, 404, 429):  # kalıcı sayılır, bu çalıştırmada tekrar denenmez
+            _dead.add(model)
+        return ("retry" if e.code >= 500 else "fatal"), f"HTTP {e.code} {why}".strip()
+    except Exception as ex:  # zaman aşımı, bağlantı kopması, bozuk yanıt
+        _last_call[0] = time.time()
+        return "retry", type(ex).__name__
+
+
 def _try_models(models, prompt, ai, key, tried):
     for model in models:
         if model in _dead:
             continue
         tried.add(model)
-        for json_mode in (True, False):
-            gen = {"temperature": 0.2, "maxOutputTokens": 8192}
-            if json_mode:
-                gen["responseMimeType"] = "application/json"
-            body = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gen}).encode()
-            req = urllib.request.Request(f"{GEMINI}/models/{model}:generateContent", body, {"Content-Type": "application/json", "x-goog-api-key": key})
-            time.sleep(max(0, ai.get("pause", 4) - (time.time() - _last_call[0])))  # dakika başına istek sınırına saygı
-            try:
-                with urllib.request.urlopen(req, timeout=120) as r:
-                    data = json.load(r)
-                _last_call[0] = time.time()
-                parts = data["candidates"][0]["content"]["parts"]
-                out = parse_json("".join(p.get("text", "") for p in parts if not p.get("thought")))
-                if out is not None:
-                    return out
-                note(f"gemini {model}: yanıt JSON değil")
+        json_mode, why = True, ""
+        for attempt in range(3):  # 503 / zaman aşımı gibi geçici hatalarda aynı modeli bekleyip tekrar dene
+            st, out = _once(model, prompt, ai, key, json_mode)
+            if st == "ok":
+                return out
+            if st == "nojson":
+                json_mode = False
+                continue
+            why = out
+            if st != "retry":
                 break
-            except urllib.error.HTTPError as e:
-                _last_call[0] = time.time()
-                try:
-                    why = json.loads(e.read()).get("error", {}).get("message", "")[:140]
-                except Exception:
-                    why = ""
-                note(f"gemini {model}: HTTP {e.code} {why}".strip())
-                if e.code in (401, 403, 404, 429):  # kalıcı sayılır, bu çalıştırmada tekrar denenmez
-                    _dead.add(model)
-                if e.code == 400 and json_mode:
-                    continue  # JSON modu desteklenmiyor olabilir, onsuz dene
-                break  # 404/429/5xx: sıradaki modele geç
-            except Exception as ex:
-                note(f"gemini {model}: {type(ex).__name__}")
-                break
+            time.sleep(20 * (attempt + 1))
+        note(f"gemini {model}: {why}")
     return None
 
 

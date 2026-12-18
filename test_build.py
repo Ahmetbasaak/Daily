@@ -105,6 +105,20 @@ def test_summary():
     assert 0 < len(s) <= 321 and build.summarize([], "x") == ""
 
 
+def test_junk_and_retry():
+    t = "EDITION CANLI Fenerbahçe Teknik Direktörü açıklamalarda bulundu BERLİN Moody's, Volkswagen'in kredi notu görünümünü negatife çevirdi. Karar şirketin zayıf nakit akışı nedeniyle alındı."
+    assert build.deticker(t).startswith("BERLİN Moody")
+    s = build.summarize(["İŞTE O POZİSYON: gol iptal edildi. https://t.co/x — TRT Spor (@trtspor) December 17. Trabzonspor maçı 80-78 kazandı ve ligde 5 maç sonra galip geldi."], "Başlık", 2)
+    assert "t.co" not in s and "kazandı" in s
+    seq = iter([("retry", "HTTP 503"), ("retry", "TimeoutError"), ("ok", {"a": 1})])
+    old_once, old_sleep = build._once, build.time.sleep
+    build._once, build.time.sleep = lambda *a: next(seq), lambda *_: None
+    try:
+        assert build._try_models(["m1"], "p", {}, "k", set()) == {"a": 1}
+    finally:
+        build._once, build.time.sleep = old_once, old_sleep
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"):
