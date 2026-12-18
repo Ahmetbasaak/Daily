@@ -1,0 +1,51 @@
+"""python test_build.py  (pytest gerekmez)"""
+from datetime import datetime, timezone
+
+import build
+
+NOW = datetime(2026, 12, 18, 6, 0, tzinfo=timezone.utc)
+
+RSS = b"""<rss><channel><item><title>Merkez Bankasi faizi sabit tuttu</title><link>http://a/1</link>
+<description>&lt;p&gt;Merkez Bankasi politika faizini yuzde 38'de sabit tuttu. Karar piyasalarda olumlu karsilandi.&lt;/p&gt;</description>
+<pubDate>Fri, 18 Dec 2026 05:00:00 +0300</pubDate></item></channel></rss>"""
+ATOM = b"""<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Test</title><link href="http://b/2"/>
+<summary>Ozet</summary><updated>2026-12-18T04:00:00Z</updated></entry></feed>"""
+GN = b"""<rss><channel><item><title>Trabzonspor galibiyet aldi - Fanatik</title><link>http://g/3</link>
+<description>&lt;a&gt;x&lt;/a&gt;</description><pubDate>Fri, 18 Dec 2026 05:00:00 GMT</pubDate></item></channel></rss>"""
+
+
+def test_low():
+    assert build.low("IŞIK İLE") == "ışık ile"
+
+
+def test_parse():
+    r = build.parse_feed(RSS, dict(name="X", url="http://x"), NOW)
+    assert r[0]["title"].startswith("Merkez") and "<" not in r[0]["desc"] and r[0]["ts"].astimezone(timezone.utc).hour == 2
+    assert build.parse_feed(ATOM, dict(name="Y", url="http://y"), NOW)[0]["link"] == "http://b/2"
+    g = build.parse_feed(GN, dict(name="Google", url="https://news.google.com/rss"), NOW)[0]
+    assert g["src"] == "Fanatik" and g["title"] == "Trabzonspor galibiyet aldi" and g["desc"] == ""
+
+
+def mk(t):
+    return dict(title=t, ts=NOW)
+
+
+def test_cluster():
+    a = mk("Merkez Bankası politika faizini yüzde 38'de sabit tuttu")
+    b = mk("Merkez Bankası faiz kararını açıkladı: politika faizi sabit")
+    c = mk("Trabzonspor deplasmanda kazandı")
+    assert sorted(len(x["items"]) for x in build.cluster([a, b, c])) == [1, 2]
+
+
+def test_summary():
+    t1 = "Merkez Bankası politika faizini yüzde 38'de sabit tuttu. Karar piyasalarda olumlu karşılandı. Dolar kuru günü düşüşle tamamladı."
+    t2 = "Merkez Bankası politika faizini sabit tuttu. Ekonomistler kararın beklentiye uygun olduğunu söyledi."
+    s = build.summarize([t1, t2], "Faiz kararı açıklandı", 2)
+    assert 0 < len(s) <= 321 and build.summarize([], "x") == ""
+
+
+if __name__ == "__main__":
+    for n, f in list(globals().items()):
+        if n.startswith("test_"):
+            f()
+            print("ok", n)

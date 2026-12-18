@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gündem</title>
+<meta name="color-scheme" content="light dark">
+<script>
+try { var t = localStorage.getItem("theme"); } catch (e) {}
+document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+</script>
+<style>
+:root{
+  --bg:#f3f4f6; --bar:rgba(243,244,246,.88); --ink:#13171d; --mute:#5b6572; --line:#d9dde3; --focus:#2a5bd7;
+  --serif:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+[data-theme=dark]{
+  --bg:#0d1117; --bar:rgba(13,17,23,.88); --ink:#e7eaf0; --mute:#8d97a6; --line:#222a35; --focus:#8fb0ff;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+
+header{padding:28px 0 8px}
+.kicker{margin:0;color:var(--mute);font-size:14px}
+h1{margin:2px 0 0;font:700 clamp(34px,9vw,48px)/1.08 var(--serif);letter-spacing:-.02em}
+.tools{display:flex;align-items:center;gap:6px;margin-top:14px}
+.tools button,.tools select{background:none;border:1px solid var(--line);border-radius:8px;height:36px;padding:0 12px;cursor:pointer}
+.tools button:disabled{opacity:.35;cursor:default}
+.tools select{min-width:0;flex:0 1 auto}
+.tools button{white-space:nowrap}
+.tools .sp{flex:1}
+.meta{margin:10px 0 0;color:var(--mute);font-size:13px}
+
+nav{position:sticky;top:0;z-index:5;background:var(--bar);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin-top:12px}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:12px 10px 9px;cursor:pointer;color:var(--mute);font-weight:500}
+nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--c,var(--ink))}
+
+section{padding-top:32px}
+section h2{margin:0 0 4px;font:600 15px/1.2 var(--sans);display:flex;align-items:center;gap:8px;color:var(--mute)}
+section h2::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+.story{padding:18px 0 20px;border-bottom:1px solid var(--line)}
+.story:last-child{border-bottom:0}
+.story h3{margin:0;font:700 19px/1.3 var(--serif);letter-spacing:-.005em;text-wrap:balance}
+.story.lead h3{font-size:clamp(24px,6.4vw,30px);line-height:1.2;letter-spacing:-.015em}
+.story p{margin:8px 0 0;color:var(--mute);font-family:var(--serif);font-size:16.5px;line-height:1.6;max-width:62ch}
+.story.lead p{color:var(--ink);opacity:.85}
+.src{margin:12px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:13px;color:var(--mute)}
+.src a{text-decoration:none;border-bottom:1px solid var(--line)}
+.src a:hover{border-bottom-color:currentColor}
+.dots{display:inline-flex;gap:3px}
+.dots i{width:7px;height:7px;border-radius:50%;border:1.5px solid var(--c)}
+.dots i.on{background:var(--c)}
+
+.empty{padding:56px 0;color:var(--mute)}
+.empty b{display:block;color:var(--ink);font:700 22px var(--serif);margin-bottom:6px}
+footer{padding:36px 0 48px;color:var(--mute);font-size:13px}
+@media (prefers-reduced-motion:no-preference){nav button{transition:color .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <p class="kicker">Günlük gündem</p>
+  <h1 id="date">&nbsp;</h1>
+  <div class="tools">
+    <button id="prev" aria-label="Önceki gün">‹</button>
+    <button id="next" aria-label="Sonraki gün">›</button>
+    <select id="days" aria-label="Tarih seç"></select>
+    <span class="sp"></span>
+    <button id="theme" aria-label="Temayı değiştir"></button>
+  </div>
+  <p class="meta" id="meta"></p>
+</header>
+<nav><div class="wrap" role="tablist" id="tabs"></div></nav>
+<main class="wrap" id="main"></main>
+<footer class="wrap">Noktalar, haberi kaç farklı kaynağın verdiğini gösterir. Özetler kaynakların kendi açıklamalarından otomatik seçilir.</footer>
+
+<script>
+const $ = s => document.querySelector(s);
+const el = (tag, props = {}, ...kids) => {
+  const n = Object.assign(document.createElement(tag), props);
+  n.append(...kids);
+  return n;
+};
+const safe = u => (/^https?:\/\//i.test(u) ? u : "#");
+const fmt = new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", weekday: "long", timeZone: "Europe/Istanbul" });
+const hm = new Intl.DateTimeFormat("tr-TR", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Istanbul" });
+const getj = async u => { const r = await fetch(u, { cache: "no-cache" }); if (!r.ok) throw new Error(u); return r.json(); };
+
+let dates = [], data = null, tab = decodeURIComponent(location.hash.slice(1)) || "all";
+
+function ago(iso) {
+  const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
+  if (m < 60) return m + " dk önce";
+  if (m < 1440) return Math.round(m / 60) + " sa önce";
+  return Math.round(m / 1440) + " gün önce";
+}
+
+function story(s, color, lead) {
+  const n = Math.min(s.sources.length, 5);
+  const dots = el("span", { className: "dots", title: s.sources.length + " kaynak" });
+  for (let i = 0; i < 5; i++) dots.append(el("i", { className: i < n ? "on" : "" }));
+  const src = el("div", { className: "src" }, dots);
+  s.sources.slice(0, 5).forEach(x => src.append(el("a", { href: safe(x.url), target: "_blank", rel: "noopener noreferrer", textContent: x.name })));
+  src.append(el("span", { textContent: ago(s.time) }));
+  const a = el("article", { className: "story" + (lead ? " lead" : "") }, el("h3", { textContent: s.title }));
+  if (s.summary) a.append(el("p", { textContent: s.summary }));
+  a.append(src);
+  a.style.setProperty("--c", color);
+  return a;
+}
+
+function render() {
+  const main = $("#main"), tabs = $("#tabs");
+  main.replaceChildren();
+  tabs.replaceChildren();
+  if (!data) {
+    main.append(el("div", { className: "empty" }, el("b", { textContent: "Henüz özet yok" }),
+      "GitHub'da Actions sekmesinden “Günlük özet” akışını elle çalıştır. Sonraki özetler her sabah kendiliğinden gelir."));
+    return;
+  }
+  const all = [{ id: "all", name: "Tümü" }, ...data.topics.filter(t => t.stories.length)];
+  if (!all.some(t => t.id === tab)) tab = "all";
+  all.forEach(t => {
+    const b = el("button", { role: "tab", textContent: t.name, ariaSelected: String(t.id === tab) });
+    b.style.setProperty("--c", t.color || "var(--ink)");
+    b.onclick = () => { tab = t.id; history.replaceState(null, "", "#" + t.id); render(); scrollTo(0, 0); };
+    tabs.append(b);
+  });
+  data.topics.filter(t => t.stories.length && (tab === "all" || tab === t.id)).forEach(t => {
+    const sec = el("section", {}, el("h2", { textContent: t.name }));
+    sec.style.setProperty("--c", t.color);
+    t.stories.forEach((s, i) => sec.append(story(s, t.color, i === 0)));
+    main.append(sec);
+  });
+}
+
+async function load(d) {
+  try { data = await getj("data/" + d + ".json"); } catch { data = null; }
+  const [y, m, dd] = d.split("-").map(Number);
+  $("#date").textContent = fmt.format(new Date(Date.UTC(y, m - 1, dd, 9)));
+  const i = dates.indexOf(d);
+  $("#days").value = d;
+  $("#prev").disabled = i >= dates.length - 1;
+  $("#next").disabled = i <= 0;
+  $("#meta").textContent = data ? hm.format(new Date(data.generated)) + "'de hazırlandı, " + data.topics.reduce((n, t) => n + t.stories.length, 0) + " haber" : "";
+  render();
+}
+
+function theme() {
+  const dark = document.documentElement.dataset.theme === "dark";
+  $("#theme").textContent = dark ? "Açık tema" : "Koyu tema";
+}
+$("#theme").onclick = () => {
+  const n = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = n;
+  try { localStorage.setItem("theme", n); } catch {}
+  theme();
+};
+theme();
+
+(async () => {
+  try { dates = (await getj("data/index.json")).dates; } catch {}
+  if (!dates.length) { $("#date").textContent = "Gündem"; $("#days").hidden = $("#prev").hidden = $("#next").hidden = true; return render(); }
+  $("#days").replaceChildren(...dates.map(d => el("option", { value: d, textContent: fmt.format(new Date(d + "T09:00:00Z")) })));
+  $("#days").onchange = e => load(e.target.value);
+  $("#prev").onclick = () => load(dates[dates.indexOf($("#days").value) + 1]);
+  $("#next").onclick = () => load(dates[dates.indexOf($("#days").value) - 1]);
+  load(dates[0]);
+})();
+</script>
+</body>
+</html>

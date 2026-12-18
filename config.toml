@@ -1,0 +1,74 @@
+# Gündem ayarları. Konu eklemek için bir [[topic]] bloğu kopyala.
+# Bozuk veya erişilemeyen bir RSS adresi atlanır, diğerleri çalışır (Actions günlüğünde WARN görürsün).
+
+max_age_hours = 36       # bundan eski haberler alınmaz
+per_topic = 8            # konu başına en fazla haber
+summary_sentences = 2    # özet cümle sayısı
+
+# keywords: doluysa haber başlık/özetinde bu kelimelerden biri geçmeli.
+# Feed bazında filter = false yazarsan o kaynak filtrelenmez.
+
+[[topic]]
+id = "trabzonspor"
+name = "Trabzonspor"
+color = "#c4284f"
+keywords = ["trabzonspor", "bordo-mavi", "bordo mavi"]
+feeds = [
+  {name = "Google Haberler", url = "https://news.google.com/rss/search?q=Trabzonspor+when:1d&hl=tr&gl=TR&ceid=TR:tr", filter = false},
+  {name = "NTV", url = "https://www.ntv.com.tr/spor.rss"},
+  {name = "TRT Haber", url = "https://www.trthaber.com/spor_articles.rss"},
+  {name = "Hürriyet", url = "https://www.hurriyet.com.tr/rss/spor"},
+  {name = "Sabah", url = "https://www.sabah.com.tr/rss/spor.xml"},
+  {name = "AA", url = "https://www.aa.com.tr/tr/rss/default?cat=spor"},
+]
+
+[[topic]]
+id = "ekonomi"
+name = "Ekonomi"
+color = "#d9a21b"
+feeds = [
+  {name = "Bloomberg HT", url = "https://www.bloomberght.com/rss"},
+  {name = "NTV", url = "https://www.ntv.com.tr/ekonomi.rss"},
+  {name = "TRT Haber", url = "https://www.trthaber.com/ekonomi_articles.rss"},
+  {name = "Hürriyet", url = "https://www.hurriyet.com.tr/rss/ekonomi"},
+  {name = "Sabah", url = "https://www.sabah.com.tr/rss/ekonomi.xml"},
+  {name = "AA", url = "https://www.aa.com.tr/tr/rss/default?cat=ekonomi"},
+]
+
+[[topic]]
+id = "siyaset"
+name = "Siyaset"
+color = "#5b8def"
+keywords = ["meclis", "tbmm", "cumhurbaşkan", "erdoğan", "chp", "ak parti", "akp", "mhp", "dem parti", "iyi parti", "özgür özel", "bahçeli", "seçim", "muhalefet", "bakan", "kabine", "anayasa", "parti"]
+feeds = [
+  {name = "AA", url = "https://www.aa.com.tr/tr/rss/default?cat=politika"},
+  {name = "NTV", url = "https://www.ntv.com.tr/turkiye.rss"},
+  {name = "TRT Haber", url = "https://www.trthaber.com/gundem_articles.rss"},
+  {name = "Hürriyet", url = "https://www.hurriyet.com.tr/rss/gundem"},
+  {name = "Sabah", url = "https://www.sabah.com.tr/rss/gundem.xml"},
+  {name = "Cumhuriyet", url = "https://www.cumhuriyet.com.tr/rss/son_dakika.xml"},
+]
+
+[[topic]]
+id = "futbol"
+name = "Futbol"
+color = "#3cae7a"
+keywords = ["futbol", "maç", "gol", "transfer", "süper lig", "şampiyonlar ligi", "avrupa ligi", "galatasaray", "fenerbahçe", "beşiktaş", "uefa", "fifa", "teknik direktör", "derbi", "milli takım", "premier lig", "la liga"]
+feeds = [
+  {name = "NTV", url = "https://www.ntv.com.tr/spor.rss"},
+  {name = "TRT Haber", url = "https://www.trthaber.com/spor_articles.rss"},
+  {name = "Hürriyet", url = "https://www.hurriyet.com.tr/rss/spor"},
+  {name = "Sabah", url = "https://www.sabah.com.tr/rss/spor.xml"},
+  {name = "AA", url = "https://www.aa.com.tr/tr/rss/default?cat=spor"},
+]
+
+[[topic]]
+id = "bilim"
+name = "Bilim"
+color = "#9b6bdc"
+keywords = ["bilim insan", "araştırmacı", "keşfet", "keşif", "nasa", "uzay", "gezegen", "teleskop", "kuantum", "iklim", "fosil", "gen ", "ilaç", "tedavi", "yapay zeka", "çalışma", "deney", "fizik", "biyoloji", "astronomi"]
+feeds = [
+  {name = "Evrim Ağacı", url = "https://evrimagaci.org/rss.xml", filter = false},
+  {name = "TRT Haber", url = "https://www.trthaber.com/bilim_teknoloji_articles.rss"},
+  {name = "AA", url = "https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji"},
+]
