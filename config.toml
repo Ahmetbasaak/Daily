@@ -3,7 +3,13 @@
 
 max_age_hours = 36       # bundan eski haberler alınmaz
 per_topic = 8            # konu başına en fazla haber
-summary_sentences = 2    # özet cümle sayısı
+summary_sentences = 2    # yapay zekâ yokken özet cümle sayısı
+
+# Gemini ücretsiz katman. Anahtar GitHub'da GEMINI_API_KEY adlı gizli değer olarak tutulur (dosyaya yazma).
+# Modeller sırayla denenir: biri yoksa ya da günlük limiti dolduysa sıradakine geçilir.
+[ai]
+models = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash"]
+pause = 4                # istekler arası bekleme (sn), dakikalık limiti aşmamak için
 
 # keywords: doluysa haber başlık/özetinde bu kelimelerden biri geçmeli.
 # Feed bazında filter = false yazarsan o kaynak filtrelenmez.
@@ -53,6 +59,7 @@ feeds = [
 id = "futbol"
 name = "Futbol"
 color = "#3cae7a"
+exclude = ["trabzonspor"]   # Trabzonspor haberleri kendi bölümünde
 keywords = ["futbol", "maç", "gol", "transfer", "süper lig", "şampiyonlar ligi", "avrupa ligi", "galatasaray", "fenerbahçe", "beşiktaş", "uefa", "fifa", "teknik direktör", "derbi", "milli takım", "premier lig", "la liga"]
 feeds = [
   {name = "NTV", url = "https://www.ntv.com.tr/spor.rss"},

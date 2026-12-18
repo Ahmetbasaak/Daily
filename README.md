@@ -1,6 +1,8 @@
 # Gündem
 
-Her sabah 07:00'de (TR) seçtiğin konulardan Türkçe gündem özeti üretir ve bir web sayfası olarak yayınlar. Ücretsiz, anahtarsız, sunucusuz.
+Her sabah 07:00'de (TR) seçtiğin konulardan Türkçe gündem özeti üretir ve bir web sayfası olarak yayınlar. Ücretsiz, sunucusuz.
+
+Özetler Gemini ücretsiz katmanıyla hazırlanır: GitHub'da `GEMINI_API_KEY` adlı gizli değer (Settings > Secrets and variables > Actions) tanımlı olmalı. Anahtar yoksa ya da limit dolarsa otomatik olarak daha basit cümle seçme yöntemine düşer.
 
 Çalışma şekli: GitHub Actions `build.py` çalıştırır, RSS'leri çeker, aynı olayı anlatan haberleri kümeler, çok kaynakta çıkanları öne alır, kaynak açıklamalarından özet seçer ve `docs/data/` altına JSON yazar. GitHub Pages `docs/` klasörünü yayınlar.
 

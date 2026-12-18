@@ -56,6 +56,37 @@ def test_image():
     assert [i["img"] for i in r] == ["https://cdn/x.jpg", "https://cdn/y.png", ""]
 
 
+def test_article_text():
+    ld = '<script type="application/ld+json">{"articleBody":"' + ("Birinci cümle burada. " * 30) + 'Ünlü \\u00fc harfi."}</script>'
+    assert build.article_text(ld).endswith("Ünlü ü harfi.")
+    p = "<nav><p>" + "Menü " * 30 + "</p></nav><article><p>" + "Haber metni cümlesi burada yer alıyor. " * 3 + "</p><p>Tüm hakları saklıdır. " + "x" * 80 + "</p></article>"
+    out = build.article_text(p)
+    assert "Haber metni" in out and "Menü" not in out and "hakları" not in out
+
+
+def test_parse_json():
+    assert build.parse_json('```json\n{"a": 1}\n```') == {"a": 1}
+    assert build.parse_json('Tamam: {"a": [1]} bitti') == {"a": [1]}
+
+
+def test_ai_cluster(monkeypatch=None):
+    items = [mk("a"), mk("b"), mk("c"), mk("d")]
+    for it, s in zip(items, "ABCD"):
+        it["src"] = s
+    orig = build.gemini
+    try:
+        build.gemini = lambda p, c: {"gruplar": [[0, 1], [1, 2], [9], "x"]}  # 1 iki grupta, 9 geçersiz
+        cl = build.ai_cluster(items, {})
+        assert sorted(len(c["items"]) for c in cl) == [1, 1, 2]  # (0,1) (2) (3)
+        build.gemini = lambda p, c: None
+        assert build.ai_cluster(items, {}) is None
+        build.gemini = lambda p, c: {"haberler": [{"id": "0", "baslik": " B ", "ana_nokta": "N", "ozet": "Ö", "detaylar": ["x", "", "y"], "yeterli": False}, {"id": "zz"}]}
+        r = build.ai_summarize([dict(id=0, heads=[("A", "t")], texts=[])], {})
+        assert r == {0: dict(baslik="B", ana_nokta="N", ozet="Ö", detaylar=["x", "y"], yeterli=False)}
+    finally:
+        build.gemini = orig
+
+
 def test_summary():
     t1 = "Merkez Bankası politika faizini yüzde 38'de sabit tuttu. Karar piyasalarda olumlu karşılandı. Dolar kuru günü düşüşle tamamladı."
     t2 = "Merkez Bankası politika faizini sabit tuttu. Ekonomistler kararın beklentiye uygun olduğunu söyledi."
