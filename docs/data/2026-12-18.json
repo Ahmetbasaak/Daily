@@ -1,43 +1,51 @@
 {
  "date": "2026-12-18",
- "generated": "2026-12-18T22:59+03:00",
+ "generated": "2026-12-18T23:11+03:00",
+ "diag": {
+  "ai": "off",
+  "notes": [
+   "GEMINI_API_KEY tanımlı değil"
+  ],
+  "texts": "40/40",
+  "google": "0/3"
+ },
  "topics": [
   {
    "id": "trabzonspor",
    "name": "Trabzonspor",
    "color": "#c4284f",
    "pulse": [
-    0,
-    3,
-    8,
     1,
-    0,
-    0,
-    0,
-    0,
+    9,
+    11,
+    1,
     3,
+    0,
+    0,
     5,
+    6,
+    5,
+    6,
+    5,
+    1,
+    3,
+    2,
     4,
     5,
-    1,
-    2,
-    1,
-    2,
-    1,
-    8,
+    5,
     6,
+    22,
     14,
-    21,
-    6,
     10,
-    8
+    7,
+    10
    ],
    "stories": [
     {
-     "title": "Trabzonspor, sahasında Galatasaray MCT Technic'i mağlup etti",
-     "orig": "Trabzonspor, sahasında Galatasaray MCT Technic'i mağlup etti",
+     "title": "Trabzonspor, bitime 19 saniye kala Galatasaray'ı geçerek 5 maç sonra nefes aldı",
+     "orig": "Trabzonspor, bitime 19 saniye kala Galatasaray'ı geçerek 5 maç sonra nefes aldı",
      "key": "",
-     "summary": "Enes Sansar 18 Aralık 2026 • Güncelleme : 18 Aralık 2026 Fotoğraf : Enes Sansar / AA TRABZON Türkiye Sigorta Basketbol Süper Ligi'nin 12. haftasında Trabzonspor ile Galatasaray MCT Technic, Hayri Gür Spor Salonu'nda karşılaştı. Trabzonspor'da Keene, Galatasaray MCT Technic'te ise Ivanovic'in etkili performans…",
+     "summary": "Türkiye Sigorta Basketbol Süper Ligi'nin 12. haftasında Trabzonspor, sahasında Galatasaray MCT Technic'i 80-78 yenerek ligde 5 maç aradan sonra galibiyet aldı. Trabzonspor'da Keene, Galatasaray MCT Technic'te ise Ivanovic'in etkili performans sergilediği periyodun son bölümünde sarı-kırmızılı ekip üstünlüğü ele geçirdi. Trabzonspor: Harrison 7, Boston 19, Yiğit Arslan 6, Cook 13, Manek 6, Keene 24, Tolga Geçim 2, Ali Can Güney, Şav, Terry 3, Rıdvan Öncel Galatasaray MCT Technic: Robinson 8, Hazer 9, Metu 13, Ballo 6, Ivanovic 16, Berkan Durmaz 5, Can Korkmaz, Smailagic, Buğrahan Tuncer…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -58,12 +66,16 @@
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTZfeENFTHNaQjkxT00zNlc5M1NXeEE5V2xsX3RHU1M2QW05dk9TbHJST2VGSzRYd3pWOWhWcnhPOWRjQ0dqdVVmazVENjdjU0dyUkw4SmI2aUVSYlAwTHl6T3czQXpVWnY5UnVBdE90YWFnZjVoRk53UFlmd083dnBGbGxTbGJtbjNMRHhvRC0?oc=5"
       },
       {
-       "name": "Sabah",
-       "url": "https://www.sabah.com.tr/spor/basketbol/2026/12/18/trabzonspor-derbide-galatasaray-mct-technici-devirdi"
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/potada-kazanan-trabzonspor-galatasaray-i-devirdi-p390861"
       },
       {
        "name": "Habertürk",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmd5RkZ6amt4SVl2Nk1rMVhXWHhQUlBhNmlnWkpYbnV0dW1FdzhJUEZ4ekxxVmRDczJyVXdlcGF3X2hMS2dUUkJ3dHVaaEJPQkRuMThfVTUtTElqS3k2dVhoTkJtMGpVbDFLRzRtZW11QmZMRWNIZ0U1WEV5UTZxdDlQX1VWRGhMR25IWDN1ZXg1WXpkSlE?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/basketbol/2026/12/18/trabzonspor-galatasaray-mct-technici-son-topta-yikti"
       },
       {
        "name": "AA",
@@ -78,32 +90,115 @@
        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUpjQlhLSUhRczc2LTFaQXNDMGRlZ3hFRjJtTjZGcWpUMFZEcnM3RFFjQzcyUDN3Yi0wRkViYnlMZW9Xdnh6WGNvT1FBY2pvOUU2YzhhOVBsZDRKQkVpWVBjeE1PbVI5YWxNS2p4OFZBR3hyX25xbXdoRUFyRkduWmxQOEdacWFLQ3lya3FBMHVsNm9PLWJEQ3BTXzR1TzlFT2VUakoyWW13eDQ?oc=5"
       },
       {
-       "name": "Haber61",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUQwWlRkeDFtb29YZENjeU80MnlSOVNYYlFxQlZTSjlkWlRmSFkwZlZIc1NlRXFpWXhrX2w5eGRab0tSVjc1SFF1U0VYc21rUmhwUHYxdkdtcXZTWF9TN1piVndreTlMb1NmQjJiaUFjSWtBaHlBMGxEZ1dHbFRnNFBQTFRQQ2E1VDlIT2NYbFhLbmwycXViTGJGQk9EeFE?oc=5"
-      },
-      {
        "name": "Eurohoops",
        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeEdMSnl6VFFaWURqVVRXYnJZcjFJNmt6cldQdzl6ZXhQMzJNMHUxci1scFBFWTBsMVozZks3TFJpNnJzcWZxRElPRzZhQml1WXRoT0dPd3A2VTB3YlpKQmx0QUU1SnVreWVPMnFReU1ZSUJjbGJqMlM2emIzQVY4OXJFaFhmWEdEUHo0ZG45M1ozcG1DakJZZ3FvQ0NDRlFMSVhzR09HUWhvNGc4SW9aTE8wLXY?oc=5"
       },
       {
        "name": "Doğubayazıt Gazetesi",
        "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQOU00ZVZjci0xUFEwMEl4RDlHMC1ZRGxoNFdRMFlidlV3T2RQbTJmbU54ZXAyVWI0RmJHWGE1Q2x6d3IwUGdUMHM3d2dXWm9aMV9MemxFdVZBUTFVSWNLZ1ZDNURZZU9rWlNJQ1M0aHRfQ0wxMVBlWC1PYjVDX2lyUTNDSVNYcm9ETi0weDh3b2xGVS1CTkJDelotUVpHMzZfRk1sRkc3aE5SODhEX1lzRXJsUG9pS1BBZlNSZFc0dFBfeGptSDhYdzl1d0tUekljbjZlaGNTTVBtVzlUbGF3cU8xdWlvYVpLMUZIX0piTEtHRWduRGtCbWo5aHpmazFUX1hyWlN5NURURGJZWWIwWERKM1FpVUtVN0t2YXJWdnh2ZmxReU56LWdQUHpodTd6SDhDQU9oaTRzbjBjMzUxVXh3MVZneVBtVERfcw?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa3VaRFJtcjl6ZXpCeHZYZ1RabEt5MEFRb0Qxb0ozM3VncE5HY3BweDV6OHRjSzV0d25HcGZncjNWUkJVYVhiNFFEZE9xdWV2cXBmSm9BWncySjFJc3hQTE5KYVgzcFpsVEZIb2ZfVThWUVdCcTdxLVF0UW03N3lBb0VHTDJWN3VzbEdjdzlQbUF6eUlF?oc=5"
+      },
+      {
+       "name": "AA on MSN",
+       "url": "https://www.msn.com/tr-tr/spor/other/trabzonspor-sahasında-galatasaray-mct-technici-mağlup-etti/ar-AA2jSB4z"
+      },
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://www.sozcu.com.tr/potada-kazanan-trabzonspor-galatasaray-i-devirdi-p390861"
+      },
+      {
+       "name": "T24 on MSN",
+       "url": "https://www.msn.com/tr-tr/spor/basketbol/trabzonspor-bitime-19-saniye-kala-galatasaray-ı-geçerek-5-maç-sonra-nefes-aldı/ar-AA2jT7FV"
       }
      ]
     },
     {
-     "title": "Trabzonspor son 16 turunda kiminle oynayacak, belli oldu mu? Muhtemel rakipler ve kura tarihi!",
-     "orig": "Trabzonspor son 16 turunda kiminle oynayacak, belli oldu mu? Muhtemel rakipler ve kura tarihi!",
+     "title": "Trabzonspor'dan sponsorluk açıklaması!",
+     "orig": "Trabzonspor'dan sponsorluk açıklaması!",
      "key": "",
-     "summary": "",
+     "summary": "Papara'ya bugüne kadarki iş birliği ve destekleri için teşekkür ederiz.' ifadeleri kullanıldı. Teşekkürler Papara Papara ile Kulübümüz arasındaki reklam ve sponsorluk iş birliği, yapılan müzakereler sonrasında varılan karşılıklı mutabakat ile sonlandırılmıştır. Trabzonspor Kulübü, Papara ile sponsorluk anlaşmasının karşılıklı mutabakatla sona erdiğini duyurdu.",
      "points": [],
      "ai": false,
-     "thin": true,
-     "alts": [
-      "UEFA Konferans Ligi'nde Trabzonspor'un muhtemel rakipleri belli oldu - Trabzonspor - Spor Haberleri",
-      "Kızılyıldız-Trabzonspor maçı kaç kaç bitti? Trabzonspor'un Konferans Ligi'ndeki muhtemel rakipleri belli oldu!"
-     ],
-     "image": "",
+     "thin": false,
+     "alts": [],
+     "image": "https://im.haberturk.com/l/2026/12/18/ver1797611949/3936111/jpg/1920x1080",
+     "time": "2026-12-18T19:55+03:00",
+     "sources": [
+      {
+       "name": "12punto",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREpndms5c1ZmcjdZTVdkZnViMFZBMTZQZkFOa1NkUXlaMjRCcjhPM3YwWnlZeGEtRmFHc1BfcjdMaFJJNm16cG1kNnR4Q3VmSkl1cGVXdVFpMHhrLVNWX3JYVHFaUDk2MS1RSUpOVk8xNlIwQzU0N1ZwbklWR0p4ZnlWSW53YlFGbnlISU5WWnlTTTBOMXhPd0JwNTA5Q2FYMk9YRkhPZTRwUWk5RHZScGFmUjkwZUN5Q2lrRDVkYW8?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzZseU4tRElJMEFVcEV0N1hxcTA1WXNYYWVES1JSOUR0UUZwQTZEMFdveV96LW9pdW9YVThmeVJhMVZTQ2F5eWNzMUZGRGNPZDNVNzRqTUwtc2FvVk9KSnp2NzIzNFlyWndLSzJoUFo3MDNlV2xPcU4zSExVSHFuUkpzeFdLNDFzMlJFN3M1ajhsWnQ5cDVpaDNSNkFLS2JZT2t5cWh3?oc=5"
+      },
+      {
+       "name": "NTV Haber",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjhCalc5bExsWXdNaVJZZ21BcXo3VV9nZjZsUkFZek0yRlZSZXFBdXJzMXZiTDJHTXVXODEzUkd3OWN1QW9BcXgzN1dfLXgwYlN1a09VSHR1Q3JSWEZvUzN4ZU1CaFhNOGRhU3FVVGNJV0NHWWRjc21xelZpVjNISFc3Z0FCVmczTjZfeDlkNE1tanh6TzZrc195aFRUQW9ZcWc?oc=5"
+      },
+      {
+       "name": "Haberci TV",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYUNUS1RpWGlDdlNJcUtmSGJLOTBxTE1sdF9iMTNlT2xmbGVOUjYyajgyM0ZjOXl5ZUt2eWxrWERDWU96UzVsUTRHdHBERTF4aVZ4SUhlVjZoOTBSdG9nX2xIdElzMzNzalNUb1ItN3BqM2N1Q19VQ05SQl96cGxIYndRbzhHSjBIMVhBNExNWXE4eWM?oc=5"
+      },
+      {
+       "name": "Nefes Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlduMVgwUDhMamF4OUJmSDlMR05SeWhqbk0wYXJ1RXU4c2pOakhFcjZkSE1JUTNkVGxFdEd2REhOeUZXOWsxZUotcUhsVGpLR0JsR1dFVDUyQS1nVmNNVUR6TmpIbFBSLVFsdlRaeW5WY1lwS3VUWlJNaFBkUlB4c3V3?oc=5"
+      },
+      {
+       "name": "beinsports.com.tr",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wRTNtX1pBbTMzT2VJSFNlYnlhbm9yNzBESVc3R2l0QWxTMEFiZUxyOXVxVHZ6dGhsdGpzVW5SU3lzcW05Z3JpcmFlell3eDF4YVBlNUNNZ0pQUVJEZkhJWWN6ZGt3MVRPbFZGdXZlMGVzamcwY2hhVHBR0gGCAUFVX3lxTE5LR2cwQi1JWGJkempPV2hPTjZGckFZWFk1OTBDT1BoZG5Jd0hWVlczZGhZaGlVS2c4Nm85ei1zM1d3ME5vQWlRLXhsMUFETUliSHRGbEw1WlRqQzh6aFFJcEN4dlBUNHBicjBJNmF0MnBvamNxeVA0TXdxU0VrZjZ1MUE?oc=5"
+      },
+      {
+       "name": "Sporx.com",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFZZYmQ1UlZYS2g3Q0poell1QnNQcTk2TUVQdnoyNnY4djVZWjl4NWl4NnFoZkFsS3o4dktHRkZ1MGRJMjQzUVdBRUxEREFQUW8wc05LbzJnS0dqOEpFQk1EOWxhbzdBTmhXQW4ycWJkZ0dTNU43QUFqZjhMdG9CS3VKZ2Q2Zm1sREdaVndERmQxbGlKb1VQTEhmZ9IBngFBVV95cUxQVmZGdEY5R3RtNXpfcjB1QWtQTGh1STVLeExLQ0U0TW1ScUJ2MmJ6MElBcGl3MkxKSjdUQ0ZpUk56dW5LTktuSVU3MmdXb2RCTUN5eExFTmI3czVJOXNNX0lMOW1SWjBVRmxLcWVtZmxDenpSNFRBMzJOR1h6dTBzR2lkbDl5MGo5cmZBTGtuUVgtUEM2UlBzX1NrQXkwQQ?oc=5"
+      },
+      {
+       "name": "Canlı Gaste",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaHExb3ltNUgtdmhuYURBdzJ5ejRNa1diNnhrYXJpZlAwY1RVdUMwS091dmxYN1lUNFp2Yl9FakY4S1RCSHMtZERJZWR3TndHX25FcGQ5UTBQbjV0SFRhd1p6T2Q5Z2s1NDJmeWN0RkU2X2lHQWdxdFhHNlhMNFg2cnBIQ1BCaVpBM2JxaUpyckNsMWxIOFE?oc=5"
+      },
+      {
+       "name": "A Haber",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQmw0TmdubEs3SjZnUGQ5OWFZT3lJbU5VZE5CNjVpMWJraXR1cUhRZzlseEJLWnlDeFk0eFpXVmJ0RFpiODJzSlQtUlRBQ1JnQUVRR1dkaXE0dFk2YlVCLWR4VUVDWjNoU0xJN2lsaDFJR3F2ejZ3YjloMkF3SjgxdFA1Vk1OeEROSzNzQkVGZHBDazdJS1NLdUhTVzFvUkhrS2ZrajVocnNQVmlmT25J?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/18/trabzonspordan-sponsorluk-aciklamasi"
+      },
+      {
+       "name": "Haber 7",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnVocWR6X1k3Yy1rVEg0ZjBuY3pOX3NLN09PU1dGSHoyOUdBUTdiZ0JzWGRGYUE1Zm94MjdTdktnSWhkekcxcmxqS09qSTdKcldwdUlvMG5UalNqSHEtdFR1SW5ycnBxaFVra1hCSEt3V3hTMnZpTDFpRjFtaE9IYTNCX04wVzRMbXkzNU5DelQyamt3WHZYanBNb3k1cDRnQWFWR21ieHM2QXdTQ1Rn0gGvAUFVX3lxTE9KdWhxZHpfWTdjLWtUSDRmMG5jek5fc0s3T09TV0ZIejI5R0FRN2JnQnNYZEZhQTVmb3gyN1N2S2dJaGR6RzFybGpLT2pJN0pyV3B1SW8wblRqU2pIcS10VHVJbnJycHFoVWtrWEJIS3dXeFMydmlMMWlGMW1oT0hhM0JfTjBXNExteTM1TkN6VDJqa3dYdlhqcE1veTVwNGdBYVZHbWJ4czZBd1NDVGc?oc=5"
+      },
+      {
+       "name": "Haber Global",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYWw5VFlEMER2TlQwZ2N3QVVBbDYxQzJzQm5iRnhfUm1sZjc3NGFRR0dtMjR0VFlpLWowcVpKT3ZWalQza1J1Y3JhdnM2c1JZLXRJR1F4VklpeS1RUmF5ZVZZU1p5YXQxSEVHRFc2ek01TWhXV1A3SnN3NUx2RDhQZEpQblFEYVFNWmtLbTdVU1UxRFZRZENoc1dpbHRDX1l1RUE?oc=5"
+      },
+      {
+       "name": "DHA | Demirören Haber Ajansı",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUl9tNFRVSlhYX05wa1VoXzVTaVJvSVFld2s1eWE0TVAzdE1lUVJfX1JTLWtJcmFqSFcxWHhQYXpKcElXbmoyeUpNQlNmbGFJeTBzQ3B0SVRaUFZUX0lia1ljQTJpR0pIZ3hFdV91LUg1SUhHU25lMjdmUXlhNmZSTnNxcVo2bF81RGF3dG04Qnp6RVlHV2lWb3FqdnByOVU?oc=5"
+      },
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOWlzR3Z2eUpVdEJnYVJRenRnN0RhYlRNUUlyLXptaTFYQTJuUy1XbGNUS3U3QUIyT1JtU1dpSE9VRi1ndFNnYVJJR1BJeWJZeEFGckVnMnlvcUJnRDdRMEpscVpBMVBRQlcwXy1aMUN3dVhldDNuRkJIeDBlTWlCOVRfMHE1bVZMNDJuMzBvUEFfbWpXWksxZEx3dENYUQ?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTWxKb0YzR09zTWFJOGxEY3NuTlhxQzd6RlBDMW1RRHJsWGRlT0paY2MwVjhiV29mTnc1NDE2S3ZzM2ZjRDk4bHJiZ1Y5QVF1aHRyZnN0ZWNJWlB5Nk9RVk1vQWNQLXRzaHdPekU3SUtMNVZvc1cxamR6WklTX0tmbWY2MVlMYTRXMTF0TlVHSHN0d1U3OVJPVXB1a2t4UjZpWXd0RVNWWG44RmJm?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor'da Paul Onuachu'nun Kızılyıldız'a attığı gol ofsayta takıldı!",
+     "orig": "Trabzonspor'da Paul Onuachu'nun Kızılyıldız'a attığı gol ofsayta takıldı!",
+     "key": "",
+     "summary": "İŞTE O POZİSYON: Aral'ın harika getirdiği topta Onuachu'nun golü ofsayt nedeniyle iptal edildi. https://t.co/dzKJ7glwVy — TRT Spor (@trtspor) December 17, 2026 Gelişine güzel bir vuruşla temsilcimiz Trabzonspor'u Belgrad'da 1-0 öne geçirdi! ⚽️ https://t.co/J1FHKDR2Zb — TRT Spor (@trtspor) December 17, 2026 64. dakikada Kızılyıldız, Bamba Dieng'in golüyle skoru 1-1'de eşitledi. İŞTE DIENG'İN GOLÜ Kızılyıldız, Dieng'in attığı golle beraberliği yakaladı. https://t.co/lwNf8xzNfE — TRT Spor (@trtspor) December 17, 2026 İŞTE HANDEL'İN GOLÜ Kızılyıldız, Handel'in golüyle 2-1 öne geçti.…",
+     "points": [],
+     "ai": false,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.bing.com/th?id=ONUT.EX3G5anlli5U_3wSWi9UZA&pid=News",
      "time": "2026-12-18T17:41+03:00",
      "sources": [
       {
@@ -131,89 +226,95 @@
        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUF1ZE9wMFhka3FsLTVKZlJGN2w4alpIMFp4TGZzQ1dUMVlCMlVqWnJ4WTJVOWN1X2VfUm1KYnpBcUtWR0hwekJrSkNUR0RaQnpsc2h5ZW5MeFlWRDVDM3ByXzVtLWdxN0tFVUNHcTNIc0o0S1pGZ2wzZG5EZU9US3hYY2lkTTRKdE55YUNzZWZVczV2Sk1Bb0V2TDBLOFBFanhZZlR2dGJSQkhjNUhj?oc=5"
       },
       {
+       "name": "Milli Gazete",
+       "url": "https://www.milligazete.com.tr/konferans-liginde-dogrudan-son-16ya-kalan-takimlar-hangileri-trabzonspor-kacinci-sirada"
+      },
+      {
        "name": "beinsports.com.tr",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUnV0b0dXZDNna3lwLXU2SnlmQ0tlWVkydjVpS3BjZ0VPS0Y2VzdxYTBwbGRwMUhlV2hPd2pqRmlfNmt0OEdpMkF2RzRVZnpMUVlKOFRIM2t6OHJFUGdmaEdOTWJBTDZLY0RHT3NVbHBCc3FhR2wycnhuT1pjYlFaRVdNcnNyTkZoMmFweDZtRkJLSmNGVXFjVUZ2SzUxZnVBT3pfeVp30gGuAUFVX3lxTE1rODZUT3VJMXZrbDlMV3V3cVhyZ01DYkN0QmJFaXlRNzhPY3NXWnFJaWtkMTlIZlhrMHRjRlFwMWpha1dtTUtMS3V2TlVJRkRUZ2lHRFp5THJCRS0xMDhKUnl0dlhlNDE2N1dFaXM1b05RdTRsTWkycU5NR29hOWdocWVBcmJrcEN3dHJQcG0tWk1jbDNrOHFPS3lFTXlvYTdPX29aR2F3Y0VUcWoxZw?oc=5"
       },
       {
-       "name": "Diken",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY185LTZ4YV9tUTVQM001Y2RUU2h0bEVRMEdrS2ZKYlpXbHU5a0hXTE1EeWtsNW00aENyXzN6S2FXeE9YQWpvQmpsc3NHQmlxa3k4VjB4SE9lSDFmWnRSTzF5ZzJZeTNOZ3hiUERVcy1OMUdZX0J5ejd1SFNSRXFCUGRYVHZOejZWLXFua1VXd3NFNFFmT0lXa1dR?oc=5"
+       "name": "Habertürk",
+       "url": "https://www.haberturk.com/bilgi/foto/kizilyildiz-trabzonspor-maci-kac-kac-bitti-golleri-kim-atti-trabzonspor-kacinci-sirada-kac-puani-var-3935833"
       },
       {
        "name": "Sözcü Gazetesi",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDNXcVlTeEhuUkwtLWUxb1VLUzNUYXNzc0F1QmI2bHJybEpsOXNlalFFMmNxWW1tbkhTeHBjRHFiRGRzcU9fNmZBNFVYZjEycVM0em96SzJ1NDZqNTNXbUNEQW10Nk9nUTRTakdsLVNHNUpkMnRmQ2hxRk1OWDdnNjc4Q09VNEdvakZDZTA2UkJPeDJhRW8za1hCaU9Fb1U?oc=5"
       },
       {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/17/trabzonspor-kizilyildiza-maglup-olsa-da-son-16-biletini-aldi"
+      }
+     ]
+    },
+    {
+     "title": "İşte Trabzonspor'un son 16 turu muhtemel rakipleri!",
+     "orig": "İşte Trabzonspor'un son 16 turu muhtemel rakipleri!",
+     "key": "",
+     "summary": "Bununla birlikte Trabzonspor 7. sırada lig aşamasını tamamladı ve ilk 8'de yer alarak play-off turunu otomatik atladı. UEFA Avrupa Konferans Ligi'nde lig aşamasını 7'nci sırada tamamlayarak doğrudan son 16 turuna yükselen Trabzonspor'un muhtemel rakipleri Getafe, Hearts, Nordsjaelland ve Kopenhag oldu. Trabzonspor, lig aşamasını 9 ve 10'uncu sırada tamamlayan takımlarla 23 ve 24'üncü sırada tamamlayan ekiplerin oluşturacağı play-off eşleşmelerinden birinin galibiyle karşılaşacak.",
+     "points": [],
+     "ai": false,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.bing.com/th?id=ONUT.StoG4OpBtSKyCvJ8_E4Bhw&pid=News",
+     "time": "2026-12-18T17:37+03:00",
+     "sources": [
+      {
+       "name": "CNN Türk",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbUYxdGczTWtQdFdyVUVkcHotRFFuMGxlb0x5eXctSXJmNURSZzU5b1RZY29jcHNmSF9OLTVCRVE5RHk5djlMZVloaF94MFlyY18yVVh2YzJqaG96OE51emR1TXBNbWR5TlJqb0IxV0pISERmZTRKT2hKMXhFNDNUcFUzdHNYWXpfanRSTXlJd0xVRjh3Z0UxVzE5bXZYYmtfODE3ZEdEc3g3OW5KZ0JOeExpMnFNdVlJMWVScVdVRnl0aEdqRmVoalh2Y2YwTDZPSkZYNE12cXdidmlscGRsWUw4ekktU2dtTi05ZGV0MEVxdw?oc=5"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSGlqQll2dk1PMFB0MjRvSXVXTG5jQjlmSFFRYkd4eC1iWHgtc0JGTHVVNWszRWZEcHJ1R1pzc0JPeDg4NExsR1V5UFktQmtuY28wQVdtOERqV2VwaGpUeDdiUGpiRzBXbG5lVzNhVGJNWF91QVVnWHpDYi1mUlJRYTc1Z0FTZGxLaHFzWWhFLW1Ldk9TdGxPdDgwSEFyRmV0dThNWDdjYzFXMXUzaDBJRFNBNjUwbUlyUTExdzJwMkhua3lXSVlmMkJGc2thNmVvS3ZUM0t5VzYxRWFOTkhQZ2xtb2pic3VZWFVTRU1TWlE?oc=5"
+      },
+      {
+       "name": "CNN TÜRK",
+       "url": "https://www.cnnturk.com/spor/futbol/trabzonsporun-muhtemel-rakipleri-uefa-konferans-liginde-trabzonsporun-muhtemel-rakipleri-kimler-temsilcimiz-son-16da-3508845"
+      },
+      {
+       "name": "Diken",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY185LTZ4YV9tUTVQM001Y2RUU2h0bEVRMEdrS2ZKYlpXbHU5a0hXTE1EeWtsNW00aENyXzN6S2FXeE9YQWpvQmpsc3NHQmlxa3k4VjB4SE9lSDFmWnRSTzF5ZzJZeTNOZ3hiUERVcy1OMUdZX0J5ejd1SFNSRXFCUGRYVHZOejZWLXFua1VXd3NFNFFmT0lXa1dR?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://www.haberturk.com/spor/foto/trabzonspor-un-konferans-ligi-son-16-turundaki-muhtemel-rakipleri-belli-oldu-3935868"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR3JkczhrQ1JDWDduekxBTEVUWmhoU3FQNmQxY2VGQ0xXa1pWa1ZCalVmUjhQUmRyaEJ6Zm9ZWHdFLWExZVFvZ1lEZ2pNOUQ5ekNreTVObHBzMURwWlVTemVLZENpLTM2bXNMRmRhX0t1V0s1amFScHBGdFJsSGl6QldwSWsyQnNFX05kUzBRVnZ5R0xaSXE5V21zYUItc1ExZU1Bb0tmYw?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/17/iste-trabzonsporun-uefa-konferans-ligi-son-16-turundaki-muhtemel-rakipleri"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd1FXTXI1Qk9YeTRtTnFFNmZKdk4xMFcxZG5SN2MwTFpiUWxCTHpRMzVMS2VwY2xkRE1vaWZ1bGU1S3hOaUlFUkhaaG9XRDllOEl6WHBocmlUcHd3aVAxOFc5U09KYWNaVm83RXZmUHV4MTBOSExBT0cxb1JOdjlRMWJxREk3VzRWQ2hCbUl0Qy1zNVUzenh4VTBHNzBObTJ4bzhWYk1GQWs?oc=5"
+      },
+      {
        "name": "NTVSpor",
        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1Nsb3N5OWVORHRJenNYdUlMT0RjOTBkNFhNY092Z3lSZC1rM2syOWxod1IxbVZ1bnlsWG5JUm0zUmo1ZC1hSGVRQ0RRNVVQV2ZZX1lqM1lIZmVSaV9NMjNSTEVsNmJqY0tVdjJlQVFIWEhNVEVOdlc0VWRSWkRSZVo2NE80bG9yUFVMRlRCRmtKNUhLQXQ1LUstcEZrVUlxeW1naVRJdkLSAa4BQVVfeXFMT3hEeEx2elZuZkFvd2V1MFVFd0IxRjRWWEpIb1c5NmVGUDN4bU5OWW9PaHN2bjVOY2xtblNFd05Ca1RQVWQtYkpQbHYzV2RuclhHVm45Ty1SUWhOMzF3Tm9ObVczWUJsMlRLM3RjTWlDbW5uMjI1bV82N0p0RjdBQkxfM3JHZU9GYk5NQXBQcUd1cDhOTG1WR055RXVLQnVwaUxEY0JncVZsMExMVVRn?oc=5"
       },
       {
-       "name": "Habertürk",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaVNBMnZoYWpXQk1sREtidU5fbnhWU09TQzNVSmgwY1ZUODdzTXVSdzl3d0ZfY2dFTncxakI5d2w1X1ZQRzdLQ3FkcWtWRUFKaEQydjZmTHJIZzZOSEd1RFZCNHRJT2VVa0xUQVl6VFJ1QXZPc0NsaUdGb3RZVzM5Yy1rWUtndjhKc2x2aUNLTFcxQ2h0b0RxYnE1WXowdDF0Z05GZmxqMVV0OEp3SzdJc3ZkWjM0aFR3eXJJZlFpZ2RrNGF4eFZMUlh4ZG9yZ1ZTOTR0SThB?oc=5"
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/trabzonspor-konferans-liginde-son-16-turuna-yukseldi-/4163274"
+      },
+      {
+       "name": "Takvim",
+       "url": "https://www.takvim.com.tr/spor/trabzonspor/2026/12/17/trabzonsporun-uefa-konferans-ligindeki-muhtemel-rakipleri"
       }
      ]
     },
     {
-     "title": "Papara ile Trabzonspor arasındaki sponsorluk sözleşmesi karşılıklı mutabakatla sona erdi",
-     "orig": "Papara ile Trabzonspor arasındaki sponsorluk sözleşmesi karşılıklı mutabakatla sona erdi",
+     "title": "Trabzonspor'un Avrupa şampiyonluğu yolunda müthiş tahmin",
+     "orig": "Trabzonspor'un Avrupa şampiyonluğu yolunda müthiş tahmin",
      "key": "",
-     "summary": "",
+     "summary": "Yapılan hesaplamalara göre Karadeniz temsilcisinin; Çeyrek final oynama ihtimali: %69 Yarı final görme ihtimali: %27 Final oynama şansı: %7,7 Şampiyonluk ihtimali: %3,7 olarak öngörüldü. ZİRVENİN FAVORİSİ FERDİ KADIOĞLU'NUN TAKIMI Yapay zeka analizine göre UEFA Konferans Ligi'nde kupayı kaldırmaya en yakın ekip, %39 şampiyonluk ihtimaliyle millî futbolcu Ferdi Kadıoğlu'nun formasını giydiği İngiltere temsilcisi Brighton oldu. ÇALIŞMAYA GÖRE İLK 15 TAKIMIN ŞANSLARI Football Ranked tarafından yayımlanan verilere göre 36 takım arasından şampiyonluk ve tur atlama ihtimali en yüksek ilk 15 kulüp…",
      "points": [],
      "ai": false,
-     "thin": true,
-     "alts": [
-      "Trabzonspor ile Papara arasındaki sponsorluk anlaşması sona erdi",
-      "Trabzonspor açıkladı Anlaşma sona erdi"
-     ],
-     "image": "",
-     "time": "2026-12-18T19:55+03:00",
-     "sources": [
-      {
-       "name": "12punto",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREpndms5c1ZmcjdZTVdkZnViMFZBMTZQZkFOa1NkUXlaMjRCcjhPM3YwWnlZeGEtRmFHc1BfcjdMaFJJNm16cG1kNnR4Q3VmSkl1cGVXdVFpMHhrLVNWX3JYVHFaUDk2MS1RSUpOVk8xNlIwQzU0N1ZwbklWR0p4ZnlWSW53YlFGbnlISU5WWnlTTTBOMXhPd0JwNTA5Q2FYMk9YRkhPZTRwUWk5RHZScGFmUjkwZUN5Q2lrRDVkYW8?oc=5"
-      },
-      {
-       "name": "Habertürk",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzZseU4tRElJMEFVcEV0N1hxcTA1WXNYYWVES1JSOUR0UUZwQTZEMFdveV96LW9pdW9YVThmeVJhMVZTQ2F5eWNzMUZGRGNPZDNVNzRqTUwtc2FvVk9KSnp2NzIzNFlyWndLSzJoUFo3MDNlV2xPcU4zSExVSHFuUkpzeFdLNDFzMlJFN3M1ajhsWnQ5cDVpaDNSNkFLS2JZT2t5cWh3?oc=5"
-      },
-      {
-       "name": "beinsports.com.tr",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wRTNtX1pBbTMzT2VJSFNlYnlhbm9yNzBESVc3R2l0QWxTMEFiZUxyOXVxVHZ6dGhsdGpzVW5SU3lzcW05Z3JpcmFlell3eDF4YVBlNUNNZ0pQUVJEZkhJWWN6ZGt3MVRPbFZGdXZlMGVzamcwY2hhVHBR0gGCAUFVX3lxTE5LR2cwQi1JWGJkempPV2hPTjZGckFZWFk1OTBDT1BoZG5Jd0hWVlczZGhZaGlVS2c4Nm85ei1zM1d3ME5vQWlRLXhsMUFETUliSHRGbEw1WlRqQzh6aFFJcEN4dlBUNHBicjBJNmF0MnBvamNxeVA0TXdxU0VrZjZ1MUE?oc=5"
-      },
-      {
-       "name": "Canlı Gaste",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaHExb3ltNUgtdmhuYURBdzJ5ejRNa1diNnhrYXJpZlAwY1RVdUMwS091dmxYN1lUNFp2Yl9FakY4S1RCSHMtZERJZWR3TndHX25FcGQ5UTBQbjV0SFRhd1p6T2Q5Z2s1NDJmeWN0RkU2X2lHQWdxdFhHNlhMNFg2cnBIQ1BCaVpBM2JxaUpyckNsMWxIOFE?oc=5"
-      },
-      {
-       "name": "A Haber",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQmw0TmdubEs3SjZnUGQ5OWFZT3lJbU5VZE5CNjVpMWJraXR1cUhRZzlseEJLWnlDeFk0eFpXVmJ0RFpiODJzSlQtUlRBQ1JnQUVRR1dkaXE0dFk2YlVCLWR4VUVDWjNoU0xJN2lsaDFJR3F2ejZ3YjloMkF3SjgxdFA1Vk1OeEROSzNzQkVGZHBDazdJS1NLdUhTVzFvUkhrS2ZrajVocnNQVmlmT25J?oc=5"
-      },
-      {
-       "name": "Haber Global",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYWw5VFlEMER2TlQwZ2N3QVVBbDYxQzJzQm5iRnhfUm1sZjc3NGFRR0dtMjR0VFlpLWowcVpKT3ZWalQza1J1Y3JhdnM2c1JZLXRJR1F4VklpeS1RUmF5ZVZZU1p5YXQxSEVHRFc2ek01TWhXV1A3SnN3NUx2RDhQZEpQblFEYVFNWmtLbTdVU1UxRFZRZENoc1dpbHRDX1l1RUE?oc=5"
-      },
-      {
-       "name": "Fanatik",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOWlzR3Z2eUpVdEJnYVJRenRnN0RhYlRNUUlyLXptaTFYQTJuUy1XbGNUS3U3QUIyT1JtU1dpSE9VRi1ndFNnYVJJR1BJeWJZeEFGckVnMnlvcUJnRDdRMEpscVpBMVBRQlcwXy1aMUN3dVhldDNuRkJIeDBlTWlCOVRfMHE1bVZMNDJuMzBvUEFfbWpXWksxZEx3dENYUQ?oc=5"
-      },
-      {
-       "name": "Haber61",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTWxKb0YzR09zTWFJOGxEY3NuTlhxQzd6RlBDMW1RRHJsWGRlT0paY2MwVjhiV29mTnc1NDE2S3ZzM2ZjRDk4bHJiZ1Y5QVF1aHRyZnN0ZWNJWlB5Nk9RVk1vQWNQLXRzaHdPekU3SUtMNVZvc1cxamR6WklTX0tmbWY2MVlMYTRXMTF0TlVHSHN0d1U3OVJPVXB1a2t4UjZpWXd0RVNWWG44RmJm?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Trabzonspor’un UEFA Konferans Ligi’nde şampiyonluk ihtimali belli oldu!",
-     "orig": "Trabzonspor’un UEFA Konferans Ligi’nde şampiyonluk ihtimali belli oldu!",
-     "key": "",
-     "summary": "",
-     "points": [],
-     "ai": false,
-     "thin": true,
-     "alts": [
-      "Trabzonspor favoriler arasında! Konferans Ligi’nde şampiyonluk ihtimalleri",
-      "Trabzonspor'un UEFA Konferans Ligi şampiyonluk ihtimali açıklandı: Yüzde kaç?"
-     ],
-     "image": "",
+     "thin": false,
+     "alts": [],
+     "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/trabznjpg-DwNaP0UU306bvdGRfSd_qw.jpg",
      "time": "2026-12-18T18:19+03:00",
      "sources": [
       {
@@ -237,141 +338,114 @@
        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRFJCemE2MUphQWZ6V29HaWMzR3gyZnMyTWtXcWFvd1diRnAwYnE2dmljWEJIbWdmN2gwSFZaNXBLNGFNSkQ2akJ4aGtsV2FRc0JaQ01MZFZCUnRGeVZEU0NxQXRhaTJKcWtlazVMMXJDWG9IQldYMFpnaHdXYlZ1NzRxejJLRUtJaFV2NzJIRXo2akhJZWRIRDZtTTVUU2h3WExFOC1XWVZWbDNDX3BjQzUxcTJTTWc4WXFJc1p1UmlLRjJj?oc=5"
       },
       {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/trabzonspor-un-avrupa-sampiyonlugu-yolunda-muthis-tahmin-p390701"
+      },
+      {
        "name": "NTVSpor",
        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3dwZHlCN25ldXA2QzBSOUpJeHh6N0xvZjNKSktBZTdmSEhWWXZ5TGxyQWpYLW00a0ZJbTZ5R0FBajI0eXdVdWcxbjM2UVZieTEycnU0OUxIeHBvTG9ZNjIzQ1JNWDBIcExPQXpnZWI5UHY4d1BrUVlaaVhfa0czSW5PWEdCdmRXLVJjTE04c05iSDdLNmNEbHA4VWZmSzVCMlUwazNZc01OT0JLLU00eHNsUTU1YUJ4ejh1UDZyZTlxQdIBxwFBVV95cUxPLUY0S1paQ1o3aVJMeFJOLWxMei00RFlveVB0SThMTFRSWXZfT004b2xObVBwdjNKM0F0RmdDTFFKZzA0MTlqQm1HbXRsNEhINXlQNHBXY0JlbG9NR1FpWXJ3SU8tLUxwU1JRNlFJeC1wd0JuNUdHT2NVbEgwTy1KV3FOMUI5eVdoZTJxOEdYZU9rUDltLU1ZRElCMnhEV1hqZ0ZncWtaMkJ0eS01bmNoOHJXeThVTkY0R2F6U1BlalVPeXZlS0lj?oc=5"
       }
      ]
     },
     {
-     "title": "Trabzonspor ile Papara'nın yolları ayrıldı",
-     "orig": "Trabzonspor ile Papara'nın yolları ayrıldı",
+     "title": "Trabzonspor'dan Demirovic atağı! Kulübü satmaya sıcak bakıyor",
+     "orig": "Trabzonspor'dan Demirovic atağı! Kulübü satmaya sıcak bakıyor",
      "key": "",
-     "summary": "",
-     "points": [],
-     "ai": false,
-     "thin": true,
-     "alts": [
-      "Trabzonspor’la yollarını ayıran Papara’dan flaş açıklama! \"Parçası olmayı sürdüreceğiz”",
-      "Trabzonspor Papara ile yollarını ayırdı: Stadın adı ne olacak?"
-     ],
-     "image": "",
-     "time": "2026-12-18T20:38+03:00",
-     "sources": [
-      {
-       "name": "Fotospor",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHl4cndhZlNObFBTNkk3NGJHVUtXS0I4cFZMd1hELWttY1dZVGVMRUZMaHV1ZFB5U0o5Rk5tM2dRM2ZuTkVsZjF2cnpiM0MwdkRURlQ4MzhJMGFCN0V0VHBJU281MWd4VThJdDhUREEzMnlUTElpUnVLSDU3dUkwaHFmdjd2OXNaUzJEdXNETlF6UQ?oc=5"
-      },
-      {
-       "name": "Haber61",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeko1N3d5WV84c2JpbkhmcmJsTEtSZEFndkNYckZFRC1LMkdaalJfT2dPMFp1WHFYa0pSdkN5REljWkNTUlk0UFd3LUZzdTgwSVlGeGhRMGs1REUwX2NiOFdHTDhUajJZMzBlb0FsbnlVa1hBQV82VFVsMlpJMmxaZDd3ZlpqbWpQNE82am9adGkyUGhCMmVjQnBvcHlJTjNvWnc0eEZWVE5ieVpmU1ZqXzNpZ0xsZ3lKLTNINFRta0dfYzNUT2c?oc=5"
-      },
-      {
-       "name": "Haberci TV",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYUNUS1RpWGlDdlNJcUtmSGJLOTBxTE1sdF9iMTNlT2xmbGVOUjYyajgyM0ZjOXl5ZUt2eWxrWERDWU96UzVsUTRHdHBERTF4aVZ4SUhlVjZoOTBSdG9nX2xIdElzMzNzalNUb1ItN3BqM2N1Q19VQ05SQl96cGxIYndRbzhHSjBIMVhBNExNWXE4eWM?oc=5"
-      },
-      {
-       "name": "Nefes Gazetesi",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlduMVgwUDhMamF4OUJmSDlMR05SeWhqbk0wYXJ1RXU4c2pOakhFcjZkSE1JUTNkVGxFdEd2REhOeUZXOWsxZUotcUhsVGpLR0JsR1dFVDUyQS1nVmNNVUR6TmpIbFBSLVFsdlRaeW5WY1lwS3VUWlJNaFBkUlB4c3V3?oc=5"
-      },
-      {
-       "name": "Haber 7",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnVocWR6X1k3Yy1rVEg0ZjBuY3pOX3NLN09PU1dGSHoyOUdBUTdiZ0JzWGRGYUE1Zm94MjdTdktnSWhkekcxcmxqS09qSTdKcldwdUlvMG5UalNqSHEtdFR1SW5ycnBxaFVra1hCSEt3V3hTMnZpTDFpRjFtaE9IYTNCX04wVzRMbXkzNU5DelQyamt3WHZYanBNb3k1cDRnQWFWR21ieHM2QXdTQ1Rn0gGvAUFVX3lxTE9KdWhxZHpfWTdjLWtUSDRmMG5jek5fc0s3T09TV0ZIejI5R0FRN2JnQnNYZEZhQTVmb3gyN1N2S2dJaGR6RzFybGpLT2pJN0pyV3B1SW8wblRqU2pIcS10VHVJbnJycHFoVWtrWEJIS3dXeFMydmlMMWlGMW1oT0hhM0JfTjBXNExteTM1TkN6VDJqa3dYdlhqcE1veTVwNGdBYVZHbWJ4czZBd1NDVGc?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Trabzonspor, PAPARA ile olan anlaşmasını sonlandırdı",
-     "orig": "Trabzonspor, PAPARA ile olan anlaşmasını sonlandırdı",
-     "key": "",
-     "summary": "",
-     "points": [],
-     "ai": false,
-     "thin": true,
-     "alts": [
-      "Trabzonspor ve Papara sponsorluk anlaşmasını sonlandırdı",
-      "Trabzonspor, Papara ile sponsorluk anlaşmasını sonlandırdı"
-     ],
-     "image": "",
-     "time": "2026-12-18T19:47+03:00",
-     "sources": [
-      {
-       "name": "KARAR",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWWVaanRPSERKMjlJcHp0TEp4T1YwTGYwRW80NXBndDJtVDdpR1RTN0FGejZPWDVRS3BOUHFocmFxdXZaNE1hZEI2SlJ4Wkk1bVA1V0hOUElqdkx2QmZsS2Rkc2tsUVdzZXJacXQ1MzREaUVjLTU1WV83WlRiQ3Nna0xnTExtZHZneUlCZ0xMR3ZqLVZpNFV0T01HbzM?oc=5"
-      },
-      {
-       "name": "Haber Hürriyeti",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZGxtNDRPbEN4N0N3Y3FZRnlsWG0xVGI3a0VDdjJScGlqbERpRnBZOV9pcXF0dG9WN0NGNUhXSlFZZVJMblE4aThEWGluRlF3WjNBOUFTN2Z3UnJyazZuaDdTc2lQWUtoUnlQNTFNUi1RdVAyeFU0aEo1cXowd0pWRnRTVG1MS1pmekx1Y0Zjd2VRMUFqWjJsVUZkb3hadWhzMTFPMdIBqgFBVV95cUxOUDg3UGszQ2N4Qk50VUdmV1BiWGN3N1ZtZjlSamI3TGtrNTdtbTROeVRHLXNPcVpwZGZTNjNxUHhjWllyQlc0TFBWX2k1MzVjVWczTlI5aFB1Ums0bmtLeThtdXJUTEpkcm5RQXZTZGR1TGJKNTJFaGYxelpDUUF0TjV1M0hsLXpkOTJmSTk5VG5rb0RUU05ia3lmLWFjeG5vYTcxSEhqOUNldw?oc=5"
-      },
-      {
-       "name": "Cumhuriyet",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXy05ZTBaYWRtNmF3eUlKZUl1T29BRDZqOFUyMldPSWl2S1doU01FRDJTeExFRUZ2NVgyczJaYklIWW5SQmQ0LWtpNHVHVnhZNWhPZVhJazZlMm9oZ2RiTGNNRDJ1ek5iUzBEU05mUzhuQkJSZnIzT0kzcVZvSG93Y3VoQzhGdUhFdXVCQjlzdlFmenpEbjB2Qm1vZ1ByeGx6TWc?oc=5"
-      },
-      {
-       "name": "NTVSpor",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWw3aFZIajBjNWxES3J2OW1SMUJnSDRadGVWVHBiOUtSM1NUUnJUX2dsTkJjQUw1LWUyU0RIcktaNGJXdGhzdWo0TUdIWFl0TzZwOGRmc0Y0Zk5McmxPQUVkMmQzei1rdDdQZ0owdFhWbDlkc0Y0bzB1UnM0U3hkTXNjOU9Dc2lUY0VRR2NxWlM1VG5kaUdPNDY3cVZDM0dfemtTdzkyUXo5MXBrSEHSAbMBQVVfeXFMUE9QSkkyWHo4YXFGQ2pjcE9QMjRUQm1vOGlZdHBiWGJ2N3hLd1QxbXpqRXBLdktYX0FUb3hDMl9NRk50VDlLbU8xVW1hckwtaTB1cDlTSHFfeG5pckZzNmowOC13X3B2ZWlMMnFGWTh4ZU5aNGNHLXVRRHdKUEVyMHFXTWgyS0l3WklDUDBpNTVzQ01adTN2X1dEeXlSeXZxTGMteUZtWkJHVm5EcHVIVUE1U1E?oc=5"
-      },
-      {
-       "name": "DHA | Demirören Haber Ajansı",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUl9tNFRVSlhYX05wa1VoXzVTaVJvSVFld2s1eWE0TVAzdE1lUVJfX1JTLWtJcmFqSFcxWHhQYXpKcElXbmoyeUpNQlNmbGFJeTBzQ3B0SVRaUFZUX0lia1ljQTJpR0pIZ3hFdV91LUg1SUhHU25lMjdmUXlhNmZSTnNxcVo2bF81RGF3dG04Qnp6RVlHV2lWb3FqdnByOVU?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Trabzonspor, Konferans Ligi'nde son 16 turuna yükseldi",
-     "orig": "Trabzonspor, Konferans Ligi'nde son 16 turuna yükseldi",
-     "key": "",
-     "summary": "Krunic'in pasında ceza alanı içinde Tomas Handel'in şutunda top kaleci Onana'nın sağından filelerle buluştu: 2-1 Teknik direktör Thomas Reis ile ligde 9 maçlık galibiyet serisi yakalayan Trabzonspor, son 2 resmi maçta mağlup oldu. Teknik direktör Thomas Reis, Süper Lig'de son 6 maçta, UEFA Konferans Ligi'nde de 3…",
+     "summary": "Rakip savunmayı hareketlendiren, pres yapan, stoperleri fiziksel mücadeleye zorlayan ve ceza sahasına doğru zamanda giren bir santrfor. Galatasaray'ın ara transfer dönemi için gündemine aldığı isimler arasına Tottenham forması giyen Richarlison da eklendi. TRABZONSPOR'UN DA GÜNDEMİNDE Yaz transfer döneminde de Richarlison ile ilgilenen Trabzonspor'un, ara transfer dönemi için hem Tottenham hem de futbolcunun temsilcileriyle temaslarını sürdürdüğü aktarıldı.",
      "points": [],
      "ai": false,
      "thin": false,
      "alts": [],
-     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/trabzonspr-2511735.jpg",
-     "time": "2026-12-18T09:24+03:00",
+     "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/depophotos19317959-1jpg-XrkCPRdkYUCr05Tg5fCcwg.jpg",
+     "time": "2026-12-18T22:45+03:00",
      "sources": [
       {
-       "name": "Gazete Oksijen",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdk01VDVwMzRleGdyaWJuZklCWlM5Y2hIYng4N3A5bWcxeXBYQ3FPMUJLSDd0MVVCcmhQM3VGWExDVUJXd0d4LWNPeUhJWHFTWkduODl5amxweGtxYlRDM3YycU1TUTIxSmFNOUdFWk9DaDFhTTE1QnRtaTh1OE05NENPeFRDZTZ3QzhtYk12UlNPakdo?oc=5"
+       "name": "Basketfaul",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZMThndkdpaGR3RFRYT09WX0ZRYzNhQzVDZkFOYmF2alYtNnZCMjhSUXVhMEEzdnRJVUs5YUdkY29wcU5VdVMyZks2QlZZVXhIRXJMNUJlZG1fZDl2OF83SHF3WXRVY2lRUWF5bW9CQQ?oc=5"
       },
       {
-       "name": "TRT Haber",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd1FXTXI1Qk9YeTRtTnFFNmZKdk4xMFcxZG5SN2MwTFpiUWxCTHpRMzVMS2VwY2xkRE1vaWZ1bGU1S3hOaUlFUkhaaG9XRDllOEl6WHBocmlUcHd3aVAxOFc5U09KYWNaVm83RXZmUHV4MTBOSExBT0cxb1JOdjlRMWJxREk3VzRWQ2hCbUl0Qy1zNVUzenh4VTBHNzBObTJ4bzhWYk1GQWs?oc=5"
+       "name": "Eurohoops",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXN4R3RBYnJCNnNEVnVZZkVYMGtDZm1ZRDZKZkxpamRFanllMERIRlB5NGhNNG1EQldVRVRRelhKSTFHYnZwU0lTMmVaZTNkWXZCWmVhUlFFRTFpWUlxZmtTeXVhX0RSa094VDhydkduZ2xucEFuZzFnT0VUa0hncWNvdHNTZ1NxN0FpNE5BMGp6ajl1dEdqQzhPUWtad2hyUnFReDdLRjc2Qkd0bFJJ?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/galatasaraydan-ezeli-rakibine-forvet-calimi-p390769"
       },
       {
        "name": "Hürriyet",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGswOUJZTTZqUWxnVnozeTlTSjFDSmptUWlWSmVXdFBnMGJPaU9fRWkweVhHZkFLUFJaTl94OFUyTlMxMTdZWncxd2tBVkhWLVA5aWZOdGZleE9mbWxURVFpMkpRM1ZkZDFqY3RaUkVIdUNDSmNZeEJaVDZvMUVZdHR4ZnIzZE5mMXdiY2ZKdERrWFJtVklZbGMzdFJBMWg0cTNuZjZDYktfcTJFUGFxMzZTMy1GYnkwYlE?oc=5"
+       "url": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-ezeli-rakibe-calim-richarlison-surprizi-43418779"
       },
       {
-       "name": "AA",
-       "url": "https://www.aa.com.tr/tr/spor/trabzonspor-konferans-liginde-son-16-turuna-yukseldi-/4163274"
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/18/trabzonspordan-demirovic-atagi-kulubu-satmaya-sicak-bakiyor"
       }
      ]
     },
     {
-     "title": "Son Dakika | Trabzonspor'da sözleşme resmen feshedildi: Dev anlaşma kapıda",
-     "orig": "Son Dakika | Trabzonspor'da sözleşme resmen feshedildi: Dev anlaşma kapıda",
+     "title": "\"F.Bahçe maçında yaptığımız hatayı yaptık\"",
+     "orig": "\"F.Bahçe maçında yaptığımız hatayı yaptık\"",
      "key": "",
-     "summary": "",
+     "summary": "UEFA Konferans Ligi nin 6. ve son haftasında deplasmanda Kızılyıldız a 2-1 mağlup olan Trabzonspor da teknik direktör Thomas Reis, mağlubiyetin ardından açıklamalarda bulundu. MUSTAFA ÇULCU - KALİTELİ HAKEM DEĞİL Trabzonspor Salah gibi bir yıldızından, Fabinho gibi kıymetli oyuncusundan yoksun kadrosuyla oyuna savunma ağırlıklı, kontrollü ve sakin başladı. Kızılyıldız'ın maçtan önce böylesine önemli artıları olmasına rağmen, Trabzonspor ilk yarıda çok iyi savunma yaptı.",
      "points": [],
      "ai": false,
-     "thin": true,
-     "alts": [
-      "Trabzonspor'dan sponsor hamlesi. Papara ile anlaşma feshedildi",
-      "Trabzonspor, Papara ile sözleşmeyi feshetti"
-     ],
-     "image": "",
-     "time": "2026-12-18T20:22+03:00",
+     "thin": false,
+     "alts": [],
+     "image": "https://iaaspr.tmgrup.com.tr/e2a94c/1200/1200/142/0/737/595?u=https://iaspr.tmgrup.com.tr/2026/12/18/spor-yazarlari-kizilyildiz-trabzonspor-macini-degerlendirdi-1797572352271.jpeg",
+     "time": "2026-12-18T19:32+03:00",
      "sources": [
       {
-       "name": "Halk TV",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEFzWHNhZmx6MjFLeFZYSTNXa044ZWJYckg5Nk5tZ1N1TEs1RVdab3ltU19wc0JIWXVDdVpiWVZCbG1RYlJ4NUhCVExDZG44QTdteUZWT3Y5a2RrWVA2WS01ejc5d0dPMXdHdlpSa0ZudV9BZkxsNmVwMi1NV0F0WlZ5UEI5MlRGS05TVlFPNFl2RGxvdFUtMzltcy1ocS1ZNlRuR2RSZFhndw?oc=5"
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOTgtN1dmaVZJcElpZlRaUTBoa1hHZXNwYzNTa2twRnBqOUpnMk9kSzJ3RUh4QmNVUkZEMk1KSTEyVVFDWk9xUGZzSUxwS2NyNFVGNk5tZFdDZnFfUkl2TWEwS0JtNTFNM292NHVFdXhiRWJOYkN3RDIyaEtFc0RPUnlzQ1RweVdiXy1jdHVWOGJ1LWZDVVMzWA?oc=5"
       },
       {
-       "name": "NTV Haber",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjhCalc5bExsWXdNaVJZZ21BcXo3VV9nZjZsUkFZek0yRlZSZXFBdXJzMXZiTDJHTXVXODEzUkd3OWN1QW9BcXgzN1dfLXgwYlN1a09VSHR1Q3JSWEZvUzN4ZU1CaFhNOGRhU3FVVGNJV0NHWWRjc21xelZpVjNISFc3Z0FCVmczTjZfeDlkNE1tanh6TzZrc195aFRUQW9ZcWc?oc=5"
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZ0ZsTzV0YXgxWEU3cVdFZm9XWWR6XzNIOGdiTUhIOGZwYjV5V0Zqb1gwdnJzcHdURmg4QXRGcG4yOUs3cFZKWmw1STdGYm1lT0c3TDAxVFpqanltUVc0Z2p5ZnJPYVM4dHA1cDhLY3NNdjJjMGNhYWduTElkd2F0T2wxOEJLXzBpS1hEZnZ0VzFVUndVQWdwSzkyZlJlZVJDcEZCbXQtWTBzSmpGRVh0TjBLSmdacHdhN0s4SnRLNkdVRHVMd1FNUHZKemxrMmRwUl9laEQyYWl1RmR1RnJyZ2tzNEVPcTMzRmw2eVRKSW5fN1VlREdnVUd3?oc=5"
       },
       {
-       "name": "61SAAT",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zMjZoWjZuTmVzZU03SnBQQkF1cHdXNzcxLWNKWmp5akVRbEZSc21zYm44UkQ4bzkyRjQzLW42a2FzT2MxUmZvT0c4c1VEU1FfVEluaGdrNEZIR3BoSm9nM0thVlk0dUJoWkl1TzduRFRwcWNkeWM0?oc=5"
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/18/spor-yazarlari-kizilyildiz-trabzonspor-macini-degerlendirdi"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://www.haberturk.com/spor/trabzonspor-da-thomas-reis-fenerbahce-macinda-yaptigimiz-hatayi-yaptik-3935874"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA3R1lwZFJlLUprbG9DdmNWdVN1T1RlSjlDTF9pYmtDVmlMTnpsSjlVUGM4Vy02OTVKTHkxT0FKYnJHdERhc2JDWkNOQ1htVFViOHJQajVSOTJqaXJzUlVkZ0k1TUQwWXRFN28zZjkyTGVVczJDa203UHVXck1xSi1PcWQ1ZjJrYk1Tb0xnYXBqcDc0T2c?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Kızılyıldız-Trabzonspor maçı sonrası yazdı: Sensiz cennet bile sürgün sayılır",
+     "orig": "Kızılyıldız-Trabzonspor maçı sonrası yazdı: Sensiz cennet bile sürgün sayılır",
+     "key": "",
+     "summary": "Trabzonspor, UEFA Konferans Ligi'nin 6. ve son haftasında Sırbistan'ın Kızılyıldız takımına 2-1 mağlup olmasına karşın doğrudan son 16 turuna yükseldi. Rajko Mitic Stadı'na oynanan karşılaşmada Trabzonspor'un golünü 43. dakikada Tim Jabol Folcarelli, kaydetti. Teknik direktör Thomas Reis ile ligde 9 maçlık galibiyet serisi yakalayan Trabzonspor, son 2 resmi maçta mağlup oldu.",
+     "points": [],
+     "ai": false,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b24bde5640bbb504c80d501.jpg",
+     "time": "2026-12-18T18:32+03:00",
+     "sources": [
+      {
+       "name": "Trabzonspor Kulübü Resmi Web Sitesi",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWhLYjB3alR2dXhkdTFkUzRRUENib052d2xpQmVKLUc2aXdHZzNvdmI0ZEdWWjZGT0NtV3p5b0treHNZMnUzN2lqYk5EZnFIdVgtdmZOdWNCQWQzbW5QN21RVVV4aHF4TThSVmxfU1FSQVVxcmk5Mm1mV0xCd0FHTVl5T0tVUWVVcW50M2pwTHlqVzJLa29vV3lYUndTWkdoLW0zTWF3?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTnVlN0FZZlIxT3lqUUp1QlBRTE9KRTdkeTZDQnZuX0pVZGpKQUZGNkxPakhFeUtuVFpWbm8wSTFJWTFmdXBZb2syYXp4MHJFUTAweWNWUUtBeWVlOVhsSzN2OHQ1TXNZd3dZMkJ4VjhnRExUajJldUkxTkFwZ3RjWUpOcm4wVmRZc3VfRGZlVGMtbVlKLTMybU9JNG1RYnljTVZFc1B2MkpuakFMNXQ0ZUZtd2FjaUNUX21XLXpGa21NNVR1Znc?oc=5"
+      },
+      {
+       "name": "NTVSpor",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUzFTZ3BLVDVvTkxtbkhYMllhYkhEWDgyVnZfNno5MjRmNnBKT0VMOHcxekJQVXlTanpzNm83SXc1ZXhVdVFnVGZ6V1RJUThWUVE1LVgxb2NZckl2TVY2TXpGUGxQRTBPQVVsbWphd3VKV2huNXpBcDN2WXMtbEVtcl9yQ2IwWnJJeHgzaUttS0dXdHVlSDhIcmZPaFl6cmphYWd6VDZXZ3pnWWhuY0HSAbMBQVVfeXFMTVFfbkRfYk9PN1hFQlh3TFd1N0piQWdZeGVjOVAxZEpaSENOaWliRUtPclJDWjlaMjQydU84MTFzOTlVWGVVSWJaaS10MlpEUHV5eXZYNmNQelYtTHRrUDl2eTVkdFNIbEl6Qzk1ZVh6bWNZc3AtYTRXUVV0NXdLZ3Bnb1E2WkU4LVpCZDdMX1huaGU1OElHZTVqTVRDMUhUQmJCTFMxVzMyUkhYZUlxSVM0aEk?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUJ6TDBmR25FYk5tQjFsOWFpTlF0azNvZ2lwMEFSaEZfN1dELUZYakprNWtCZ0hOX0JIRGxTclVFTjQyQ0hqNTdqcW9hcWd6emdqTi1GU0pBYmk2d2dIWG1QOHloaTBqSkxxcERpVWVzS1dJa090UlVGOXV5Mm9LSkNPbV9INDdVVHEwcmhkNnVDeno0dDRJb1lIOURFVnE4cjNJQ0JQQkRvRWVDTWM1WGZmXzJlbEJmSnlRVVFUS0k?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/17/tim-jabol-folcarelli-katki-vermek-icin-hazirim"
       }
      ]
     }
@@ -391,20 +465,20 @@
     0,
     0,
     0,
-    1,
-    9,
-    11,
-    19,
+    2,
+    12,
+    12,
+    15,
+    5,
+    8,
+    10,
+    10,
+    10,
     5,
     7,
-    10,
-    11,
-    6,
-    8,
-    7,
-    4,
-    4,
-    6,
+    2,
+    5,
+    5,
     3
    ],
    "stories": [
@@ -412,7 +486,7 @@
      "title": "TCMB Para Politikası Kurulu Toplantı Özeti yayımlandı",
      "orig": "TCMB Para Politikası Kurulu Toplantı Özeti yayımlandı",
      "key": "",
-     "summary": "Bu çerçevede, Türkiye'nin dış ticaret ortaklarının ihracat paylarıyla ağırlıklandırılan küresel büyüme endeksinin 2026 yılı için yüzde 1,6, 2027 yılı için ise yüzde 2,5 artacağı tahmin edilmektedir.\" Emtia fiyatlarındaki oynaklığa bağlı olarak küresel enflasyon üzerindeki yukarı yönlü risklerin sürdüğü bildirilen…",
+     "summary": "Bu çerçevede, Türkiye'nin dış ticaret ortaklarının ihracat paylarıyla ağırlıklandırılan küresel büyüme endeksinin 2026 yılı için yüzde 1,6, 2027 yılı için ise yüzde 2,5 artacağı tahmin edilmektedir.\" Emtia fiyatlarındaki oynaklığa bağlı olarak küresel enflasyon üzerindeki yukarı yönlü risklerin sürdüğü bildirilen özette, söz konusu risklere ve enflasyon oranlarının hedefler üzerindeki seyrine bağlı olarak politika faizi fiyatlamalarının gelişmiş ülkelerde faiz artırımlarının süreceği yönünde olduğu belirtildi. Son dönemde, küresel finansal piyasalarda belirsizliğin arttığı ve risk iştahının…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -442,7 +516,7 @@
      "title": "Market zincirine siber saldırı çiftçiyi vurdu",
      "orig": "Market zincirine siber saldırı çiftçiyi vurdu",
      "key": "",
-     "summary": "Yeni yıl ve Ramazan ayı öncesinde ulusal market zincirleri ve gıda toptancılarının temsilcileriyle bir araya gelen Bakanlık, 81 ilde fiyat denetimlerinin yoğun şekilde sürdürüldüğünü bildirdi. Toplantıda, 2027 yılı asgari ücret artışının ardından piyasada yaşanabilecek fiyat hareketleri, özellikle temel tüketim…",
+     "summary": "Yeni yıl ve Ramazan ayı öncesinde ulusal market zincirleri ve gıda toptancılarının temsilcileriyle bir araya gelen Bakanlık, 81 ilde fiyat denetimlerinin yoğun şekilde sürdürüldüğünü bildirdi. Toplantıda, 2027 yılı asgari ücret artışının ardından piyasada yaşanabilecek fiyat hareketleri, özellikle temel tüketim ürünlerinde fiyat istikrarının korunması ve tüketicilerin alım gücünü olumsuz etkileyecek uygulamaların önlenmesine yönelik alınması gereken tedbirler ele alındı. 'ASGARİ ÜCRET ARTIŞI, FİYATLARA KEYFİ ZAM YAPILMASININ GEREKÇESİ OLAMAZ' Ticaret Bakanlığı, üreticiden tüketiciye uzanan…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -472,7 +546,7 @@
      "title": "ABD Senatosu beş yıllık tarım tasarısını kabul etti",
      "orig": "ABD Senatosu beş yıllık tarım tasarısını kabul etti",
      "key": "",
-     "summary": "Kapsamındaki programların 10 yıllık maliyetinin yaklaşık 1,4 trilyon dolar olması beklenen düzenleme, Başkan Donald Trump ın imzasına sunulacak. Tarım ve beslenme politikalarını beş yıllık dönem için şekillendiren tasarı kapsamındaki programların, 10 yılda yaklaşık 1,4 trilyon dolara mal olması öngörülüyor. Buna göre…",
+     "summary": "Kapsamındaki programların 10 yıllık maliyetinin yaklaşık 1,4 trilyon dolar olması beklenen düzenleme, Başkan Donald Trump ın imzasına sunulacak. Tarım ve beslenme politikalarını beş yıllık dönem için şekillendiren tasarı kapsamındaki programların, 10 yılda yaklaşık 1,4 trilyon dolara mal olması öngörülüyor. Buna göre banka, 2027 yılında Brent petrol ile WTI petrol arasındaki fiyat farkının varil başına ortalama 7 dolar olacağını tahmin ediyor.",
      "points": [],
      "ai": false,
      "thin": false,
@@ -502,7 +576,7 @@
      "title": "AB, çiftçiye tarımsal girdilerde ek destek planlıyor",
      "orig": "AB, çiftçiye tarımsal girdilerde ek destek planlıyor",
      "key": "",
-     "summary": "İRFAN DONAT Avrupa Komisyonu, enerji krizi ve su kıtlığıyla mücadele eden çiftçileri desteklemek amacıyla 2023-2027 dönemini kapsayan Ortak Tarım Politikası nda (OTP) değişiklik yapılmasını teklif etti. “Çiftçilerimiz de bize güvenebilir” Avrupa Komisyonunun Tarım ve Gıdadan Sorumlu Üyesi Christophe Hansen, bu yıl…",
+     "summary": "İRFAN DONAT Avrupa Komisyonu, enerji krizi ve su kıtlığıyla mücadele eden çiftçileri desteklemek amacıyla 2023-2027 dönemini kapsayan Ortak Tarım Politikası nda (OTP) değişiklik yapılmasını teklif etti. “Çiftçilerimiz de bize güvenebilir” Avrupa Komisyonunun Tarım ve Gıdadan Sorumlu Üyesi Christophe Hansen, bu yıl hızla yükselen girdi fiyatlarının çiftçilerin gelirleri ve üretim maliyetleri üzerinde ilave baskı yarattığını belirtti. Buna göre, Avrupa Birliği nde (AB) tarım ürünlerinin ortalama üretici fiyatları 2026 yılında bir önceki yıla göre yüzde 3 geriledi.",
      "points": [],
      "ai": false,
      "thin": false,
@@ -532,7 +606,7 @@
      "title": "Bakan Kacır: Türkiye'nin sanayide güçlenmesi, Avrupa'ya da güç katmaktadır",
      "orig": "Bakan Kacır: Türkiye'nin sanayide güçlenmesi, Avrupa'ya da güç katmaktadır",
      "key": "",
-     "summary": "Enflasyonist baskıların artmasının büyük merkez bankalarını yeniden para politikasında sıkılaşmaya yönelttiğinin altını çizen Akten, şu değerlendirmede bulundu: Gevşeme beklentilerinin ötelenmesi, uzun vadeli faizlerin yükselmesi ve yılın son döneminde doların güçlenmesi, küresel finansman koşulları üzerinde baskı…",
+     "summary": "Enflasyonist baskıların artmasının büyük merkez bankalarını yeniden para politikasında sıkılaşmaya yönelttiğinin altını çizen Akten, şu değerlendirmede bulundu: Gevşeme beklentilerinin ötelenmesi, uzun vadeli faizlerin yükselmesi ve yılın son döneminde doların güçlenmesi, küresel finansman koşulları üzerinde baskı oluşturdu. Akten, bankacılık sektörünün bu koşullarda ekonomiyi finanse etmeyi sürdürdüğüne dikkati çekerek şunları ifade etti: Yılın sonuna doğru hız kaybetse de TL kredilerde yıllık büyüme yüzde 37 civarında ve enflasyonun üzerinde. Akten, finansman koşullarındaki iyileşmenin reel…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -558,7 +632,7 @@
      "title": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu",
      "orig": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu",
      "key": "",
-     "summary": "Kapalıçarşı'da işlem gören 24 ayar külçe altının gram satış fiyatı bu hafta yüzde 1,32 düşüşle 6 bin liraya, cumhuriyet altınının satış fiyatı da yüzde 1,03 düşüşle 40 bin liraya geriledi. EDITION Bu hafta yatırım araçlarının performansı Ekonomi Bu hafta yatırım araçlarının performansı Borsa İstanbul'da işlem gören…",
+     "summary": "Kapalıçarşı'da işlem gören 24 ayar külçe altının gram satış fiyatı bu hafta yüzde 1,32 düşüşle 6 bin liraya, cumhuriyet altınının satış fiyatı da yüzde 1,03 düşüşle 40 bin liraya geriledi. Olimpia Milan Başantrenörü Luca Banchi, Anadolu Efes maçının ardından Turkcell Basketbol Gelişim Merkezi'nde basın toplantısı düzenliyor EDITION Bu hafta yatırım araçlarının performansı Ekonomi Bu hafta yatırım araçlarının performansı Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 2,17 ve dolar/TL yüzde 0,40 değer kazanırken, avro/TL yüzde 0,49, altının gram fiyatı yüzde 1,32 değer…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -584,7 +658,7 @@
      "title": "Otomotiv sektöründen Made in EU çağrısı: \"Türkiye kapsam dışında kalmamalı\"",
      "orig": "Otomotiv sektöründen Made in EU çağrısı: \"Türkiye kapsam dışında kalmamalı\"",
      "key": "",
-     "summary": "Bloomberg HT’de Fokus programına konuk olan Sadık Grubu Yönetim Kurulu Başkanı Turgay Mersin, mevcut taslakta Türkiye’nin kapsam dışında kalmasının Avrupa’ya ihracat üzerinde baskı yaratabileceğini belirterek, 2027’de iç pazarda da 1 milyon adedin altına inilmesi riskine dikkat çekti. Ticaret Bakanlığı: AB'nin \"Made…",
+     "summary": "Bloomberg HT’de Fokus programına konuk olan Sadık Grubu Yönetim Kurulu Başkanı Turgay Mersin, mevcut taslakta Türkiye’nin kapsam dışında kalmasının Avrupa’ya ihracat üzerinde baskı yaratabileceğini belirterek, 2027’de iç pazarda da 1 milyon adedin altına inilmesi riskine dikkat çekti. Ticaret Bakanlığı: AB'nin \"Made in EU\" düzenlemesi henüz yasalaşmadı \"800 bine yakın araç satıyorsak 800 binin üzerinde araç ithal ediyoruz\" diyen Avdagiç, şunları kaydetti: \"Avrupa Birliği ‘Size kota getirdim’ deyince, Türkiye de ‘İyi ettin, ben senin sattığın bütün pakete hiç dokunmayacağım’ demeyecektir.…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -610,7 +684,7 @@
      "title": "Gayrimenkul sektöründe istihdam 10 yılda yüzde 108 arttı",
      "orig": "Gayrimenkul sektöründe istihdam 10 yılda yüzde 108 arttı",
      "key": "",
-     "summary": "Kuruluşunun 25. yılını kutlayan Yemeksepeti'nin ekimde platformdaki aylık aktif kullanıcı sayısının geçen yılın aynı ayına göre yüzde 7 arttığını dile getiren Ünlüaslan, 2026'da hızlı ticarette büyümeye ve sık sipariş veren kullanıcılarına abonelik programı Ypro ile daha fazla tasarruf imkanı sunmaya öncelik…",
+     "summary": "Kuruluşunun 25. yılını kutlayan Yemeksepeti'nin ekimde platformdaki aylık aktif kullanıcı sayısının geçen yılın aynı ayına göre yüzde 7 arttığını dile getiren Ünlüaslan, 2026'da hızlı ticarette büyümeye ve sık sipariş veren kullanıcılarına abonelik programı Ypro ile daha fazla tasarruf imkanı sunmaya öncelik verdiklerini söyledi. Yemeksepeti Market'te de 6 bini aşkın ürün çeşidi sunduklarını belirten Ünlüaslan, şöyle devam etti: \"25 yılda aldığımız toplam sipariş sayısı 1,7 milyara ulaştı. Ekonomik etkimizi ölçen çalışmaya göre Türkiye'nin GSYH'sine her yıl yaklaşık 3 milyar avro katkı…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -639,7 +713,6 @@
    "name": "Siyaset",
    "color": "#5b8def",
    "pulse": [
-    0,
     1,
     0,
     0,
@@ -649,27 +722,28 @@
     0,
     0,
     0,
-    1,
-    0,
-    0,
     0,
     1,
-    3,
-    7,
-    12,
-    7,
-    9,
+    0,
+    0,
+    0,
+    1,
+    6,
     4,
-    2,
+    12,
+    8,
+    7,
+    4,
     3,
-    3
+    3,
+    2
    ],
    "stories": [
     {
      "title": "Bakan Kurum: İzmir'e müjdelerimizi Cumhurbaşkanı'mız önümüzdeki günlerde paylaşacak",
      "orig": "Bakan Kurum: İzmir'e müjdelerimizi Cumhurbaşkanı'mız önümüzdeki günlerde paylaşacak",
      "key": "",
-     "summary": "[Fotograf: AA] Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, sosyal medya hesabından yaptığı paylaşımda, Cumhurbaşkanı Erdoğan'ın başkanlığında düzenlenen İzmir Koordinasyon Toplantısı'na katıldıklarını belirtti. İzmir'e müjdelerimizi Cumhurbaşkanı'mız önümüzdeki günlerde paylaşacak.\" Cumhurbaşkanı…",
+     "summary": "[Fotograf: AA] Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, sosyal medya hesabından yaptığı paylaşımda, Cumhurbaşkanı Erdoğan'ın başkanlığında düzenlenen İzmir Koordinasyon Toplantısı'na katıldıklarını belirtti. İzmir'e müjdelerimizi Cumhurbaşkanı'mız önümüzdeki günlerde paylaşacak.\" Cumhurbaşkanı Erdoğan İzmir Koordinasyon Toplantısı'na katıldı Cumhurbaşkanlığı Dolmabahçe Ofisi'nde düzenlenen toplantı, basına kapalı gerçekleşti. Toplantıda Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Ulaştırma ve Altyapı Bakanı Abdulkadir…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -700,44 +774,10 @@
      ]
     },
     {
-     "title": "Kırmızı bültenle aranan suç örgütü elebaşı Fatih Uzunyayla Yunanistan'dan Türkiye'ye getirildi",
-     "orig": "Kırmızı bültenle aranan suç örgütü elebaşı Fatih Uzunyayla Yunanistan'dan Türkiye'ye getirildi",
-     "key": "",
-     "summary": "İçişleri Bakanlığı tarafından yapılan açıklama şu şekilde: Emniyet Genel Müdürlüğü Interpol Europol Daire Başkanlığı, İstihbarat ve KOM Başkanlıkları, Adalet ve Dışişleri Bakanlıkları ile Yunanistan Interpol görevlileri koordinesinde yapılan çalışmalar sonucunda; -Birden fazla kişi tarafından suç örgütünün oluşturduğu…",
-     "points": [],
-     "ai": false,
-     "thin": false,
-     "alts": [],
-     "image": "https://images.ntv.com.tr/images/Image-303702(2).jfif",
-     "time": "2026-12-18T16:38+03:00",
-     "sources": [
-      {
-       "name": "NTV",
-       "url": "https://www.ntv.com.tr/turkiye/bakan-ciftci-yurt-disindan-getirilen-suclu-sayisi-895e-ulasti-1756165"
-      },
-      {
-       "name": "Hürriyet",
-       "url": "https://www.hurriyet.com.tr/gundem/bakan-ciftciden-kayyum-aciklamasi-yeni-goreve-iadeler-gundeme-gelebilir-43419004"
-      },
-      {
-       "name": "Cumhuriyet",
-       "url": "https://www.cumhuriyet.com.tr/turkiye/kirmizi-bultenle-araniyordu-suc-orgutu-elebasi-fatih-uzunyayla-yunanistan-dan-turkiye-ye-getirildi-2566068"
-      },
-      {
-       "name": "TRT Haber",
-       "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-gecici-koruma-statusunun-sona-erdirilmesi-gerekiyor-967079.html"
-      },
-      {
-       "name": "Sabah",
-       "url": "https://www.sabah.com.tr/gundem/2026/12/18/son-dakika-kirmizi-bultenle-araniyordu-suc-orgutu-elebasi-fatih-uzunyayla-yunanistandan-turkiyeye-getirildi"
-      }
-     ]
-    },
-    {
      "title": "Bakan Fidan, R4+E4 Dışişleri Bakanları Toplantısı'na katıldı: Pakistanlı mevkidaşı ile görüştü",
      "orig": "Bakan Fidan, R4+E4 Dışişleri Bakanları Toplantısı'na katıldı: Pakistanlı mevkidaşı ile görüştü",
      "key": "",
-     "summary": "Bakanlıktan yapılan açıklamaya göre; Dışişleri Bakanı Hakan Fidan, bugün Berlin'de Türkiye, Mısır, Pakistan, Suudi Arabistan ile Almanya, Birleşik Krallık, Fransa, İtalya arasında düzenlenen R4+E4 Dışişleri Bakanları Toplantısı'na katıldı. BİR SONRAKİ TOPLANTI MISIR'DA YAPILACAK Bildirinin sonunda, bölgesel sorunların…",
+     "summary": "Bakanlıktan yapılan açıklamaya göre; Dışişleri Bakanı Hakan Fidan, bugün Berlin'de Türkiye, Mısır, Pakistan, Suudi Arabistan ile Almanya, Birleşik Krallık, Fransa, İtalya arasında düzenlenen R4+E4 Dışişleri Bakanları Toplantısı'na katıldı. BİR SONRAKİ TOPLANTI MISIR'DA YAPILACAK Bildirinin sonunda, bölgesel sorunların çözümü ile güvenlik, ekonomi ve ticaret üzerindeki etkilerinin ele alınması amacıyla R4 ve E4 formatındaki istişarelerin düzenli olarak sürdürülmesi konusunda mutabakata varıldığı belirtildi. Görüşmede iki ülke arasındaki ilişkilerin yanı sıra bölgesel ve küresel gelişmeler ele…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -767,7 +807,7 @@
      "title": "Millî Savunma Bakanı Yaşar Güler'den S-400 açıklaması: 'Başka ihtiyaçlarla değiştirmek için...'",
      "orig": "Millî Savunma Bakanı Yaşar Güler'den S-400 açıklaması: 'Başka ihtiyaçlarla değiştirmek için...'",
      "key": "",
-     "summary": "GATA’YA BENZER, TÜRK SİLAHLI KUVVETLERİ’NE AİT TIP FAKÜLTESİNİ DE İÇEREN BİR SİSTEME SAHİP OLMAK İSTİYORUZ Bazı milletvekillerinin askeri hastanelerle ilgili sorularına Güler, Şu anda bizim hasta olan ve yaralanan personelimizin gidebileceği hastaneler belli. SİLAHLI KUVVETLERİMİZDEKİ TÜM PERSONELİMİZİN ÖZLÜK…",
+     "summary": "GATA’YA BENZER, TÜRK SİLAHLI KUVVETLERİ’NE AİT TIP FAKÜLTESİNİ DE İÇEREN BİR SİSTEME SAHİP OLMAK İSTİYORUZ Bazı milletvekillerinin askeri hastanelerle ilgili sorularına Güler, Şu anda bizim hasta olan ve yaralanan personelimizin gidebileceği hastaneler belli. SİLAHLI KUVVETLERİMİZDEKİ TÜM PERSONELİMİZİN ÖZLÜK HAKLARININ GELİŞTİRİLMESİ İÇİN HER TÜRLÜ GAYRETİ GÖSTERİYORUZ Uzman er ve erbaşların özlük hakları hakkında Güler, Sadece erbaş, uzman erbaşlar ve astsubaylar sadece uzman erbaşlar değil silahlı kuvvetlerimizdeki tüm personelimizin özlük haklarının geliştirilmesi için elimizden gelen her…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -794,10 +834,40 @@
      ]
     },
     {
+     "title": "Kırmızı bültenle aranan suç örgütü elebaşı Fatih Uzunyayla Yunanistan'dan Türkiye'ye getirildi",
+     "orig": "Kırmızı bültenle aranan suç örgütü elebaşı Fatih Uzunyayla Yunanistan'dan Türkiye'ye getirildi",
+     "key": "",
+     "summary": "İçişleri Bakanlığı tarafından yapılan açıklama şu şekilde: Emniyet Genel Müdürlüğü Interpol Europol Daire Başkanlığı, İstihbarat ve KOM Başkanlıkları, Adalet ve Dışişleri Bakanlıkları ile Yunanistan Interpol görevlileri koordinesinde yapılan çalışmalar sonucunda; -Birden fazla kişi tarafından suç örgütünün oluşturduğu korkutucu güçten yararlanarak suç örgütü yararına yağma ile -Birden fazla kişi tarafından silahla yağma suçlarından 20 yıl hapis cezasıyla kırmızı bültenle uluslararası seviyede ve 5 yakalama emri ile ulusal seviyede aranan Organize Suç Örgütü elebaşı Fatih Uzunyayla…",
+     "points": [],
+     "ai": false,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/Image-303702(2).jfif",
+     "time": "2026-12-18T16:38+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/bakan-ciftci-yurt-disindan-getirilen-suclu-sayisi-895e-ulasti-1756165"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/bakan-ciftciden-kayyum-aciklamasi-yeni-goreve-iadeler-gundeme-gelebilir-43419004"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-gecici-koruma-statusunun-sona-erdirilmesi-gerekiyor-967079.html"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2026/12/18/son-dakika-kirmizi-bultenle-araniyordu-suc-orgutu-elebasi-fatih-uzunyayla-yunanistandan-turkiyeye-getirildi"
+      }
+     ]
+    },
+    {
      "title": "Bakan Kacır’dan Avrupa’ya net “Made in EU” mesajı",
      "orig": "Bakan Kacır’dan Avrupa’ya net “Made in EU” mesajı",
      "key": "",
-     "summary": "ÜLKEMİZE ÖZGÜ GARAJ MODELİNİ TÜRKİYE’DE İNŞA ETTİK: Bizler de Cumhurbaşkanımız Sayın Recep Tayyip Erdoğan’ın liderliğinde sürdürdüğümüz Millî Teknoloji Hamlesi’nin merkezine teknoloji girişimciliğini yerleştirdik. Teknoloji girişimciliğinin Türkiye Yüzyılında yazacağımız yeni başarı hikâyelerinin baş aktörü olması…",
+     "summary": "ÜLKEMİZE ÖZGÜ GARAJ MODELİNİ TÜRKİYE’DE İNŞA ETTİK: Bizler de Cumhurbaşkanımız Sayın Recep Tayyip Erdoğan’ın liderliğinde sürdürdüğümüz Millî Teknoloji Hamlesi’nin merkezine teknoloji girişimciliğini yerleştirdik. Teknoloji girişimciliğinin Türkiye Yüzyılında yazacağımız yeni başarı hikâyelerinin baş aktörü olması için özgün fikirleri olan her bir ferdimizin, hayallerini bu topraklarda gerçeğe dönüştürmesine imkân tanıyan, ülkemize özgü garaj modelini Türkiye’de inşa ettik. Dünyanın dört bir yanından teknoloji girişimcilerini ve alanında uzman yeteneklerin, yeni başarı hikâyelerini Türkiye’de…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -823,7 +893,7 @@
      "title": "Ahmet Şık’tan fon soruşturmasında yeni iddia: Osman Dündar Çiftçi ve ailesi incelenecek mi?",
      "orig": "Ahmet Şık’tan fon soruşturmasında yeni iddia: Osman Dündar Çiftçi ve ailesi incelenecek mi?",
      "key": "",
-     "summary": "İstanbul Büyükşehir Belediyesi (İBB) Meclisi 'nde konuşan YENİ Parti Meclis Üyesi Kazım Akşahin, Vakıflar Genel Müdürlüğü'nün Saraçhane'deki ana hizmet binasının mülkiyetini devralmaya yönelik işlemler yürüttüğünü belirterek, En önemli kaygımız, halkın ortak kullanımına açılan mekânların yeniden halkın elinden alınmak…",
+     "summary": "İstanbul Büyükşehir Belediyesi (İBB) Meclisi 'nde konuşan YENİ Parti Meclis Üyesi Kazım Akşahin, Vakıflar Genel Müdürlüğü'nün Saraçhane'deki ana hizmet binasının mülkiyetini devralmaya yönelik işlemler yürüttüğünü belirterek, En önemli kaygımız, halkın ortak kullanımına açılan mekânların yeniden halkın elinden alınmak istenmesi dedi. Mülkiyetin hisselere ayrılması ve hisselerin farklı vakıflara devredilmesi, İBB’nin binanın tamamı üzerindeki mülkiyetini kaybetme riskini doğuruyor” diyen Akşahin, şunları söyledi: İstanbul Büyükşehir Belediyesinin Saraçhane’deki ana hizmet binasıyla ilgili bir…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -849,7 +919,7 @@
      "title": "Başkan Erdoğan, Afyonkarahisar Belediye Başkanı Burcu Köksal'ı kabul etti",
      "orig": "Başkan Erdoğan, Afyonkarahisar Belediye Başkanı Burcu Köksal'ı kabul etti",
      "key": "",
-     "summary": "Haber Girişi Uğur Birdal - Editör #AFYONKARAHİSAR #BURCU KÖKSAL #RECEP TAYYİP ERDOĞAN Önceki haber Bakan Güler'den 'S-400' açıklaması Sonraki haber Kocaeli Valiliğinden \"Otomobiliyle öğrencileri okula götüren sürücüye ceza\" haberlerine yalanlama Sabah.com.tr Uygulamamızı İndirin HABERLER Gündem Haberleri Cumhurbaşkanı…",
+     "summary": "Haber Girişi Uğur Birdal - Editör #AFYONKARAHİSAR #BURCU KÖKSAL #RECEP TAYYİP ERDOĞAN Önceki haber Bakan Güler'den 'S-400' açıklaması Sonraki haber Kocaeli Valiliğinden \"Otomobiliyle öğrencileri okula götüren sürücüye ceza\" haberlerine yalanlama Sabah.com.tr Uygulamamızı İndirin HABERLER Gündem Haberleri Cumhurbaşkanı Erdoğan, Afyonkarahisar Belediye Başkanı Köksal'ı kabul etti Güncelleme Tarihi: Aralık 18, 2026 17:28 Font Boyutu Yazıyı Büyüt Yazıyı Küçült Paylaş NSosyal Twitter Facebook Linkedin Whatsapp Flipboard Linki Kopyala AA Oluşturulma Tarihi: Aralık 18, 2026 17:28 Cumhurbaşkanı Recep…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -875,7 +945,7 @@
      "title": "Bakan Gürlek, İstanbul BAM ve İstanbul Anadolu Adliyesini ziyaret etti",
      "orig": "Bakan Gürlek, İstanbul BAM ve İstanbul Anadolu Adliyesini ziyaret etti",
      "key": "",
-     "summary": "Yargılamalardaki hedef süre uygulamasının önemine değinen Gürlek, şöyle devam etti: Bu konuda HSK olarak yeni birtakım adımlar attık. İstanbul BAM'ın verdiği kararların örnek teşkil ettiğini anlatan Gürlek, Biz bu kararların Yargıtay'dan onama oranlarını biliyoruz. YARGIDA HEDEF SÜRE UYGULAMASI Daha sonra İstanbul…",
+     "summary": "Yargılamalardaki hedef süre uygulamasının önemine değinen Gürlek, şöyle devam etti: Bu konuda HSK olarak yeni birtakım adımlar attık. İstanbul BAM'ın verdiği kararların örnek teşkil ettiğini anlatan Gürlek, Biz bu kararların Yargıtay'dan onama oranlarını biliyoruz. YARGIDA HEDEF SÜRE UYGULAMASI Daha sonra İstanbul Anadolu Adliyesi'ne geçen Gürlek, Anadolu Cumhuriyet Başsavcısı Kemal Aktaş, Anadolu Adliyesi Adalet Komisyonu Başkanı Mesut Bilen ile hakim ve savcılarla değerlendirme toplantısı yaptı.",
      "points": [],
      "ai": false,
      "thin": false,
@@ -901,28 +971,28 @@
    "color": "#3cae7a",
    "pulse": [
     0,
-    0,
     1,
     0,
     0,
     0,
     0,
     0,
-    5,
-    1,
-    2,
-    7,
-    7,
     3,
     1,
     1,
-    2,
-    5,
     4,
-    2,
-    2,
+    7,
+    5,
     3,
+    1,
     2,
+    1,
+    5,
+    3,
+    3,
+    1,
+    2,
+    5,
     12
    ],
    "stories": [
@@ -930,21 +1000,25 @@
      "title": "EuroLeague'de temsilcilerimiz sahne alıyor! Anadolu Efes - Olimpia Milano ve Kızıl Yıldız - Beşiktaş maçlarının heyecanı canlı yayın ile Misli'de",
      "orig": "EuroLeague'de temsilcilerimiz sahne alıyor! Anadolu Efes - Olimpia Milano ve Kızıl Yıldız - Beşiktaş maçlarının heyecanı canlı yayın ile Misli'de",
      "key": "",
-     "summary": "ÖNE ÇIKAN İSTATİSTİKLER Anadolu Efes, sahasında oynadığı son 5 maçın 3'ünü kazandı. İki takım arasında oynanan son 4 maçın ilk yarılarını Anadolu Efes kazandı. MAÇIN HEYECANI MİSLİ'DE YAŞANIYOR Karşılaşmada Anadolu Efes galibiyetine 1.32 oran verilirken, Olimpia Milano galibiyetine ise 2.04 oran veriliyor. *** Oranlar…",
+     "summary": "ÖNE ÇIKAN İSTATİSTİKLER Anadolu Efes, sahasında oynadığı son 5 maçın 3'ünü kazandı. İki takım arasında oynanan son 4 maçın ilk yarılarını Anadolu Efes kazandı. MAÇIN HEYECANI MİSLİ'DE YAŞANIYOR Karşılaşmada Anadolu Efes galibiyetine 1.32 oran verilirken, Olimpia Milano galibiyetine ise 2.04 oran veriliyor. *** Oranlar değişiklik gösterebilir.",
      "points": [],
      "ai": false,
      "thin": false,
      "alts": [],
-     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b24e6dc640bbb504c80d5fe.jpg",
-     "time": "2026-12-18T10:56+03:00",
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b258671640bbb504c80d81c.jpg",
+     "time": "2026-12-18T22:10+03:00",
      "sources": [
       {
        "name": "Hürriyet",
-       "url": "https://www.hurriyet.com.tr/sporarena/moralli-fenerbahce-kasimpasada-da-kazanir-namaglup-lider-lazio-bir-3-puan-daha-alir-iste-mislide-gunun-en-cok-oynanan-maclari-43418391"
+       "url": "https://www.hurriyet.com.tr/sporarena/lukaku-90-1de-firsati-degerlendiremedi-kasimpasa-fenerbahce-rekabetinde-bir-ilk-yasandi-43419286"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/fenerbahcenin-kasimpasayi-yenememe-serisi-3-maca-cikti"
       },
       {
        "name": "AA",
-       "url": "https://www.aa.com.tr/tr/spor/profesyonel-lig-maclarinda-abdullah-kigili-icin-saygi-durusunda-bulunulacak/4163067"
+       "url": "https://www.aa.com.tr/tr/spor/fenerbahce-kasimpasaya-2-puan-birakti/4164203"
       },
       {
        "name": "TRT Haber",
@@ -953,32 +1027,80 @@
      ]
     },
     {
-     "title": "Milan Skiniar'dan özeleştiri: 'Bu oyun yeterli değil!'",
-     "orig": "Milan Skiniar'dan özeleştiri: 'Bu oyun yeterli değil!'",
+     "title": "Fenerbahçe Tarfin'de Talen Horton-Tucker Maccabi karşısında kariyer rekoru kırdı!",
+     "orig": "Fenerbahçe Tarfin'de Talen Horton-Tucker Maccabi karşısında kariyer rekoru kırdı!",
      "key": "",
-     "summary": "SKRINIAR: BU OYUN YETERLİ DEĞİL Açıkçası oyunu kontrol ettik, şanslar da yarattık ama bunları golle sonuçlandıramadık. Pozisyon bulduğumuzda, bunları golle bitirmemiz gerekiyor. Belki aklımız burada değildi, geçen haftaki galibiyeti gereğinden fazla kutlamış olabiliriz.",
+     "summary": "14. dakikada Dia Saba'nın ara pasıyla ceza sahasında kaleciyle karşı karşıya kalan Orban, topu ağlarla gönderdi ve Amed Sportif Faaliyetler'i 3-0 öne geçirdi. 16. dakikada Göztepe'nin geliştirdiği atakta Amed Sportif Faaliyetler ceza sahası önünde Akonnor'un uzak mesafeden yaptığı vuruşta top auta çıktı. 89. dakikada Göztepe atağında Amed Sportif Faaliyetler ceza sahasında topla buluşan Bekir'in kale önündeki sert şutunda kaleci Lafont uzanarak gole izin vermedi.",
      "points": [],
      "ai": false,
      "thin": false,
      "alts": [],
-     "image": "https://iasbh.tmgrup.com.tr/777a7b/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/stanimir-stoilov-belki-aklimiz-burada-degildi-1797623508299.jpg",
-     "time": "2026-12-18T22:52+03:00",
+     "image": "https://iasbh.tmgrup.com.tr/9d0baa/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/amedspor-goztepe-karsisinda-farka-kostu-1797620133056.jpg",
+     "time": "2026-12-18T22:04+03:00",
      "sources": [
       {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/amed-sportif-faaliyetler-sahasinda-goztepeyi-maglup-etti/4164215"
+      },
+      {
        "name": "Sabah",
-       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/stanimir-stoilov-belki-aklimiz-burada-degildi"
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/amedspor-goztepe-karsisinda-farka-kostu"
       },
       {
        "name": "Hürriyet",
-       "url": "https://www.hurriyet.com.tr/sporarena/milan-skiniardan-ozelestiri-bu-oyun-yeterli-degil-43419299"
+       "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfinde-talen-horton-tucker-maccabi-karsisinda-kariyer-rekoru-kirdi-43418532"
       }
      ]
     },
     {
-     "title": "Muşspor Teknik Direktörü Fatih Çardak'tan Galatasaray maçı sözleri!",
-     "orig": "Muşspor Teknik Direktörü Fatih Çardak'tan Galatasaray maçı sözleri!",
+     "title": "Besnik Hasi'den Orban için transfer açıklaması!",
+     "orig": "Besnik Hasi'den Orban için transfer açıklaması!",
      "key": "",
-     "summary": "Muşspor Teknik Direktörü Fatih Çardak, AA muhabirine, Galatasaray karşılaşması öncesinde Şanlıurfaspor maçını kazanmaya odaklandıklarını söyledi. Daha sonra çarşamba günü Türkiye'nin gururu Galatasaray'la oynayacağımız Ziraat Türkiye Kupası karşılaşması bizim için çok önemli. ÇOK SAYGI DUYDUĞUMUZ, ÇOK SEVDİĞİMİZ BİR…",
+     "summary": "Umuyorum ki bu oyuncular gelirler sezon sonuna kadar aynı hırsla devam ederiz. Oyuncular gelsin onları görelim sonra hedefle ilgili konuşalım. Orban gitmiyor, kimse gitmiyor, biz oyuncu getirmekten bahsediyoruz satmaktan değil’’ dedi.",
+     "points": [],
+     "ai": false,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b259092640bbb504c80d859.jpg",
+     "time": "2026-12-18T22:59+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/besnik-hasiden-orban-icin-transfer-aciklamasi-43419314"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/besnik-hasi-acikladi-orban-satilacak-mi"
+      }
+     ]
+    },
+    {
+     "title": "Stanimir Stoilov: 'Çocukça hatalar yaptık, puanlar kaybettik!'",
+     "orig": "Stanimir Stoilov: 'Çocukça hatalar yaptık, puanlar kaybettik!'",
+     "key": "",
+     "summary": "16 haftayı değerlendirdiğimizde bizim adımıza ortalama geçen bir ilk yarı oldu. Burada güzel atmosfer var, oyuncular için güzel bizim de stadımız doluyor, orada da oynamak çok güzel’’ diye konuştu. Trendyol Süper Lig'in 16. haftasında Göztepe, deplasmanda Amedspor'a 3-0 mağlup oldu.",
+     "points": [],
+     "ai": false,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b25904b640bbb504c80d853.jpg",
+     "time": "2026-12-18T22:58+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/stanimir-stoilov-cocukca-hatalar-yaptik-puanlar-kaybettik-43419312"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/stanimir-stoilov-belki-aklimiz-burada-degildi"
+      }
+     ]
+    },
+    {
+     "title": "Emre Belözoğlu'ndan Kasımpaşa maçı sonrası transfer açıklaması!",
+     "orig": "Emre Belözoğlu'ndan Kasımpaşa maçı sonrası transfer açıklaması!",
+     "key": "",
+     "summary": "Yine pozisyon ürettik, galip gelebileceğimiz oyun vardı ama önümüze bakmamız gerekiyor. Karşılaşmayı değerlendiren Emre Belözoğlu, 'Yine biz ürettik, yine kazanma oyunu var, pozisyonlara girdik. Transfere dair soruya Emre Belözoğlu, 'Bugüne kadar hiçbir yönetici ve başkanla görüşmem olmadı o oyuncu gitsin, bu oyuncu gelsin diye.",
      "points": [],
      "ai": false,
      "thin": false,
@@ -997,54 +1119,32 @@
      ]
     },
     {
-     "title": "Fenerbahçe’de Mason Greenwood şoku! Amedspor maçında yok",
-     "orig": "Fenerbahçe’de Mason Greenwood şoku! Amedspor maçında yok",
+     "title": "Milan Skiniar'dan özeleştiri: 'Bu oyun yeterli değil!'",
+     "orig": "Milan Skiniar'dan özeleştiri: 'Bu oyun yeterli değil!'",
      "key": "",
-     "summary": "Ufuk Kaan Karacan'ın yazısı: Kavanozda saklanacak bir yıldız: Mason Greenwood ve hikaye yaratma sanatı Top ayağına her geldiğinde insanın içinden “Şunu bir kavanoza koyup saklasak...” demek geliyor, değil mi? SON SÖZ: SANTRFORUN SESSİZ VE DERİNDEN GÜCÜ Greenwood'u çizgiden kurtarıp serbestleştirmek, Fenerbahçe’ye…",
+     "summary": "SKRINIAR: BU OYUN YETERLİ DEĞİL Açıkçası oyunu kontrol ettik, şanslar da yarattık ama bunları golle sonuçlandıramadık. Pozisyon bulduğumuzda, bunları golle bitirmemiz gerekiyor. Bu pozisyonları atınca maçı kazanıyorsunuz, golle sonuçlandıramayınca kazanamıyorsunuz.",
      "points": [],
      "ai": false,
      "thin": false,
      "alts": [],
-     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b258cc3640bbb504c80d83d.jpg",
-     "time": "2026-12-18T22:43+03:00",
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b258a71640bbb504c80d828.jpg",
+     "time": "2026-12-18T22:33+03:00",
      "sources": [
       {
        "name": "Hürriyet",
-       "url": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-greenwood-cezali-duruma-dustu-43419306"
+       "url": "https://www.hurriyet.com.tr/sporarena/milan-skiniardan-ozelestiri-bu-oyun-yeterli-degil-43419299"
       },
       {
        "name": "Sabah",
-       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/fenerbahcede-mason-greenwood-soku-amedspor-macinda-yok"
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/milan-skriniar-herkesin-kendine-bunu-sormasi-gerekiyor"
       }
      ]
     },
     {
-     "title": "Amed Sportif Faaliyetler, sahasında Göztepe'yi mağlup etti",
-     "orig": "Amed Sportif Faaliyetler, sahasında Göztepe'yi mağlup etti",
+     "title": "Kasımpaşa teknik direktörü Alfred Schreuder'i yıkan haber! Fenerbahçe maçına saatler kala öğrendi",
+     "orig": "Kasımpaşa teknik direktörü Alfred Schreuder'i yıkan haber! Fenerbahçe maçına saatler kala öğrendi",
      "key": "",
-     "summary": "14. dakikada Dia Saba'nın ara pasıyla ceza sahasında kaleciyle karşı karşıya kalan Orban, topu ağlarla gönderdi ve Amed Sportif Faaliyetler'i 3-0 öne geçirdi. 16. dakikada Göztepe'nin geliştirdiği atakta Amed Sportif Faaliyetler ceza sahası önünde Akonnor'un uzak mesafeden yaptığı vuruşta top auta çıktı. 89. dakikada…",
-     "points": [],
-     "ai": false,
-     "thin": false,
-     "alts": [],
-     "image": "https://iasbh.tmgrup.com.tr/9d0baa/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/amedspor-goztepe-karsisinda-farka-kostu-1797620133056.jpg",
-     "time": "2026-12-18T22:04+03:00",
-     "sources": [
-      {
-       "name": "AA",
-       "url": "https://www.aa.com.tr/tr/spor/amed-sportif-faaliyetler-sahasinda-goztepeyi-maglup-etti/4164215"
-      },
-      {
-       "name": "Sabah",
-       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/amedspor-goztepe-karsisinda-farka-kostu"
-      }
-     ]
-    },
-    {
-     "title": "Türk satrancının başına dünya çapında bir isim gelecek",
-     "orig": "Türk satrancının başına dünya çapında bir isim gelecek",
-     "key": "",
-     "summary": "EDITION Spor Türk satrancının başına dünya çapında bir isim gelecek Türkiye Satranç Federasyonu (TSF) Başkanı Enes Efendioğlu, milli takımın başına dünya satrancının tanınmış isimlerinden birini getireceklerini ve yeni başantrenörü 23 Aralık'ta açıklayacaklarını söyledi. Mücahit Hüseyin Eroğul 18 Aralık 2026 •…",
+     "summary": "Olimpia Milan Başantrenörü Luca Banchi, Anadolu Efes maçının ardından Turkcell Basketbol Gelişim Merkezi'nde basın toplantısı düzenliyor EDITION Türk satrancının başına dünya çapında bir isim gelecek Spor Türk satrancının başına dünya çapında bir isim gelecek Türkiye Satranç Federasyonu (TSF) Başkanı Enes Efendioğlu, milli takımın başına dünya satrancının tanınmış isimlerinden birini getireceklerini ve yeni başantrenörü 23 Aralık'ta açıklayacaklarını söyledi. Saygın şampiyonlar yetiştirmiş ve şampiyon takımlar çıkarmış bir isim kendisi.\" Eylül ayında yapılan genel kurulda TSF Başkanlığına…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -1066,7 +1166,7 @@
      "title": "NBA ile Katar Spor Yatırımları arasında sezon öncesi hazırlık maçı anlaşması",
      "orig": "NBA ile Katar Spor Yatırımları arasında sezon öncesi hazırlık maçı anlaşması",
      "key": "",
-     "summary": "Teknik direktör Okan Buruk'un yönetimindeki sarı-kırmızılı ekip, Süper Lig'de bu sezon 15 müsabakada 12 galibiyet, 2 beraberlik ve 1 yenilgi yaşadı. Resmi maçlardaki son yenilgisini UEFA Şampiyonlar Ligi'nin 2. haftasında sahasında İspanya temsilcisi Barcelona karşısında yaşayan sarı-kırmızılı ekip, sonrasında Süper…",
+     "summary": "Olimpia Milan Başantrenörü Luca Banchi, Anadolu Efes maçının ardından Turkcell Basketbol Gelişim Merkezi'nde basın toplantısı düzenliyor EDITION Galatasaray, Süper Lig'de yarın Alanyaspor'u ağırlayacak Spor Futbol Galatasaray, Süper Lig'de yarın Alanyaspor'u ağırlayacak Galatasaray, Trendyol Süper Lig'in 16. haftasında yarın Corendon Alanyaspor'u konuk edecek. Resmi maçlardaki son yenilgisini UEFA Şampiyonlar Ligi'nin 2. haftasında sahasında İspanya temsilcisi Barcelona karşısında yaşayan sarı-kırmızılı ekip, sonrasında Süper Lig'de 8, Avrupa'da ise 4 maçta mağlup olmadı. Ligdeki son 43 iç…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -1081,28 +1181,6 @@
       {
        "name": "AA",
        "url": "https://www.aa.com.tr/tr/spor/galatasaray-super-ligde-yarin-alanyasporu-agirlayacak/4163345"
-      }
-     ]
-    },
-    {
-     "title": "Kasımpaşa teknik direktörü Alfred Schreuder'i yıkan haber! Fenerbahçe maçına saatler kala öğrendi",
-     "orig": "Kasımpaşa teknik direktörü Alfred Schreuder'i yıkan haber! Fenerbahçe maçına saatler kala öğrendi",
-     "key": "",
-     "summary": "Kasımpaşa, teknik Direktör Alfred Schreuder’in annesinin vefat ettiğini fakat Hollandalı çalıştırıcının bugün Fenerbahçe karşısında takımın başında yer alacağını duyurdu. Hocamız, bu akşam oynanacak Fenerbahçe karşılaşmasında takımımızın başında olacaktır. Galatasaray ile Muşspor arasındaki karşılaşma, 23 Aralık 2026…",
-     "points": [],
-     "ai": false,
-     "thin": false,
-     "alts": [],
-     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b25431f640bbb504c80d7bf.jpg",
-     "time": "2026-12-18T17:47+03:00",
-     "sources": [
-      {
-       "name": "AA",
-       "url": "https://www.aa.com.tr/tr/spor/galatasaray-mussporu-esenlerde-konuk-edecek/4163983"
-      },
-      {
-       "name": "Hürriyet",
-       "url": "https://www.hurriyet.com.tr/sporarena/galatasaray-musspor-macinin-oynanacagi-stadyum-degisti-43419077"
       }
      ]
     }
@@ -1123,17 +1201,17 @@
     0,
     0,
     0,
-    0,
     2,
-    1,
     0,
     1,
     1,
     0,
     1,
+    1,
     0,
     0,
     1,
+    0,
     0,
     0,
     1
@@ -1143,7 +1221,7 @@
      "title": "Microsoft, kuantum sonrası kriptografiye geçiş sürecini hızlandırıyor",
      "orig": "Microsoft, kuantum sonrası kriptografiye geçiş sürecini hızlandırıyor",
      "key": "",
-     "summary": "EDITION Teknoloji Microsoft, kuantum sonrası kriptografiye geçiş sürecini hızlandırıyor ABD'li teknoloji şirketi Microsoft, yapay zeka destekli saldırıların mevcut şifreleme algoritmalarındaki zayıflıkları ortaya çıkarma riskini artırması üzerine, \"Kuantum Sonrası Kriptografi\" standartlarına geçiş hedefini 2029'dan…",
+     "summary": "Olimpia Milan Başantrenörü Luca Banchi, Anadolu Efes maçının ardından Turkcell Basketbol Gelişim Merkezi'nde basın toplantısı düzenliyor EDITION Teknoloji Microsoft, kuantum sonrası kriptografiye geçiş sürecini hızlandırıyor ABD'li teknoloji şirketi Microsoft, yapay zeka destekli saldırıların mevcut şifreleme algoritmalarındaki zayıflıkları ortaya çıkarma riskini artırması üzerine, \"Kuantum Sonrası Kriptografi\" standartlarına geçiş hedefini 2029'dan 2027 sonuna çekti. Bu durumun bugün kullanılan klasik şifreleme algoritmalarında kritik güvenlik açıklarının bulunması riskini artırdığı…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -1161,7 +1239,7 @@
      "title": "Gerçek Sayılarda İşlem Özellikleri Nelerdir?",
      "orig": "Gerçek Sayılarda İşlem Özellikleri Nelerdir?",
      "key": "",
-     "summary": "1. adım: Tam sayılarda çıkarma işlemi, çıkarılan sayının karşıtını toplamak anlamına geldiği için işlem toplamaya dönüştürülmektedir: 2. adım: Bir sayının karşıtının karşıtı kendisine eşit olduğundan ifadesi olarak yazılmaktadır: 3. adım: Elde edilen iki pozitif tam sayı toplanarak sonuca ulaşılmaktadır: Tam sayılarda…",
+     "summary": "1. adım: Tam sayılarda çıkarma işlemi, çıkarılan sayının karşıtını toplamak anlamına geldiği için işlem toplamaya dönüştürülmektedir: 2. adım: Bir sayının karşıtının karşıtı kendisine eşit olduğundan ifadesi olarak yazılmaktadır: 3. adım: Elde edilen iki pozitif tam sayı toplanarak sonuca ulaşılmaktadır: Tam sayılarda çarpma ve bölme işlemlerinde de işaret kuralları belirleyici olmaktadır. Her iki sayıyı da bölen en büyük sayı olmaktadır: 2. adım: Pay ve payda bu ortak çarpanla çarpım biçiminde ayrılmaktadır: 3. adım: Pay ve paydadaki ortak çarpanı sadeleştirilmektedir: Rasyonel sayılarda…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -1179,7 +1257,7 @@
      "title": "Yerleşmeler Nasıl Kurulur ve Gelişir? Yerleşme Yeri Seçimini Etkileyen Coğrafi Faktörler Nelerdir?",
      "orig": "Yerleşmeler Nasıl Kurulur ve Gelişir? Yerleşme Yeri Seçimini Etkileyen Coğrafi Faktörler Nelerdir?",
      "key": "",
-     "summary": "Coğrafyacılar bu unsurları incelerken, yerleşmenin doğrudan kurulduğu alanın sahip olduğu yerel konum özellikleri ile çevresindeki diğer merkezlere ve geniş coğrafyaya göre durduğu yeri tanımlayan dışsal konum özellikleri arasında ayrım yapmaktadır. Çöllerin büyük bölümünde kalabalık nüfusların gereksinim duyduğu…",
+     "summary": "Coğrafyacılar bu unsurları incelerken, yerleşmenin doğrudan kurulduğu alanın sahip olduğu yerel konum özellikleri ile çevresindeki diğer merkezlere ve geniş coğrafyaya göre durduğu yeri tanımlayan dışsal konum özellikleri arasında ayrım yapmaktadır. Çöllerin büyük bölümünde kalabalık nüfusların gereksinim duyduğu tarımsal üretimi destekleyecek düzeyde nem bulunmadığı için, kurak alanlarda gıda üretimi zorlaşmakta ve kalıcı, yoğun yerleşmelerin tutunması önemli ölçüde sınırlanmaktadır. Bir metni çok modlu yapan unsur, kullanılan aracın dijital olması değil, birden fazla iletişim modunun anlam…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -1197,7 +1275,7 @@
      "title": "ROKETSAN'ın genç yeteneklere yönelik tedarik zinciri programı ChainUp başladı",
      "orig": "ROKETSAN'ın genç yeteneklere yönelik tedarik zinciri programı ChainUp başladı",
      "key": "",
-     "summary": "Günümüze geldiğimizde Türkiye savunma sanayisi, yapmış olduğu ürün ihracatlarıyla hem uluslararası alanda hem de kendi milli ordumuzun, kendi Silahlı Kuvvetlerimizin neredeyse tüm ihtiyaçlarını karşılayacak düzeye ulaşmış durumda ama bu hikayenin önemli bir parçası da bundan sonra başlıyor.\" Murat İkinci, son yıllarda…",
+     "summary": "Günümüze geldiğimizde Türkiye savunma sanayisi, yapmış olduğu ürün ihracatlarıyla hem uluslararası alanda hem de kendi milli ordumuzun, kendi Silahlı Kuvvetlerimizin neredeyse tüm ihtiyaçlarını karşılayacak düzeye ulaşmış durumda ama bu hikayenin önemli bir parçası da bundan sonra başlıyor.\" Murat İkinci, son yıllarda artan çatışma ortamıyla birlikte uluslararası alanda savunma ürünlerine çok ciddi bir talep geldiğini belirterek, Türkiye'nin bu talepten yeterince faydalanabilmesi ve savunma sanayisi ihracatını artırabilmesi için üretim kapasitesinin ve ürünleri teknolojik olarak geliştirmeye…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -1215,7 +1293,7 @@
      "title": "Anthropic, yapay zeka kullanarak yüzlerce olası biyolojik keşif yaptığını duyurdu",
      "orig": "Anthropic, yapay zeka kullanarak yüzlerce olası biyolojik keşif yaptığını duyurdu",
      "key": "",
-     "summary": "EDITION Anthropic, yapay zeka kullanarak yüzlerce olası biyolojik keşif yaptığını duyurdu Teknoloji Yapay zeka Anthropic, yapay zeka kullanarak yüzlerce olası biyolojik keşif yaptığını duyurdu ABD'li yapay zeka şirketi Anthropic, yapay zeka modeli Claude'un yüzlerce yeni olası biyolojik keşif yaptığını duyurdu. Bu…",
+     "summary": "Bu kapsamda yaklaşık 270 biyolojik keşif adayını kamuoyuna duyuran Anthropic, bilim insanlarını bu keşifleri araştırmaya davet etti. Anthropic Üst Yöneticisi (CEO) Dario Amodei, sosyal medya üzerinden yaptığı açıklamada, \"Yapay zeka artık kalıpları tespit etme konusunda o kadar iyi bir noktaya ulaştı ki bilimsel araştırmalar için gerçekten iyi fikirler üretebiliyor.\" yorumunda bulundu. Anthropic'in keşif adayları arasında, hayvanlarda gözlenen sıra dışı genetik aktivite, tıbbi araştırmalara yeni yollar açabilecek bulgular, insan beyninde aktif olan ve daha önce tanımlanmamış bir gen ile köpek…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -1233,7 +1311,7 @@
      "title": "Hazır Noodle Kısır Yapar mı? TBHQ İnsanlarda Üremeyi Bozar mı?",
      "orig": "Hazır Noodle Kısır Yapar mı? TBHQ İnsanlarda Üremeyi Bozar mı?",
      "key": "",
-     "summary": "Hazır noodle tüketiminin kısırlığa yol açtığı iddiasını değerlendirmek için hem adı geçen koruyucu maddeye hem de beslenme ile doğurganlık arasındaki bilimsel bulgulara ayrı ayrı bakmak gerekir. Dört sıçan çalışması birlikte ele alındığında yavru yaşama oranı veya yavru vücut ağırlığı üzerindeki olumsuz etkiler yemde…",
+     "summary": "Hazır noodle tüketiminin kısırlığa yol açtığı iddiasını değerlendirmek için hem adı geçen koruyucu maddeye hem de beslenme ile doğurganlık arasındaki bilimsel bulgulara ayrı ayrı bakmak gerekir. Dört sıçan çalışması birlikte ele alındığında yavru yaşama oranı veya yavru vücut ağırlığı üzerindeki olumsuz etkiler yemde %0,5 ve üzerindeki düzeylerde ortaya çıktı. Çok yüksek yem düzeylerinde ise sorun görüldü: NTP'nin 1995 tarihli çalışmasında yemde %2 veya %4 (20.000 veya 40.000 mg/kg, JECFA'ya göre günde 1.000 ve 2.000 mg/kg vücut ağırlığı) TBHQ alan dişi sıçanlar yavru doğurmadı.",
      "points": [],
      "ai": false,
      "thin": false,
@@ -1251,7 +1329,7 @@
      "title": "HAVELSAN, yerli teknolojileri ilkokul öğrencileriyle buluşturdu",
      "orig": "HAVELSAN, yerli teknolojileri ilkokul öğrencileriyle buluşturdu",
      "key": "",
-     "summary": "Tutum, Yatırım ve Türk Malları Haftası kapsamında düzenlenen etkinlikte öğrenciler, hafta boyunca Türk savunma sanayisi bünyesinde geliştirilen ürünlerle ilgili maketler, resimler, pano çalışmaları gerçekleştirdi, okullarını bunlarla süsledi. HAVELSAN Mühendis Çocuk Yollarda Proje Sorumlusu Zeynep Şeyma Altundal…",
+     "summary": "Tutum, Yatırım ve Türk Malları Haftası kapsamında düzenlenen etkinlikte öğrenciler, hafta boyunca Türk savunma sanayisi bünyesinde geliştirilen ürünlerle ilgili maketler, resimler, pano çalışmaları gerçekleştirdi, okullarını bunlarla süsledi. HAVELSAN Mühendis Çocuk Yollarda Proje Sorumlusu Zeynep Şeyma Altundal Karaca, etkinliğe BAHA insansız hava aracını getirdiklerini ve aracı çocuklara anlatıp tanıttıklarını söyledi. Okulun öğretmenlerinden Aygül Zorgeçen de Tutum, Yatırım ve Türk Malları Haftası dolayısıyla okulda HAVELSAN'ı ağırladıklarını belirterek, şunları kaydetti: \"Öğretmen olarak…",
      "points": [],
      "ai": false,
      "thin": false,
@@ -1269,7 +1347,7 @@
      "title": "OpenAI, yapay zekasının 1 milyon dolar ödüllü matematiksel varsayımı ispatladığını öne sürdü",
      "orig": "OpenAI, yapay zekasının 1 milyon dolar ödüllü matematiksel varsayımı ispatladığını öne sürdü",
      "key": "",
-     "summary": "EDITION Teknoloji Yapay zeka OpenAI, yapay zekasının 1 milyon dolar ödüllü matematiksel varsayımı ispatladığını öne sürdü ABD merkezli teknoloji şirketi OpenAI, geliştirdiği yapay zeka modelinin, üzerine 1 milyon dolar ödül konulmuş matematiksel varsayımı ispatladığını iddia etti. Emirhan Demir 17 Aralık 2026 •…",
+     "summary": "Olimpia Milan Başantrenörü Luca Banchi, Anadolu Efes maçının ardından Turkcell Basketbol Gelişim Merkezi'nde basın toplantısı düzenliyor EDITION Teknoloji Yapay zeka OpenAI, yapay zekasının 1 milyon dolar ödüllü matematiksel varsayımı ispatladığını öne sürdü ABD merkezli teknoloji şirketi OpenAI, geliştirdiği yapay zeka modelinin, üzerine 1 milyon dolar ödül konulmuş matematiksel varsayımı ispatladığını iddia etti. İsmi açıklanmayan bu modelin, varsayımı ispatlayabildiğini öne süren şirket, bulguların ayrıca daha önceden çözülmüş \"Fermat'nın Son Teoremi\" adlı probleme yeni bir ispat…",
      "points": [],
      "ai": false,
      "thin": false,
