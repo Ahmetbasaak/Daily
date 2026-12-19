@@ -511,6 +511,27 @@ def build_topic(t, cfg, now, seen):
     return stories, pulse
 
 
+def ntfy_payload(topic, day, topics, site):
+    """Telefon bildirimi: her konunun ilk haberinin başlığı. JSON gönderim, Türkçe harfler başlıkta bozulmasın diye."""
+    lines = [f"{t['name']}: {t['stories'][0]['title'][:90]}" for t in topics if t["stories"]]
+    return dict(topic=topic, title=f"Günlük gündem hazır ({sum(len(t['stories']) for t in topics)} haber)", message="\n".join(lines), click=site, tags=["newspaper"])
+
+
+def notify(day, topics):
+    """NTFY_TOPIC tanımlıysa bildirim gönder. Hata build'i bozmaz."""
+    topic = os.environ.get("NTFY_TOPIC")
+    if not topic:
+        return
+    owner, _, repo = os.environ.get("GITHUB_REPOSITORY", "/").partition("/")
+    site = f"https://{owner.lower()}.github.io/{repo}/"
+    try:
+        req = urllib.request.Request("https://ntfy.sh/", json.dumps(ntfy_payload(topic, day, topics, site)).encode(), {"Content-Type": "application/json"})
+        urllib.request.urlopen(req, timeout=20).read()
+        print("bildirim gönderildi")
+    except Exception as ex:
+        print(f"WARN bildirim gönderilemedi: {type(ex).__name__}", file=sys.stderr)
+
+
 def main(cfg_path="config.toml", out="docs/data"):
     with open(cfg_path, "rb") as fh:
         cfg = tomllib.load(fh)
@@ -543,6 +564,7 @@ def main(cfg_path="config.toml", out="docs/data"):
     with open(f"{out}/index.json", "w") as fh:
         json.dump(dict(dates=days[:KEEP_DAYS]), fh)
     print(f"{day}: {n} haber, {n_ai} tanesi yapay zekâ özetli ({diag['ai']}), metni alınan haber {diag['texts']}, çözülen Google bağlantısı {diag['google']}")
+    notify(day, topics)
 
 
 if __name__ == "__main__":

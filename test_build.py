@@ -119,6 +119,13 @@ def test_junk_and_retry():
         build._once, build.time.sleep = old_once, old_sleep
 
 
+def test_ntfy():
+    tp = [dict(name="Ekonomi", stories=[dict(title="Faiz sabit")]), dict(name="Bilim", stories=[])]
+    p = build.ntfy_payload("k", "2026-12-19", tp, "https://x.github.io/Daily/")
+    assert p["topic"] == "k" and p["message"] == "Ekonomi: Faiz sabit" and "1 haber" in p["title"] and p["click"].endswith("/Daily/")
+    build.notify("d", tp)  # NTFY_TOPIC yok: sessizce çık
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"):
