@@ -2,7 +2,7 @@ name: Günlük özet
 
 on:
   schedule:
-    - cron: "0 4 * * *"
+    - cron: "47 3 * * *"
   workflow_dispatch:
 
 permissions:
