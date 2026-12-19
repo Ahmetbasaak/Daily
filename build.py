@@ -474,7 +474,7 @@ def build_topic(t, cfg, now, seen):
             pulse[23 - h] += 1
     skip = frozenset().union(*(stems(k) for k in t.get("keywords", [])))  # konu adı her haberde geçer, ayırt etmez
     cl = (ai_cluster(items, cfg) if items else None) or cluster(items, skip)
-    ranked = sorted(cl, key=lambda c: (len({i["src"] for i in c["items"]}), max(i["ts"] for i in c["items"])), reverse=True)[: cfg["per_topic"]]
+    ranked = sorted(cl, key=lambda c: (len({i["src"] for i in c["items"]}), max(i["ts"] for i in c["items"])), reverse=True)[: t.get("per_topic", cfg["per_topic"])]
     with ThreadPoolExecutor(6) as ex:
         infos = list(ex.map(lambda c: gather(c["items"]), ranked))
     heads = lambda its: list(dict.fromkeys((i["src"], i["title"]) for i in its))[:6]

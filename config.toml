@@ -9,7 +9,7 @@ summary_sentences = 2    # yapay zekâ yokken özet cümle sayısı
 # Modeller sırayla denenir: biri yoksa ya da günlük limiti dolduysa sıradakine geçilir.
 [ai]
 models = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash"]
-pause = 13                # istekler arası bekleme (sn), dakikalık limiti aşmamak için
+pause = 13               # istekler arası bekleme (sn), dakikalık limiti aşmamak için
 
 # keywords: doluysa haber başlık/özetinde bu kelimelerden biri geçmeli.
 # Feed bazında filter = false yazarsan o kaynak filtrelenmez.
@@ -35,6 +35,38 @@ feeds = [
 ]
 
 [[topic]]
+id = "dunya"
+name = "Dünya Gündemi"
+color = "#e8743b"
+per_topic = 4            # yalnızca en çok kaynakta yer alan öne çıkan haberler
+feeds = [
+  {name = "Google Haberler", url = "https://news.google.com/rss/headlines/section/topic/WORLD?hl=tr&gl=TR&ceid=TR:tr", filter = false},
+  {name = "BBC Türkçe", url = "https://feeds.bbci.co.uk/turkce/rss.xml"},
+  {name = "DW Türkçe", url = "https://rss.dw.com/rdf/rss-tur-all"},
+  {name = "Euronews", url = "https://tr.euronews.com/rss"},
+  {name = "AA", url = "https://www.aa.com.tr/tr/rss/default?cat=dunya"},
+  {name = "TRT Haber", url = "https://www.trthaber.com/dunya_articles.rss"},
+  {name = "NTV", url = "https://www.ntv.com.tr/dunya.rss"},
+  {name = "Hürriyet", url = "https://www.hurriyet.com.tr/rss/dunya"},
+  {name = "Sabah", url = "https://www.sabah.com.tr/rss/dunya.xml"},
+]
+
+[[topic]]
+id = "teknoloji"
+name = "Teknoloji"
+color = "#22b8cf"
+per_topic = 8
+feeds = [
+  {name = "Google Haberler", url = "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=tr&gl=TR&ceid=TR:tr", filter = false},
+  {name = "Webtekno", url = "https://www.webtekno.com/rss.xml"},
+  {name = "ShiftDelete", url = "https://shiftdelete.net/feed"},
+  {name = "DonanımHaber", url = "https://www.donanimhaber.com/rss/tum/"},
+  {name = "NTV", url = "https://www.ntv.com.tr/teknoloji.rss"},
+  {name = "Hürriyet", url = "https://www.hurriyet.com.tr/rss/teknoloji"},
+  {name = "Sabah", url = "https://www.sabah.com.tr/rss/teknoloji.xml"},
+]
+
+[[topic]]
 id = "ekonomi"
 name = "Ekonomi"
 color = "#d9a21b"
@@ -45,20 +77,6 @@ feeds = [
   {name = "Hürriyet", url = "https://www.hurriyet.com.tr/rss/ekonomi"},
   {name = "Sabah", url = "https://www.sabah.com.tr/rss/ekonomi.xml"},
   {name = "AA", url = "https://www.aa.com.tr/tr/rss/default?cat=ekonomi"},
-]
-
-[[topic]]
-id = "siyaset"
-name = "Siyaset"
-color = "#5b8def"
-keywords = ["meclis", "tbmm", "cumhurbaşkan", "erdoğan", "chp", "ak parti", "akp", "mhp", "dem parti", "iyi parti", "özgür özel", "bahçeli", "seçim", "muhalefet", "bakan", "kabine", "anayasa", "parti"]
-feeds = [
-  {name = "AA", url = "https://www.aa.com.tr/tr/rss/default?cat=politika"},
-  {name = "NTV", url = "https://www.ntv.com.tr/turkiye.rss"},
-  {name = "TRT Haber", url = "https://www.trthaber.com/gundem_articles.rss"},
-  {name = "Hürriyet", url = "https://www.hurriyet.com.tr/rss/gundem"},
-  {name = "Sabah", url = "https://www.sabah.com.tr/rss/gundem.xml"},
-  {name = "Cumhuriyet", url = "https://www.cumhuriyet.com.tr/rss/son_dakika.xml"},
 ]
 
 [[topic]]
@@ -73,6 +91,20 @@ feeds = [
   {name = "Hürriyet", url = "https://www.hurriyet.com.tr/rss/spor"},
   {name = "Sabah", url = "https://www.sabah.com.tr/rss/spor.xml"},
   {name = "AA", url = "https://www.aa.com.tr/tr/rss/default?cat=spor"},
+]
+
+[[topic]]
+id = "siyaset"
+name = "Siyaset"
+color = "#5b8def"
+keywords = ["meclis", "tbmm", "cumhurbaşkan", "erdoğan", "chp", "ak parti", "akp", "mhp", "dem parti", "iyi parti", "özgür özel", "bahçeli", "seçim", "muhalefet", "bakan", "kabine", "anayasa", "parti"]
+feeds = [
+  {name = "AA", url = "https://www.aa.com.tr/tr/rss/default?cat=politika"},
+  {name = "NTV", url = "https://www.ntv.com.tr/turkiye.rss"},
+  {name = "TRT Haber", url = "https://www.trthaber.com/gundem_articles.rss"},
+  {name = "Hürriyet", url = "https://www.hurriyet.com.tr/rss/gundem"},
+  {name = "Sabah", url = "https://www.sabah.com.tr/rss/gundem.xml"},
+  {name = "Cumhuriyet", url = "https://www.cumhuriyet.com.tr/rss/son_dakika.xml"},
 ]
 
 [[topic]]
