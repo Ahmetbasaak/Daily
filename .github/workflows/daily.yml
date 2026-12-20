@@ -3,6 +3,9 @@ name: Günlük özet
 on:
   schedule:
     - cron: "47 3 * * *"
+    - cron: "23 5 * * *"
+    - cron: "41 6 * * *"
+    - cron: "5 7 * * *"
   workflow_dispatch:
 
 permissions:
@@ -14,17 +17,27 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Bugünün verisi var mı
+        id: chk
+        run: |
+          d=$(TZ=Europe/Istanbul date +%F)
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ -f "docs/data/$d.json" ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-python@v5
+        if: steps.chk.outputs.skip != 'true'
         with:
           python-version: "3.12"
       - run: pip install googlenewsdecoder || true
+        if: steps.chk.outputs.skip != 'true'
       - run: python test_build.py
+        if: steps.chk.outputs.skip != 'true'
       - name: Build
+        if: steps.chk.outputs.skip != 'true'
         run: python build.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - name: Commit
+        if: steps.chk.outputs.skip != 'true'
         run: |
           git config user.name "gundem-bot"
           git config user.email "gundem-bot@users.noreply.github.com"
