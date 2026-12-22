@@ -1,0 +1,1963 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-22T06:40+03:00",
+ "diag": {
+  "ai": "ok",
+  "notes": [],
+  "texts": "49/52",
+  "google": "0/5"
+ },
+ "topics": [
+  {
+   "id": "trabzonspor",
+   "name": "Trabzonspor",
+   "color": "#c4284f",
+   "pulse": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4,
+    11,
+    10,
+    7,
+    1,
+    9,
+    14,
+    5,
+    4,
+    34,
+    22,
+    14,
+    6,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "stories": [
+    {
+     "title": "Trabzonspor sahasinda Kocaelispora 1-0 maglup oldu",
+     "orig": "Fırtına'ya son dakika şoku!",
+     "key": "Trabzonspor, Trendyol Süper Lig'in 16. haftasında sahasında Kocaelispor'a 90+5. dakikada yediği golle 1-0 kaybetti.",
+     "summary": "Trendyol Süper Lig'in 16. haftasında Trabzonspor, Akyazı'da Kocaelispor'u ağırladı. Mücadelenin uzatma dakikalarında Tobias Gulliksen'in attığı golle sahadan 1-0 mağlup ayrılan bordo-mavililer, bu sezon ligde ve resmi maçlarda üst üste üçüncü yenilgisini yaşadı. Bu sonuçla Trabzonspor 34 puanda kalırken, lider Galatasaray'ın 5 puan gerisine düştü ve ikincilik koltuğunu Beşiktaş'a kaptırdı.",
+     "points": [
+      "Maçın tek golü 90+5. dakikada Tobias Gulliksen'den geldi.",
+      "Trabzonspor 34 puanda kalarak lider Galatasaray'ın 5 puan gerisine düştü.",
+      "Bordo-mavililer bu sezon sahasında ilk kez mağlup oldu.",
+      "Kocaelispor, Süper Lig'de Mart 2002'den bu yana Trabzonspor'u ilk kez yendi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/trabzonsporaa-2512422.jpg",
+     "time": "2026-12-22T04:00+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY242Y2tScTBsNGJJTHBla285S2Q1eUtyel9sbEk3bWh5Q294Zmh5UTRLejk5OU9mVU5sOExNbVczQ3JTV1VkUFJELU9pd0J3WkNWV19YdVZwRlA2NnNvamltUUdrZmQzdjZfNWtraWF5dEZUdmFuT2N3UG5GVFVFZnBMYl9oUGhVdEdpNFpaWHVUc2JqVHNzQnhBRQ?oc=5"
+      },
+      {
+       "name": "TNT Sports",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeXBDV2tQLWlrQXh0bzdGRGlJbVp3dkNrdHllWVFPVVVvTE9wdlZHbHZ5QmdxUGN6NGdhak1sSVVWTHZveHV0MDAwQTNhelZoTElZSkk3WWRGTS11MDFLdlg3N29xcWNJaUVZVW13VXNNSDFPampJV3pYS3BVek9tSUc5WVhIUC04RGNCSDlhSHltNGFhOWdoSFRrcHFGVjFnZjZVY3ZwUEd4MzNaNzFQNEtn?oc=5"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZISFA3Tzl0R0VVY0VyU0dFNXg2cDg5MlA4Ync4cEpENzF5bWV3ZUwtekl5LXdTUWhLWFlURmhDOTA1TzAxTnBRTzNHR255TENzZGNHZVNBNjdkejNnVjZBaU1IbHRhVHlLWjVMY0YzYm96SnY2MElSTHh2b25uWVU1QjhiXzZ1Wmc?oc=5"
+      },
+      {
+       "name": "Posta",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdW11X256TzBNTU1vQnh4QXUzRy0tUzRhS1Z5akR6VXVuUllwSkpPMFp6N3EtS1g5Tl92b0FPNWdoZVpScGNfSG9Td2J6bUc1TmNkQW13TEhyY1hEcUJZc2hrVkF0MUtlWHlOUjdJZmg0Vko3ckJhYVpuMXBYS0lPTm1tbkEwSHNKaW9uVzdWdFlKNEtEdlNjOHp4M2FBTHQw?oc=5"
+      },
+      {
+       "name": "A News",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNUJLdmdTUGwtRTI1ZGZ6aUFHZ3hFc0dSSWhaQVFBTUYtcHZvYmdLb29YVk1mOXVPODV5S0NZM2V3a1cwQm9QeC1yRHZqemJTV2xQYm5BcFczZlhpSFJpcS1zMldfaGFVaDFpM0ZKOHV5OVM0MEYxa0kySUJSMnd4OGhMTFlhaGJrOGg5emdzUDQtelY3RGFPdGtwcXVmTzg5TER5T3BmZ29fdEIxcjlnS250QdIBuAFBVV95cUxQRERTQTNCMG50Y3FGWGlpWTNZeGJCWV93OHpja1llLXJGeXVPdFpXeFg0OTB3UFdoOWprd1RMZDZOOWE0ZWxab3RnXzBvT1VFUno4blpOTGY4M1NTU2xqNTd2T2tqaEFxMnNnRjREX3BCWjA5bC1jT3djaXBaSFVxaENnUzlUT0VVdnpHLU5CbnU1eTNhdzROR1JJbzlvX1R6b0tUMGs2M0Mta0xteUxZM201WWhRWkU0?oc=5"
+      },
+      {
+       "name": "beIN SPORTS",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZVVHYlhLM1VBYzJGMTZnOEowTElYSHI4YjlFWlNEZnRQRmFVOFpfaU1UcVc0QWZzSXV1bXRDR1ZyaWpwbFZsSlg4LTcxNy13enhkZ3A1eHpFT1Z4c0JtTlBDZ2U3OXRIWU5QRW5QdW1GUEkzMnBZM3E5Z1RZSG9CZGxRVENtMy1XdkNaQkMtRE1LOThGc3NIN3BYU25FaHI0QVpaTUx4bGh5cndrbGo1Mm5pQjE0Zw?oc=5"
+      },
+      {
+       "name": "Haberler",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSGVCcjIzbTRGTVJfdmFfckg3RVExNG1jbWhLeTJ4blZ1Rl9jRE9CWkpfQ2FGSmNfT0tmSDI3OUNac3REMjR2U3JmamRYdV8xZTFNYWFFMVZXa3llX21FYTBIZWVWWlJ4c1poUkdvX1hBcS0yWEp3ckJjVmdSeFJENlVMX1IyQkttajF1UWtB0gGQAUFVX3lxTE9wazZBcVFSMWxWUDlQS0hRWVFfYjFHeTJ4ZmFQb00tTWdiZ3Q5ZGJDWmZRd3FXejdFaTJXdHFEbklZSUJWSmJUV1BFLVZQNXRhelh5SG5NMGNVRlpnQWY4b3BJbjhESHc1UXA2d2poeTJ4Q0JZN2huNU1nbi1uSlBZQ3lud0YyRE9BQk80ZWhWeA?oc=5"
+      },
+      {
+       "name": "Sporx.com",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOVBWOFFVUVZ0Y1ZpeXFNUTFwQndKQmZkVTQzVDJwZHdNZVZraUhDdUV3SUhoazViXzVLWjJnNm1HSW8xZTRPckF6LUxzSGlMaDJ2aEltTGcxRmJOT3k1a0RvX3dKdWN6TlYxMUltT1ZaUW92X3VhUHhtX0Q1dHN1N2xqM09MMDI1UGlyUThweUsxalUxR2fSAZgBQVVfeXFMTk5xZEVHckZvQXh4WVFiY3NQYWZqdXZkdndHVTFKZmQ3aXBEc0NsNHVBVkxncWZDeEpFMWIxekRXaEdtNVdVbVYyQl9SNVpSVzFtVWJ4cWlNM2YyS2JQM2VTMEJZTFhodWM5MEpvdGN1djRvbnB1anZYVE1oQ1NncEppOFlXejZ3aW9LRGltMEJ6RXVlRUtybHg?oc=5"
+      },
+      {
+       "name": "Haberci TV",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVR0aW93dVQxak5wbzRvWFo5WW9aVW91Z1BrcHcwUHRrTHRmZ1dtdWNwWUNBTjVEVzkwVWktYlAxLW8teG9WMDVSLWNTT3JjZjN4RXNwaVZ3ekVjdWVieTRybnpMWWhEUTUwSjl4R09ONE5mQ2pxRlEzQ2pnWEktcV9XSXpCSGFP?oc=5"
+      },
+      {
+       "name": "Olay Gazetesi Bursa",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWTTZITEFwd0VsV3YzcGx0R3JPd2pVMGdBYnFZOVl2ell1OGFNcks4TlhGU0ZxZDRmaW9uSXpWS3M4T09jcGpzOVRLSzVWdElxdnFlck9YVjJiUG9jLW9tTkhFcmlUcHBC0gFwQVVfeXFMTm5yaWZpNGE2YnFyYTJkcWw3WDVmRF92d2dXUUJ1WmF3bXVWQTh4R2dZd3JJVlUwdlF5NXZKUHBCSm94eWNyZk82TTVtWVR3MmJLQ0tvT3puN1R2dzRCWXl5YVJYRFYwLVh2Wlk1emZOSw?oc=5"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/trabzonsporda-puan-kayiplari-surdu/4166501"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/kocaelispor-trabzonsporun-serilerine-son-verdi-24-yil-sonra-bir-ilk-43422215"
+      },
+      {
+       "name": "beinsports.com.tr",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2bGE0M3hMRzI2TkhZbnpURnBqdm5TM1Y2QXc1TUFFVEhBUk92ajVwOE1WZ0xkMnUxYWtlRFFsSUs5TDBBaWFqUWtQeEs0VnU4aVV4UkVWcXpKckF5NXRlUmJDUFdyQdIBbkFVX3lxTE9nQU5vXzBXcHNDU1dOakVwWmQtc1pNTDItRkx2R1hEc2J4TnVweDBQLXBRZy16dFlCR3NUUjl2R3ozYjBkV24tLWEwdEI4NFdwbVU5ODBmaW9GNnZ4aGtCTTBZbUlWQXFLbFVodVVn?oc=5"
+      },
+      {
+       "name": "Anadolu Ajansı",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeEVyNzVIQU1tN3B0T2ppUU1CeFBuRDFXS29XVXpRRUJrRHBlbHZFM21WYlRRUHhsNFhMWUdVbDU0a2RsTTNhS3VSNVRBdGlza3ptTFllT3ZPSGhtWDJBUEFYTm5nSXI0SmdZSmp6aTlSbDhSclBoQzdSbTdGXzNoUXhEZ3lqRlE?oc=5"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/21/trabzonspordan-bu-sezon-ic-sahada-ilk-maglubiyet"
+      },
+      {
+       "name": "Gazete Oksijen",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc0JzSl9SRzBFYWpvbHVNUzU4SjNNWVJXZDJrdzl1c0Q0SFVLTENSRW1vbU5KRDlTMF9XeGVOWUE4a2dXdmdEVUJXVlYtRkhRb3oxTXBjbjNQVmxOdFp0UFZXbmIzZjBKMW5KdGdGYlZHREpfa3E2ZXExYktkZHU1Y0hPLWM3MFNRSGRiV0dQUlRSYS1lMGVPN1llQQ?oc=5"
+      },
+      {
+       "name": "Son Dakika",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSFp1NVZma09OcXBqbmJ6NXJJTEZSdGZHbzUxRnYyd2hhR0FiMGk5X3oyZGJHQ0pOalhOa1A3R1FPSDBpd01jd3ZSekJpX2RhWFFiZVJZME5sbEpYeGhsa29mNEZ2NUkySzJETmwzbUxPR09DUUNNQnNmc3ZGSExyelBjOVdFR25reWc2eElDdFJxVGpZZ3lWVFZ0ONIBmgFBVV95cUxNNXVOQTdTaFBwV0RwdTJiaDE2Y0p0ODFCaklKUlhSRE1mY0lMMGFjay1uU1E2V0tiOURsRW5DZjluTnFyYU93eFRVLUw1TlBXNUZQcmNwQnBDX3ctdU5uSXN5eXlKYU1uSmE3WWtyaVVUbjhzM2hRVXZnc1NUQl9qWm4zUWwyM3VuTm14T1NvOVctcHFzOHptOVJ3?oc=5"
+      },
+      {
+       "name": "Goal.com",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb1FyNEFKaWNoNVZFT0Frdl9YaVkwMDJVYURjdDJjNnNBQVR3OWVhdDJCMlZtRjB4aWVZb0xTWG00eWszRm5jY3UzZVJhaDR3b3lhdzdsemJWM21sN3hnckpSTGI0WGc3VGlaNGhjYWFhbzN5eXFhcVNKMm5DaEtUcHlPSjZFcG4tZUYxMUJuaV9UNFR5bjgzN3c0OHlrQ3I4cXg3cDc5Z2Y3OWg3TURqQWprdWhaeXhpY3ZYbU5jeW8zRnBJVzVIaFlqT29wX3VYNkxMNU1jckR3U0IzMG1zRWcxZGtmdkd1MERR?oc=5"
+      },
+      {
+       "name": "Haber Kıbrıs",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa2lMdFVJUnZkZ3pYbDlrazJXRFQwVFNMZHEwaHl0QVRYRHFRWW91cTdJWEdnTE1GZ3JYWG9WaDAwanRmN2hwTnQ0WmFnXy1WOUxvcml0N0h6ellDQkp0WHNIR1FaYml1Zjc3U20tS2ZTRzl4VjdMVjBheUtMS0VpcDk0NU1HYm02ME02N2YweHhab3REdXA3Qkt5bGVGdw?oc=5"
+      },
+      {
+       "name": "Fotospor",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd0Nxb2FuUndhUjRUakRnbFVZMUNtWTBMcTFfNnlidFl3VUxqRWRueGJ5bGFFNXNiMUFVQXh4WWdOZWFvNDFIZ2FKR0hNRmVqMXliTHYtNURvQWF5TW15RkxuVFFoLWZJNml3dmhncnJLNmMycjlFdF9LOGZTbjBMUW1uQnR5UEVEXzktUXRjRU0?oc=5"
+      },
+      {
+       "name": "Odatv",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWGczQ0toMkRuejl0SzBnZW5kMUFzdkRZSHM5eEhhQWdNdEZkZFZKQVkxZmFvdEpyOWhoSVl2VTliNkdCSHBBX1luMmRPOEI3OGE3QmNlUFBhblpzT0VodmpXNXFLZ3hkcmx2WEw2Q1ZQbF9KVHdWR1d0ZUYxLTRQNzlKS293YTNjYmxj?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdlp5MGlNWlRkQjRTbHBXbjlpZjZ5cnYxeWtUV0ZKQzdsTEpwS1NDQzdnT2gtNm1zZ0UzZnlXazAteDFvMjZLZGt2eDNVdmtwWFJQU2NMM0R1Ry1UMU9zMXg4aDQ4N3F2aEhfaDdLazFsSF9lU2VjX3FGbkczbFhYcE5CcWI1SDBtQ3NYMXhNQXozbnBrYTVr?oc=5"
+      },
+      {
+       "name": "gdh dijital",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLUplQlhjNUQ5bDdOdFhlSlJYeVlnMGxDa3JBX0VobHpaZ29jV2Q5NlRhOC1PamJ5Nk4zWU5vSXdfMUtyNjJORjliZlhhdXBFd3o5djBTcUdqWl96bGdWc0tfMnZEbVZsTUNTNU1HR2F5VUdQQlRZclpwaVhta1VKdTJSMnN2OUtwdXVEWHNGakNVQ2hqek5rVHhaLWRja3BtZG1YS1JlTE42WEpla2owR1dmOW1OQQ?oc=5"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41MkJGc1B3RXR2bGttR0h3UHBVbWxjajNpOWNQUFMwQXFGYmtCRWJwTG1XUW5YaUZtNWhUWWZKVDlkZUp5cnpiQ1VUbmZDRmdTY2lJT0g1MnhsWGJCN2hMWGUtR0lKNFhrNGNNaUdoOA?oc=5"
+      },
+      {
+       "name": "Trabzonspor Kulübü Resmi Web Sitesi",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSaVpvSktfSlFDUEIxVEVjQ0FSLXdnaDdfUHNubEFsT21YN0V2RnlwcjhHbTBaUHV5Q21RYmNnbWVnUGJaQVk2eU5mOU4xQURsTXFJT0JMbV85SmNTcWFNMUhsSW1JWWJXbVpjTVdSSXR2cmx1eGw0eEZVazFVUFE?oc=5"
+      },
+      {
+       "name": "TRTSpor",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzNjSjlwdjl5eE5rMHdPTmxmcGIwMTZiYjEzNUhKanpGMWJ3WXZHcUdmN1I3MXM4S1NtN3FOSDlrdmU4NDZzbWJfSzBPU2V4THczSGpGMl9sSUFtMElla20xYmk2elZaVlRER0dYVzR6dzlBcnFfVHNkdzE1d09OWDFVQllLdGc?oc=5"
+      },
+      {
+       "name": "Evrensel",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHprTGRSUWZmalVucFhqeW1QUG9Fem5SQXRJUHZjcWZyTEV5aGRmQWVMSi1fYXNvOExJaVNnaWhhUUhIdTRsRS1BRUk2QUVqOFVvYzNzMVp0dDZQaXhLQ1BTRGFmUkJxdTNjX3dSTXliYXE2M2xoUDJuOXhxeF9kMlgzNDQyeTR1bzNzWFhzeDJQMjJfMWd4b0ppUnZQTHV3b2pGWkdB?oc=5"
+      },
+      {
+       "name": "Fotomaç",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFlMWW1PQ3c3eGRrU2tRNllwUTZxdE56QlMxNU9nbFZkQmVXYTFwSEhMVUd6M1hZTGVrOWN5a01wNWpyU1pwRHpBT01Wdk5nY2VpcnVoMGk1d01qT3QtZ3hYeHR0SVQ0ckpkSVVrX0hXZjBWbkQyNW95RUZ6anJhVTZ0YnA4MDBLNG9GeVhMLTl4YW1CQUFLZjJfRkVITS1hbC1QOWVaZkvSAa4BQVVfeXFMTXg1dTFINlBicWhReDQzR21SZFVHM05WVTBBLXVlZzZxdnh0Z3BlR0p4dW9yazUyb2FmT2JENFV2THRZNEgzTHBGazNoSFZncHc0VGQ4dDZDTTR6ZFFkX285X0tmZ3gxTTRBX1dfQ2thZl83RG8yOEo0NlBlbTBCcUpIVUtvSVZwUE1RRVJ3YzlVZXdRRnNiaUxDcVRieWhSV1p2eHEtTG9odWFaUEp3?oc=5"
+      },
+      {
+       "name": "Canlı Gaste",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMW5VczZ4S0hwY3ZsSTF2c081VmpMbXVRZjFPSU4wcldaVWIyaGx0S0ZuRmY3b3BkNjFacWI5Nkx2LVhZSWJYT29qWWtHa1ZTSEVqell6Q2RCMVFaUUVlZUFQZ1c3bVoxWUlydGNhWTc2dmpIbXRsaThJRTk5WGkxM1Z6ZU1oTTRLY2IyZl9haWhZdw?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/canli-veya-trabzonspor-kocaelispor-maci-canli-anlatim-super-lig-16-hafta-p392488"
+      },
+      {
+       "name": "Haber 7",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2xjbXpRdWZ6YTFYMy1sajZDYWF2Tjc4MC1OQ29tUGVMNW1ScEUzelUxbWtmYllyZ0ROQU5pMXFXTkdILVQzRXoxdld3UHcxbVlLZm5haW9oQzJneDVNZ1QwS1hpbFl2ZS11b0c2TUQya1MxSXhyUU1EZEdNWmVEZWFiT21kckp6YllDLWVrSFl1bE1VaHY2RDJCU2FRVzJsbV9aTm1xQy1RRnJxUU9aMtIBtwFBVV95cUxNMjN0MkZiYmtMUTFrcUhrZGt5R3pQUFJpZXptUmo5Y0pxbGtXSm83MGxLaVFrYlJUTEUzWlJUOFQyZHVNQ0tOeUlYVlE1UXN2bUg2TFY0WG0yWkRFQ042YmJHb1JDU2FPUDU5WG9QV05RR3VwV3NDb1VSVnB4ZTVuZ2QycFYybHJ4X1pZTFQ5QWdnZFk2cHpRaU54VUYxdVd6UFl2U2NtNnlnaHV3WkdhaF9wTE02bjg?oc=5"
+      },
+      {
+       "name": "Yeni Şafak",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSC1vUnVCOFI1Y2JOZmFyaERYRFEwUmUwWGtVcjVPNTZMVlZoQzlyY3Yxd0cwN01vSkJDUWF4SWNVN0VtUHc3MTZjdWFIdFMtZDVSZkl5S2lfbFY2T05Kb0JHaFdoMU5CcFVrUG4zNGJYcDVYOFlWNHJUVkhfZ1RCVW1SNlc5bElOUEFtUDZ1MGE?oc=5"
+      },
+      {
+       "name": "Dünya Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONjlTR1B5NFkteWRBRUZVcGo2THozQnBRek5kaG5FSkdzaHFnTWhaSVJvaWZIMjl2UUYxM2k3MGRBOFh2b0xGNFdwWXBFemdHdHVVRUpraTR4VVRkR3dtV095QUNOQVVvSFc4bTU2MGh0TGJiM2luVFp2ZzR0bWw3VzZFTDROb2djMnROc2RGMXBvQmNEb0VFZmF3?oc=5"
+      },
+      {
+       "name": "NTVSpor",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNjk2Z05NdzA1VDRQQkJWdTZSa09BY2V5VU9xOGFjVGVSNVh1NTFxOGgtMDlkc2l1dnd2V3I2MHRTY1N1WEdDWU93OWhWTlR0WWMyNFVya1UxOHRDU3pHN1lOSXFxMnAtZjJvbDNPVDdKTGFxRGJrT1V2c2llb2ZiZ0dmMTBIV2loWE8yaUJNWk1xUmhJcXZ2MWhLbDBrd9IBowFBVV95cUxNVE12Nmc4d05fdDZsQzNsWl91TURybDQ4ZW1ZRkpyYUpOME95RjMzWlprMlE4NWpubVNOenBZX2ZZMmRaeW10d0pSUDFMVkQ2RzlEb1dRaUJFeklRblVyUURHUVI5SzY1U2MzMUUzYUN4MXVIT0tScWFQTG1LQmNMZ0ZfbjRjcGhZWGplbS1FN3RYeTg3UkRTRk9jelhOWE5QU1Vv?oc=5"
+      },
+      {
+       "name": "CNN Türk",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb0lXak5uZ0dxck1zcWEtUm5meV8tLWYtOUFlN18tMU9JRTQ2QjlhSGlZXzQtcHJnRm1YQ0pHTng0OEZyaWV0ZktQVEhBSUtBRkh0bEVPeGY0M2VkRHBOVkdjeGxZUnR1YURHekFQSWEtNUZEcWYtRGtGVE1VNlpmd0k2TmZibGJQS1ZGenFpczJsUjdzOWM1WTVraG9DWWV2dUgtSWlRTjRfdXJmRG84SHJfSGdaZVFjUVZHNXI4TUF1NXF1R0djeTNBVWxXVl9yRVFrUGxDRS1ZZWpoaENsazZhS0FpUQ?oc=5"
+      },
+      {
+       "name": "Yeni Asır",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYVpxSEhUNVQ2RWR6WkNsOTRzWHBlQ3lLbEk5UExNTW5UWXh3LXZmaFNBWjA5RFloYzB1QWZFQTA5ODJxUDhaTkxhNDh2R0FCVHdLNWZERHU5dkJmdU1Fc3daamE3OGtZb1RmOVRQVUVPLWJ1MGtVS2FmcEtYXzVXQUp4Y3hJZ3pyZ3FPVUVsOHVXTUFBaFNuWkEwYWZfd1ZTWU9RQ2ZNcXdoRm92VHdCUHFNUnU?oc=5"
+      },
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmd4OWNBMkx3QU1EaUlnMG9TbWQyVGdnRVhUNVktZXBNZ2pYZzZzQUM5bWFPRFp4eVBrVlRUaHBJSy0xTjZCMHQxcngtR1lHZlc4YlZ1VnJKN3IwSFhtQkEwX0I3aF8tQk56ajJVa21lRzVzVGI0ZXhwZlNOUmVEamxRWE5JWXNDclRfVUtlUjcwM3BuT0w5UTN1bjFjaXhOOWhVR2plY2w?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFdCU2U3MXZGM3BBcFZZaUxrN2F0VndOWkpROEZSUDh2ZVBBTlNYc01raW9EXy00QWx1X1hLeGJBblJ4XzBia2ZSaXg4clh5emJEelNoV21fY0R1UzhPTEdaUUtYS0NTUTNGaFByd3lFRDJaY2I4MDdLbzNWRFNHSVFzRWRnRUd6TXk4X1dQOF9hSkpvelZJU2wybEVKYzU2MHFlZQ?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/21/akyazida-sok-gece-kocaelispor-905te-galip-geldi"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/sporskor/super-ligde-2026nin-son-maci-trabzonspor-kocaelispor-1756602"
+      },
+      {
+       "name": "Mackolik.com",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOejRueW1STEhHRDV3MnFOT0J4U0pHMTZETWJISUVVQ19lajNRenpZcHk1WG54bEpTVVZqZ0hjcnRqcXhVaEpVYkplRkpkd0Uyc1BpeU5fR3lFYnpJMmVhVXMxZGNrMVJxdXhFanc5bW1velRFY2dxZ3RONW5zRVhnSWZZNnFNM2FrWDh6RVR3LUNSNmhUNEVHaDBPU1djX2V6MTllRUp3?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Berkan Kutludan Trabzonspor itirafı",
+     "orig": "Berkan Kutlu: 'Gurur duyuyorum!'",
+     "key": "Kocaelisporlu futbolcu Berkan Kutlu, geçmişte Trabzonspor ile transfer görüşmelerinin olduğunu ancak nasip olmadığını söyledi.",
+     "summary": "Trabzonspor'u deplasmanda 1-1 veya 1-0 yendikleri maçın ardından açıklamalarda bulunan Kocaelisporlu futbolcu Berkan Kutlu, takımının performansını değerlendirdi. Basın mensuplarının sorularını yanıtlayan Kutlu, geçmişte Trabzonspor ile transfer görüşmesi gerçekleştirdiğini ancak transferin gerçekleşmediğini belirtti.",
+     "points": [
+      "Berkan Kutlu maç sonu açıklamasında takım arkadaşlarıyla gurur duyduğunu ifade etti.",
+      "Futbolcu, Trabzonspor ile daha önce transfer görüşmeleri yaptığını ancak nasip olmadığını belirtti.",
+      "Kocaelispor'a geldiği için çok mutlu olduğunu ve genç takımda forma şansı bulduğunu söyledi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b29983c972beacfe6f4e363.jpg",
+     "time": "2026-12-22T05:22+03:00",
+     "sources": [
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnlBd1lhMEp2ZWZOdDd3dE10ODF6ZjBndm5LdnZaQ0pTRGhHeTBpVU94N2tub1pqUkFXc3FiMW9ycGE5dGttN1NXZ25XRlo2dzF1QzJwVUNEQ2FzV1doQ0RhSmZkcm52bU5mMnpkNlN3aE8zMkhxVVdDMTdmRGRIc05TNzVTSzZPemZPc1dQWHlvaExyOVQ4WGd6blFWUjFh?oc=5"
+      },
+      {
+       "name": "SuperHaber",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMDZzRk5RQkxQRUt0SUcwYjJ4NHJrVXZsY1o3b0ZORVhoeWpiSWs1SXZfYTlJZTZiZHNuZkhQcXJCV2hER2xSUDctTUt1OXFaeTBOQU9NVXdkY0FjWG5rZ2o1TkhfZDVrVFRPY3J4YUxEek5MZzYyU2RlT0I3WEJCNFZuWFkwbjZ3V2ZWU0sybUpLOHViSU0yTEFVM1BxZmxxOEU1UHBiVUjSAagBQVVfeXFMTzA2c0ZOUUJMUEVLdElHMGIyeDRya1V2bGNaN29GTkVYaHlqYklrNUl2X2E5SWU2YmRzbmZIUHFyQldoREdsUlA3LU1LdTlxWnkwTkFPTVV3ZGNBY1hua2dqNU5IX2Q1a1RUT2NyeGFMRHpOTGc2MlNkZU9CN1hCQjRWblhZMG42d1dmVlNLMm1KSzh1YklNMkxBVTNQcWZscThFNVBwYlVI?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/berkan-kutlu-gurur-duyuyorum-43422269"
+      },
+      {
+       "name": "Haber 7",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRVhheHNwX1dBLUVfeURXOW5tLTBjbjFFNVhCYVAzc1d3YjN1RERvc0dUQWg4X2FrLTlNUWJaQWlYUDhsb2RVRjdfV1ZURUhjSXFucmtDaXlZRUFGX0dlZTd6V2gtVnk5WS1KWTBoWnRPV3VVbmR6X042RzZIY1ZKbzcyd21pcExxZFpKYkRJdUFVeXFLR1NlZElHOXNhMnZDQzFzZ2Rn0gGsAUFVX3lxTE5jZExGdnRHXzFjZmpHWXlMZUJXb0lpRVhWTEtMX3p4NWpocC1XRG5zU19zRTFiSHJRX3daVlhYYWFGN2N2NERYRkQzcUFhajIzYzhCcUgxN0N2M1RKTUk5bVNncnZyaF9vQzZnNUYxWUJrT1RlUFpBQXZTdTUxZ0xrMmx4b085ZGcwUXdYdEstS2dhTFl3QTR6Q2VsVmc0a2hEZmZ2dmoySjRRTk8?oc=5"
+      },
+      {
+       "name": "CNN Türk",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbGxLZGpiV29rMzgyMmZyOHRRV3hHaWNRY095WmYyQkdSSTNaQmVqb1JsTGp0SEttT1BjdDhvQ2hnVmNWT0VLN0pWR0RoWlNBM1JORTRfYWZ1MFo1MEFZQ1RFQ3ZLWVVuRWlRSlk3N0dQOHJSYnkwZzRKcjNzVEp3Q1AzVXZKdVZFd2FvQzNRUHZfWTZoSFpHREpxY3pRS1NuUEdLdDZhV0k?oc=5"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/21/berkan-kutludan-trabzonspor-sozleri-nasip-olmadi"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/berkan-kutlu-dan-transfer-aciklamasi-gorustuk-ama-nasip-olmadi-p392557"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0RoMXBxQ3laQ1EwaXJyT001eTg5QVBmZVNVY2RwNkZRVU53SXluY3VIUm5ic0xVT2tGU1BfenkyTVN6eFdsSW5hbjdkZThmanZ6UHRSUVJXUFlDY2NGZ3JKdGQtWU5Da01xbkVVc2tXTmV3SWFMbTZpU1QtcDhBYk54RjNuWVNiWWl6YWRuT2EybkkySlhoNzIyNzhpckdKVUJZcUZsZ3Y5SnJxbHBPR2JiMDNUUkxESGc?oc=5"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEdkMl8zcDdJYWRZMkdURmZ4bmNHSUtHS1Nvb3NjV19GWlZnd3loUUoteFdhZkZxNTd0bXJfZEZ3M2Yzc0JVMktzc3BwcTVwZjQ2TW9tNC14aTdsRVlKREJScmxxWEVfSWY2VXdUQVhuR1ZuS2hDOUdUaW9RYlpLdEdZd1Ntd2txb2h1dzZTQl9fckljR3dkWkcwc2N6RExZVlE?oc=5"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMnZfUnU3UHFDYXl2VjdUd01BUFo0Y0kzMHN3TERNWmZEQlcwcW9rMG1CenhBVkppOTJUR3NKb1BTb3VxM2ZxX0VIcnVJOVVBOFhySDZwbW1GOUI4QTVBT2xhM1o3UFhpMk5mQWNGZ1lWd09DZUplR1BrcFJzOHFOZVdwRnRiWk80Y1RpRw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor Richarlison transferi için Tottenham ile anlaştı",
+     "orig": "Richarlison adım adım Trabzonspor'a!",
+     "key": "Trabzonspor, Tottenham forması giyen Brezilyalı futbolcu Richarlison'un transferi konusunda İngiliz kulübüyle anlaşma sağladı.",
+     "summary": "Ara transfer döneminde kadrosunu güçlendirmek isteyen Trabzonspor, Tottenham ile Richarlison'un transferi için el sıkıştı. Bordo-mavililerin bu transfer için 10 milyon euro bonservis ve 2 milyon euro bonus ödemesi beklenirken, oyuncunun sağlık kontrolleri ve imza için Trabzon'a gelmesi planlanıyor.",
+     "points": [],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iaaspr.tmgrup.com.tr/d8053f/1200/1200/284/0/1000/718?u=https://iaspr.tmgrup.com.tr/2026/12/21/trabzonspor-baskani-ertugrul-dogan-richarlison-begendigimiz-bir-oyuncu-1797858122635.jpeg",
+     "time": "2026-12-22T01:29+03:00",
+     "sources": [
+      {
+       "name": "A Haber",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTDJkRlJFWE9mXzFHR2RQVVp4MVNEdzUwU3VlcV9QRFJqSlhPWjBLNkZnT1RPckNlaTdjTUdqb09POWc2NmNRbmFxdlA0R29qSl9rV0lQT1ZNbDdBRzFNLVB5bW1NalpLQ2ZQQjRiYzI1ODBvUzI2YXVSMUJBQnRzU29CSTB0Q1d3czlHeTRpRnZtV3FFTFJVVmY4QnRjMy12UmdfbGRZd2xLN1p6T2pJV1NpNUZDbXFGaGdoOGVxQm1fLVZzU0dR?oc=5"
+      },
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ1ozYllaYlRQTzZfdWNRUUdrS040MFBJdTBoOFlEQ1ZFdnV5M1cxblYwZXNzd2t3VWZ1V2wwSG12WVRScS11dXoycUpUT291ZTdya0ZnSkliSW82TmZ1bGZsZWdSUFZPUk1iZFJyaFdLZWFUQUdEV05SZ0tFblhfbGdQVks2M2R0ZHc5R1BIVnN3R0tjR0xta09WV2JTR0l4NFVhazVoRVRVMTcxNmg4OHlpVjJBeHJ3Y29TbmJoUU5EZk0?oc=5"
+      },
+      {
+       "name": "NTVSpor",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXJtdWRvXzYzV24zWEdSYk5ZQWRxSjNpTEMyZjk4OVZhWHlQZGVCb3ZEeTdEcHdKamdfWkhQaU9LUlNjSkQ3REFjU2JHQXBuUVh1dkh5THA0OG1WZnN3dWk5WXY3aDhHb1JxdUIxYmJrdmRrb2p2aS1QR25lV2t6bzl5ZWYzUjdFaWVUZ1o1YVBmOEdqOWxCek8yZHRLVUYzOEZPX3hTVUdiYUJKNGlkNNIBtgFBVV95cUxPaVBOaldDOEFvY19meF9pR0tmdkloV0dDQzJPZW9lM1lOTTc0Z19oYk5ESHk3Z0hDT09LSXZlWmduVXJiLXZFeDNSOEZqbXptalVaT0dhWjR5OVFGWXdqd1hvSGtCT0pkWXoxck9xQjNra2IxdWhjZlJvbXRfTUk4RDljOHQ4eUxqbXUwbUJmbTRUcFRHdlA5VTFUVGpwSVVUQ0oxbE82aHZvdUtjQ0dxcVdhblJjQQ?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/21/trabzonspor-baskani-ertugrul-dogan-konusuyor-canli"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYVA1V3NsdlZuRDByNUZtSHdXM2FNSGMxb2NtTWFsZ3Ftb1cxRHpQQ29JcWpWejFtMGpvVGxxN2l2SF9zQWNab3hPclFlUWV1QlYyTVhxbkVLdG1DYV8yRUtOSHQzVDBtUVBjaUJCblVMUGxRUi16YzVrS3AxSk4wWEVoQm1OOUpLTzNQNVhFRUVRTHFOUkIzLVZ2azI1djMxNW1yeE5CaC1ubnpDeXk3c3gxUXlMUzkxM2Z4Qnd5S1JnTzQ?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/super-lig-devi-dunyaca-unlu-yildizi-bitirdi-yarin-imza-icin-turkiye-ye-geliyor-p392481"
+      },
+      {
+       "name": "Transfermarkt",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM0NGQjROdi1uOFJ0eVo0ZjFEemhnTUhZOU5VOXB0NlFBUTNOTkRPOGtNQjhSaXU5bkppaU42M0pPQnFfSU52bWF0UE9GYnV3S2dBOTR4M05wNXczbG1zR3JIeTVMZXdxZElhc0xZNmw2UEVNY1VtZ0lrY2lrX0xVbEMwd0ZhX1dCNDRqalNfT1JxTEdQTGs2Q0FjZ1pZVG01MURkSExPRmVDWGk5WTRIUWtJM1Q2ZEJSSF9XcXEteGZ3T1lxbFhScXNOTmhoaV9nM0N6VVlkMzVsRnVrejdpTQ?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://www.haberturk.com/spor/foto/trabzonspor-richarlison-transferi-icin-tottenham-ile-anlasti-iste-odenecek-bonservis-3936652"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSzVQOUVKS2M4cnJwcjI4Y2RNRnI0cWtiYkJGczAta0ZtZnNRMUJTR0t6eG5uOXl6VjJzWXlWV1pNQldpTmdSRGktRkZhR1BDclpyazFVS3VSYUQ4RVFma09Tc3Z5NGZHWDJKQ29vTE8yeHNVV0poamNaRTZQQm1zNUFCMmxPLURDVXBaSDlubkh6aS15Rjl4MHUtWGRLMTZjRUtlNU0xdU5LUndxLXA3enQ0U0kyMXoxX2p2elNJUlVNX2FNbmR5ZA?oc=5"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdmVINEY4OTlDVHpYYmNDRjZic2hnN2FLdnBPWDhELWpHd0RuOTRpUW5LZmhEd2duMC0yX2pZYUdTd0ZkREFDZGVUWnY1ZEZGRjloTEVfMmhienFSbDFpaFVRQUVVOG9VaDVZekdNWjV6TmV4cEdTRkI2cmlXQk1ZajR1RENQcjNFdVNwQkk2d3RBV3pabVR1RUJ1T3JSZG8zLXMzemZkeU5RTm96dFlPSUZpNmdMbXFESWdRdEhkQVg?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Thomas Reis Kocaelispor yenilgisi sonrası konuştu",
+     "orig": "\"5 puan gerideyiz ama çok maç var\"",
+     "key": "Trabzonspor Teknik Direktörü Thomas Reis, Kocaelispor mağlubiyetinin ardından önlerinde çok fazla maç olduğunu ve üst sıralar için mücadeleye devam edeceklerini belirtti.",
+     "summary": "Kocaelispor'a son dakikada yediği golle 1-0 yenilen Trabzonspor'da teknik direktör Thomas Reis karşılaşmayı değerlendirdi. Üst üste gelen mağlubiyetlerden duyduğu memnuniyetsizliği dile getiren Alman teknik adam, puan farkının kapanabileceğini ve çalışmaya devam edeceklerini vurguladı.",
+     "points": [
+      "Thomas Reis takımın üst üste 3 maç kaybetmesinden memnun olmadığını ifade etti.",
+      "Teknik direktör, Galatasaray ile aradaki 5 puanlık farkın kapanabileceğini ve önlerinde çok maç olduğunu söyledi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/aa202612214341971243419705trabzonsporkocaelisporjpg-q9iGnpSmCEmG_rKztcZYYw.jpg",
+     "time": "2026-12-21T23:34+03:00",
+     "sources": [
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSDZvaEkwRkQtNmNIYUtGa3B6bWRNVDRoMTc4cWpTRDRra0pSajZVRG9NX1NJN3JvMFVMY1psOEFVT1Z3cEFKNWpmV2ZvYkcza0sxTndSOGJTZ1JHUk9hVVNtVjNnbXpGVE9xcU9YX25maWV2Z1ozZllTanFWTmluUFA2Q1VCYjREaFhRZ0IxSVl2NWpjWjZpZEZCY05abm9JVXNr?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/trabzonspor-teknik-direktoru-thomas-reis-bugun-bizim-gunumuz-degildi-p392554"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRmhmV0RvRTNhN29ncU5fTXAxNGxjYUdOY3dDNHAycEF2N1phTWlCMnRlaWpacG1hRG4zdExpTFdXVkczclZGNFN3V0owZ3d2cjlmNWdxbXRzVjBINHd1VEFsV0U3c1NlalZ5Q0hteWVvS0c1VmRhaDFMTWh4Sl8zZHdpNVlYVXFsTzU3RGhuRUJtSVBMaG1DZ0FzVHhXZEJYbmJTV1huTnBNR3k5WXN4UzdZZkRqUzZCSUd1OFdjS2paWW44cHBtTGVDT19rcE9nSU1zWkZUbVdiRU9TVHhhUnZB?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/thomas-reis-cikarmamiz-gereken-dersler-var-43422211"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/21/thomas-reisten-sampiyonluk-yarisi-sozleri"
+      },
+      {
+       "name": "Haber 7",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUJkb3JyajlqeS1CaU9fSHZfbzF6RUtEVkVhMVJfdHNjUjNiQ29HNEZlWmZPaFdQTmEwQk1WdzBaVFdENTVUZEMxaUFWc0hDUjZ5bFVKSW9JcEF5WmpaZ3ZpcW1hZEdrOGRXajFnNWRKTDNQdXBTVG90Q2RjM2h0UDBQdUYzQURRcXFfcUhfaWNPeE53LTNCNllDNnZ2d9IBpAFBVV95cUxOOE5LdlhrOW1INE51YzNJb1BINnlJMTJMUk9panVFVDBwVjg5TkxDOTRpQjlaWDRzSmZLUnRFeG9Yb0s2YzBDRUl6bXZwUDEtci1jU1RPYjdWRWJjVFJwaF9uRXliNnhSY1BfYnJlY2ZSb05Gc3Q1cXBJanZMWlhiazlseW5uR1NWSWhQNUtESktlVkR4S0pGdXF5MzVVNjkxS0RRaw?oc=5"
+      },
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa0xWcXZ1cXZCSEFobWp0Z0RKU0s0Z084b3Nwc2JuVmJsMFU5NWJzaHJlbGtILVZtSS1wUHR5OTE1UWxuWnVxMndqQjk5dkVUX2IyOGczYTRqcnBISlNUTDZDamN2RWFjSVREOE84T1V0dWR3VEc0bnJGRHh4QnlaX2RuaUlfUmYxVWxFVEpVbHNsN3A3Sk1NajI0c3R5bi16anI5MVNDYnA4aVpiQUlRaDF2UQ?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/21/thomas-reistan-kocaelispor-maci-sonrasi-puan-farki-hakkinda-aciklama-cok-gibi-gozukuyor-ama"
+      }
+     ]
+    },
+    {
+     "title": "Ertuğrul Doğan: Gönüllerin şampiyonu olmayalım, şampiyon olalım",
+     "orig": "Ertuğrul Doğan: 'Gönüllerin şampiyonu olmayalım, şampiyon olalım!'",
+     "key": "Trabzonspor Başkanı Ertuğrul Doğan, kulübün hedefinin gönüllerin şampiyonu olmak değil, doğrudan şampiyonluk yaşamak olduğunu belirtti.",
+     "summary": "Yeniköy Motors ile gerçekleştirilen sponsorluk anlaşmasının ardından açıklamalarda bulunan Trabzonspor Başkanı Ertuğrul Doğan, kulübün ekonomik yapısı ve transfer çalışmaları hakkında bilgi verdi. Sosyal medyadaki eleştirilere değinen Doğan, Trabzonspor'un güçlü olmasının istenmediğine dair bir algı olduğunu ve bu duruma karşı şampiyonluk hedeflediklerini vurguladı.",
+     "points": [],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/trabzonspor32e676b4900947f09e3769d8e52b1042jpg-_Ktekr7aHkiNSrs884_Pww.JPG",
+     "time": "2026-12-21T19:18+03:00",
+     "sources": [
+      {
+       "name": "NTV Haber",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX09wZEVsbEZHQkU3aE9TZUdsQ3NsLXY1Z1Y3VGcyWXUtRnFZRTVMb2pKY1A0NXFMTUZ2NXNsVndmNU15STNNeExMZjd5TjJMTUx5TGN1UzBucWwxVExkblA5RzB4YjFjM2VuUzdqRUJzVXh0YUFodVRsM0ZNME5xNGhwd0E4RnNvd2t6aVA2eE5scm1TN2xycUgwdlhpdWEwWHZHSUQ0MGp3eW5ySGtrX0ZCOERHVmxjMFBXRjQ2d2FPLU16dHRuQkdZWQ?oc=5"
+      },
+      {
+       "name": "Trabzonspor Kulübü Resmi Web Sitesi",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWlINmhpc1p0WjNxb3FMcERLTnAwc0lFWVczWlVDOEd4NzE3MlFQQkF3U09QLU5iUngtSVRHaFZrSjg5bG9scXJYRXE2WnlTbDMyY2VlbmRTNHhkVC1ROVVJOWxCS3JLcWpGWU5EMmoxeHJkLUNMaUlXUHFoSXlYUDhXenZaV3NtbDFFUno1X2RSVE9ZYTlLTmZBREg?oc=5"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/trabzonspor-ile-yenikoy-motors-arasinda-sponsorluk-anlasmasi-imzalandi/4166213"
+      },
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTEhCSWZXY3ZzbmNhaVIxQTNGYkxTejVfWkxDVDVUeVU5RDdkLVhaUzFnaWxLUlBtRHc5VDdhT0QxczhVYURCSlhRTUVjeUtDTUFxZEYxODFIZUV0UWR5Q2tqNnoxZGU0Y09KYjNfYlhIUHA4SGtRX09oRWNaQkttOHVTRjlGcFVnNUVpQTVLZC1qMWJLY0k5X1RBelZCVHdlOUI3Y2h0T3kwaGc?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/ertugrul-dogan-dan-flas-aciklamalar-trabzonspor-un-guclu-olmasi-istenmiyor-p392507"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/ertugrul-dogan-gonullerin-sampiyonu-olmayalim-sampiyon-olalim-43422003"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0RoMHJKU2F3R3Nad1BGc2czWmU3WTJjMklwYlMtNXc5a3Vyc3VlcTBSZDFiUEt0QXRhYlZIeWktT3M1UVVFQXRWbFhyRS1ra0xuOWlGTi1PNExyZ2xLTjBFeFYtWEFyNjR3Q05haTFPbVpXdF85RlVBQmhncEVXa1ZOV19VUWNkVHRjSW9kWUVENlExLUQ5YQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Franculino Dju: Hatalarımızı değerlendireceğiz ve konuşacağız",
+     "orig": "\"Hatalarımızı konuşacağız\"",
+     "key": "Trabzonspor'un forveti Franculino Dju, Kocaelispor mağlubiyeti sonrası hatalarını değerlendirip konuşacaklarını belirtti.",
+     "summary": "Kocaelispor'a evinde 1-0 kaybeden Trabzonspor'da genç forvet Franculino Dju maç sonu değerlendirmelerde bulundu. Üst üste iki maç kaybetmenin üzücü olduğunu belirten futbolcu, ligin henüz yarısında olduklarını ve gelişmek için zamanları bulunduğunu ifade etti.",
+     "points": [],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://im.haberturk.com/l/2026/12/21/ver1797884881/3936783/jpg/1920x1080",
+     "time": "2026-12-22T05:20+03:00",
+     "sources": [
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXFFMjI2Y2VDZUlQdXVNZHIwRGs2TThFWFlQa0ZDSUN2RGhCdHFzaTUwMXZFSUNfZXh4Rm5YbUVVUVJYSkUtOTdsVTRCX2hDc0tjU3cydGViaC00Wjh3dk9fX0pnVXRXWnp6cUJoMDZOcnVVUU94SF9DdnlnUHllRmRUNXBDOUk4Yk5FWjhPb1ctQmRrb204TUdaVlVLc0p2SFRZeDFGZDJBbFdEVGJablFNTGM0LTd3MjJDUTMzUWJQdw?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYU5wMFdJTmtWVVlRdHRtMFQtdVJCTTl4bXFYUTJLbDB0UnJmOEpRUHZHalVBNVVQbThsM0VETkJZR0NHSjd2dWlIa0U1T1Z2cWlsYmN6YTR4a1dBdGI0SkhDbEhjdzdCb0w0cTdqejRqek52OUxaV0daVENYNEJxM3M0ZGY?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/franculino-dju-cok-uzucu-43422224"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/21/franculino-dju-daha-cok-zaman-var"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYS1TRWdLSGVjS2Y4V2xUYW9kOVIxMGp1NFNpc2FTVXZQa21xQXEtdHE2c2QyS3FmQjd2ZWVtLUUwOVJSOThNTXY4bDZNTWFudXZUa2g3VzdlNmRCSnNBUWhYQUR4MmJSRlpvS2d2X09scXl1VFE2b2VMV096RTdkaDNSMUJhMXVH?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Aral Şimşir: En iyi günümüzde değildik",
+     "orig": "\"Ders çıkaracağız\"",
+     "key": "Trabzonsporlu futbolcu Aral Şimşir, Kocaelispor maçında en iyi günlerinde olmadıklarını ve bu yenilgiden ders çıkaracaklarını söyledi.",
+     "summary": "Kocaelispor'a karşı alınan 1-0'lık mağlubiyetin ardından konuşan Aral Şimşir, takım olarak yüzde 100 performans sergileyemediklerini belirtti. Yoğun maç takviminin bir mazeret olmadığını ifade eden genç oyuncu, bu maçtan ders çıkarıp çalışmaya devam edeceklerini kaydetti.",
+     "points": [],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://im.haberturk.com/l/2026/12/21/ver1797884160/3936782/jpg/1920x1080",
+     "time": "2026-12-22T00:36+03:00",
+     "sources": [
+      {
+       "name": "Haber 7",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUdoSHJ3eVN0MzVzR3NqZk50U0lVRFVJLS1SSldNb2VYbmdUOG5IX0htTlYzeGwtRHJiNkZ1Y1JhWGhmU0w4Vkd6SUFlMURQdHhiajhSa1I2S1pWYTdhbVVYaVZsZjE0aGQ4R2VkcmVEU0VIODZnbS0tUWRVeExQOUJNMGlEdnQtdGQ5UEtMLTVHd9IBmAFBVV95cUxNY2tDdFdVQ2NVNkhhQWxWQk9MNEJTcWJjcGE1dVRGZEV5cmRPRllCYVRRLXgycXB2bEo5WXlzdXkyV0hlOXB2cG1vcnVBTWhEOG83S2dMQUtXWl9RWDZwTWpRZjdwSTlpNTgtN0NUZEZSLWxpZXhFRW1Edm94Qi1xby14czlwb2d6UFNsaEozUDdSdzJpSGUwbw?oc=5"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeG91SzBnaVQxV2VHUEltN3VMZVBVbWhRV2kzTklORWZrQVh2RnlUOVRlSEpKSkFMdFFhMmJ4Q191cFBmRDlSZ1BGLTFxZ05tSjd3WFdfakp4Y1UtWHAtbTFRbTdudEI0VkoySHdYdm53UnZHaXVuM3JiSDZBOHdvc0ptSm1VTTRLX3Izbm9lLVV6djJO?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://www.haberturk.com/spor/aral-simsir-ders-cikaracagiz-3936782"
+      },
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzNnRHRHclkxbEtJT181V2REdzZhdmVVUTRPVWZ2dG9iQ0sxa3hsbDJROE1rRHlnbWFtT2Nzbmp4MjhRUURub2JwekMyTE5wVkl0ZXpwMFQwcjEyRkl1c3ZVX3V0MDl3VUZqTGh4LWU5dFBZNllDWTE1WWp2RmF6LTNKMjZIRmVuTWZQZlFlelNmZkE1MG5vVUlrUGFfU2FhZHBrZjFUUmFuZw?oc=5"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/21/aral-simsir-en-iyi-gunumuzde-degildik"
+      }
+     ]
+    },
+    {
+     "title": "Ernest Muçi üst solunum yolu enfeksiyonu nedeniyle kadrodan çıkarıldı",
+     "orig": "Trabzonspor'da Ernest Muçi, Kocaelispor maçı kadrosunda yer almayacak",
+     "key": "Trabzonsporlu futbolcu Ernest Muçi, akut viral üst solunum yolu enfeksiyonu sebebiyle Kocaelispor maçı kadrosundan çıkarıldı.",
+     "summary": "Bordo-mavili kulüpten yapılan açıklamaya göre, yüksek ateş ve halsizlik şikayetleri süren Ernest Muçi, Kocaelispor maçı kadrosunda yer almadı. Sağlık kurulu başkanı Ahmet Beşir, oyuncunun tedavisinin sağlık ekibi tarafından sürdürüldüğünü bildirdi.",
+     "points": [],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b29138e972beacfe6f4e0f4.jpg",
+     "time": "2026-12-21T14:55+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/trabzonspordan-ernest-muci-aciklamasi-43421824"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/trabzonsporda-ernest-muci-kocaelispor-maci-kadrosunda-yer-almayacak/4165933"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3NrcElVRXBVSVZTSFM2MXdjUjdITkJPU3ZjOXlDWFZQb0lIUEF5OURXWFQ0SGEyeUNqQl84VUtTaVgySGN2OWFyeGlzVFRrUk8zUS1qQkZjZ0NLRDJuTkVrcUM3cERzTWZxRkZ0c19nVjFvVXVtSDZ4V2ZkOEIwTEc5ZEY1VHBhOE41RGpxMWRrcWdWd21kS0pMcE5VeUFWQ0pfNnd5YWJkbjM2OTRHOXBnQQ?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/trabzonspor-da-muci-soku-kritik-macta-yok-p392466"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/21/trabzonspordan-ernest-muci-aciklamasi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "name": "Dünya Gündemi",
+   "color": "#e8743b",
+   "pulse": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    16,
+    17,
+    18,
+    17,
+    13,
+    12,
+    6,
+    13,
+    11,
+    3,
+    2,
+    0,
+    4,
+    6,
+    3,
+    3
+   ],
+   "stories": [
+    {
+     "title": "İsrail'de eski bakan Moşe Yaalon'dan Netanyahu'nun tutuklanması çağrısı",
+     "orig": "Netanyahu İran'a saldırı emri verdiğini açıkladı: 'Eisenkot hükümeti planı iptal etti'",
+     "key": "Eski İsrail Savunma Bakanı Moşe Yaalon, eski Başbakan Binyamin Netanyahu'nun nefret söylemi ve şiddeti kışkırtma suçlamasıyla tutuklanmasını istedi.",
+     "summary": "İsrail'de eski bakan Moşe Yaalon, Netanyahu destekçilerinin şiddet içerikli protestoları ve artan tehditler üzerine Netanyahu'nun tutuklanması çağrısında bulundu. Öte yandan eski Başbakan Netanyahu, İran'a yönelik kapsamlı bir saldırı emri verdiğini ancak bu emrin Başbakan Gadi Eisenkot ve Savunma Bakanı Liberman tarafından iptal edildiğini öne sürdü. Eisenkot'un ofisi ise bu iddiaları yalanlayarak Netanyahu'yu ulusal güvenliği kendi siyasi bekası için kullanan bir yalancı olmakla suçladı.",
+     "points": [
+      "Moşe Yaalon, Netanyahu'nun nefret söylemi ve şiddeti kışkırtma suçlamasıyla tutuklanmasını talep etti.",
+      "Netanyahu, İran'a yönelik kapsamlı bir saldırı emri verdiğini ancak bu planın Eisenkot ve Liberman tarafından iptal edildiğini iddia etti.",
+      "Eisenkot'un ofisi iddiaları yalanlayarak hiçbir saldırı hazırlığının durdurulmadığını açıkladı.",
+      "Eisenkot hükümeti 10 Aralık'ta Meclis'te yapılan oylamada 58 kabul oyuyla göreve başlamıştı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1678000/avigdor-liberman-lieberman-reu-1679401.jpg",
+     "time": "2026-12-22T06:23+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/israil-savunma-bakani-liberman-katil-netanyahunun-irana-saldiri-icin-yasa-disi-emir-verdigini-soyledi-967392.html"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONUdWTXBDTmdOVnVJTzZISG5qcXFjSUtHb19GQUVMM1FPM2VtNWNDczJhSWxsYm5IVDdKNVpQTWlZZ19KT21ETHIwcHdXbS1TZzdZUElOaEFqYTJzSy0wT3VfWjROV3ZDUUJYMkE3WHM3QmFvcmR5d191NlNLbkZ3aUVYLXlEWXpRWXpsS1ZxbXJmc2ttb1NVSGhlYlJkWk9XQ2pzNw?oc=5"
+      },
+      {
+       "name": "Diken",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vY1lJNXpMSWZuenZCYkdUaUk2Z19rZjJvLXJSN25Mb1BQWml3b09acmRkRWxPQ0NUS3hXUG9VaGlZbTdzV2Y4R2s4SXd0YTQ1cDZPMWdPSzRCNW9LQ2w2YWV6V3cybEJpSm5kaVozQUoyaW15cUhUaVdVeTkyM0U?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/netanyahu-irana-saldiri-emri-verdigini-acikladi-eisenkot-hukumeti-plani-iptal-etti-43422021"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/dunya/israilde-eski-bakandan-netanyahunun-kiskirticilik-suclamasiyla-tutuklanmasi-cagrisi-1756574"
+      }
+     ]
+    },
+    {
+     "title": "İran Devrim Muhafızları Kuveyt'teki ABD Patriot sistemini hedef aldı",
+     "orig": "İran Devrim Muhafızları: Kuveyt'teki hava üssünde bulunan ABD'ye ait Patriot sistemini hedef aldık",
+     "key": "İran Devrim Muhafızları, ABD'nin İran'a yönelik saldırı girişimine misilleme olarak Kuveyt'teki Patriot hava savunma sistemini vurduğunu duyurdu.",
+     "summary": "İran Devrim Muhafızları Ordusu, ABD ordusunun Cask bölgesindeki mevzilere yönelik başarısız saldırı girişimine karşılık olarak Kuveyt'teki Ali es-Salem Hava Üssü'nde bulunan Patriot füze savunma sistemi mevzisini karadan karaya füzelerle hedef aldığını açıkladı. Kuveyt ordusu da ülkenin füze ve İHA saldırılarına hedef olduğunu ve hava savunma sistemlerinin bunları önlemeye çalıştığını bildirdi.",
+     "points": [
+      "İran Devrim Muhafızları Hava-Uzay Kuvvetleri, Kuveyt'teki Ali es-Salem Hava Üssü'ndeki Patriot sistemine karadan karaya füzeler fırlattı.",
+      "Saldırı, ABD'nin İran'ın Cask bölgesindeki mevzilerine yönelik başarısız askeri girişimine ve hava sahası ihlaline karşı gerçekleştirildi.",
+      "Kuveyt ordusu, hava savunma sistemlerinin füze ve İHA saldırılarını önlemeye çalıştığını duyurdu.",
+      "İran ordusu gece saatlerinde Hürmüz Boğazı'nda ABD'ye ait bir MQM-170 ve bir MQ-1 tipi İHA'nın düşürüldüğünü açıklamıştı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/abd-iran-842128.jpg",
+     "time": "2026-12-22T06:14+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/dunya/irandan-kuveyte-saldiri-abdye-ait-patriot-mevzisini-hedef-aldik-1756633"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-kuveytteki-hava-ussunde-bulunan-abdye-ait-patriot-sistemini-hedef-aldik-967391.html"
+      },
+      {
+       "name": "Haber 7",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUDFZOU92RzdFSG84MG9UWm5ZenRfM0drUXlNZkhLT0NVQ1BzSUFGZ0NqOGRRSjFIdklQZ2pLc0R2bUFQSWN5eVhhcjJMTE1XSFpqNmlyYm5aVGdaM1hRV3JlUHB4ZlQtRzhCOHhXRTg3QWR0eU1QZ1MwMlRmX2tOUGxqUXR6cC1NbERVLVVGNFNrTUN4VXQzVlpMY1JFdGJyamZZdkRrbmZzRHFvdjdzSGc2bmxmcVlDeFVSRkUwcFFzZ9IBzAFBVV95cUxPRmhKX1dmWEtuYXNtcTBPbHF6TXFiZkY0a0NSa3NnMkRVUTJ4LUlLdjJ3MmI5Ry04WE1xZThaX0tKdzhPdktxM01kallEcWdKbWZHeFdvNkQ1d2xnZVdTZlNBYU5iMEw5SE5sSzhjVFBFYkR6dC1WNnpLQ1ZIejhtWmR3enhISWFGSERIRC1Mak5sbjhaMzRCTktqYmczUjN1Vl8wcEdCTHY4dUVRM2ZwTTZ1S2hOQmpKWktmdjFoQWVXeUVKeDhzeURFSFA?oc=5"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/kuveyt-ordusu-fuze-ve-iha-saldirilarini-onlemeye-calistigini-duyurdu/4166634"
+      }
+     ]
+    },
+    {
+     "title": "Irak'ta seyir halindeki araca düzenlenen İHA saldırısında 4 kişi hayatını kaybetti",
+     "orig": "Irak'ta seyir halindeki araca İHA saldırısı: 4 kişi hayatını kaybetti",
+     "key": "Irak'ın Zikar vilayetinde seyir halindeki bir araca düzenlenen İHA saldırısında 3'ü İran vatandaşı olmak üzere 4 kişi yaşamını yitirdi.",
+     "summary": "Bağdat-Basra kara yolunda Kerbela'dan Basra'ya giden bir araç İHA ile hedef alındı. Saldırıda 4 kişi hayatını kaybederken, olayda ölenler arasında İran destekli Kataib Hizbullah örgütünden bir komutan ile 3 İran vatandaşının bulunduğu açıklandı. ABD'li yetkililer saldırının Washington yönetimi tarafından düzenlendiğini belirtirken, Irak olayla ilgili soruşturma başlattı.",
+     "points": [
+      "Saldırı Irak'ın Zikar vilayetine bağlı El-Batha bölgesinde Bağdat-Basra kara yolunda gerçekleşti.",
+      "Ölen 4 kişiden 3'ünün İran vatandaşı olduğu İran'ın Basra Başkonsolosu Mustafa el-Tarfi tarafından doğrulandı.",
+      "ABD'li yetkililer saldırının ABD güçleri tarafından düzenlendiğini ve Kataib Hizbullah'tan bir komutanın öldüğünü bildirdi.",
+      "Irak Başbakanlığı olayla ilgili soruşturma için bir görev gücü oluşturdu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b298cdc972beacfe6f4e2d9.jpg",
+     "time": "2026-12-21T23:32+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/irakta-bir-araca-iha-saldirisi-4-olu-43422237"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSV9kWnZoMXhibzlKTVhUY3ZaeWU1MGV6cDRmV2ZKZjJYRi1VeE9HMDB4SXpjSlFCamJscXREVWdqeWpFSU5RUVpjVjFadG9FOHNoMUItdzdYMXFfQ2dqRUdUTEVERjNZRE5oa0lFaFUyWGk4WlM2ZXFnWG5WRHFYdmxscW5zaVd4Q2E0SmZR?oc=5"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/dunya/irakta-seyir-halindeki-araca-iha-saldirisi-4-kisi-hayatini-kaybetti-7726778"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/irak-basini-basrada-bir-araca-duzenlenen-saldirida-4-kisi-oldu/4166398"
+      }
+     ]
+    },
+    {
+     "title": "Grönland Başbakanı Nielsen'den ABD'ye karşı kaçırılma önlemi açıklaması",
+     "orig": "Grönland Başbakanı Nielsen kaçırılma ihtimaline karşı önlemler alındığını söyledi",
+     "key": "Grönland Başbakanı Jens Frederik Nielsen, ABD ile yaşanan gerilim sırasında kendisinin kaçırılma ihtimaline karşı önlemler aldıklarını açıkladı.",
+     "summary": "Grönland Başbakanı Jens Frederik Nielsen, Danimarka medyasına yaptığı açıklamada, ABD Başkanı Donald Trump'ın Grönland'ın kontrolünü ele geçirme söylemleri ve Venezuela liderinin yakalanması gibi olayların ardından kaçırılma ihtimalini değerlendirdiklerini belirtti. Nielsen, hükümetin olası gelişmelere ve güvenlik risklerine karşı gerekli tüm önlemleri aldığını ifade etti.",
+     "points": [
+      "Grönland Başbakanı Jens Frederik Nielsen, kendisinin kaçırılarak Ada dışına çıkartılması ihtimaline karşı hazırlık yaptıklarını söyledi.",
+      "Açıklama, Dışişleri Bakanı Mute Egede ile birlikte Danimarka'nın DR kanalına yapıldı.",
+      "Trump'ın Grönland'da kontrolü sağlama söylemleri Washington, Kopenhag ve Brüksel arasında gerilime yol açmıştı.",
+      "Daha önce New York'ta yapılan görüşmelerde ABD'nin Grönland'da 2 askeri üs kurmasını içeren bir güvenlik anlaşması imzalanmıştı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
+     "time": "2026-12-21T21:52+03:00",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CV2dHWTJkb2xLZ2hjY0xKUjMzdVgtRTRndUI3UzBRRzdKQWJ2ZzNhWmFJdFNjMFhsdTV3VzkyNFhldHd6R2JwMVRGd0lVbUdPUDZBaVF5TG9uVHRHRVHSAWNBVV95cUxQN3RlMU45SVdjdHhtVTBMSkxxdTFfeGZKXzhpaVhXeDFTLUd5RTBVZ2pKYmt5aGNvaDRsXzg2Z0VVVmJpUTRFOW81cl9rZFBablllVkVlQURzQnU3Z3BPblUxU00?oc=5"
+      },
+      {
+       "name": "BBC Türkçe",
+       "url": "https://www.bbc.com/turkce/articles/cqrmmwyz92kjo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/gronland-basbakani-nielsen-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi-967373.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/gronland-basbakani-nielsen-abd-ile-olasi-gerginlikte-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi/4166248"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teknoloji",
+   "name": "Teknoloji",
+   "color": "#22b8cf",
+   "pulse": [
+    6,
+    5,
+    9,
+    14,
+    11,
+    9,
+    7,
+    9,
+    10,
+    12,
+    11,
+    8,
+    10,
+    5,
+    7,
+    4,
+    3,
+    3,
+    1,
+    1,
+    0,
+    0,
+    0,
+    2
+   ],
+   "stories": [
+    {
+     "title": "2027 Yılında Çip ve Bellek Maliyetleri Nedeniyle Telefon Fiyatları Artabilir",
+     "orig": "Telefonlara zam geliyor: Nedeni çip fiyatları",
+     "key": "2027 yılının ilk çeyreğinde çip fiyatlarının yüzde 20 ila 30 oranında artması ve artan bellek maliyetleri nedeniyle akıllı telefon fiyatlarına zam bekleniyor.",
+     "summary": "Gizmochina'nın aktardığı bilgilere göre, 2027'nin ilk çeyreğinde çip ve bellek maliyetlerindeki büyük artışlar üreticileri zorlamaya başladı. Yapay zeka veri merkezlerinin yüksek bellek talebi bu artışı tetiklerken, Xiaomi gibi bazı üreticiler Çin'deki bazı model fiyatlarını artırmaya başladı ve uzmanlar yeni telefon alacakları mevcut fiyatları değerlendirmesi konusunda uyarıyor.",
+     "points": [
+      "Çiplerin toptan satış fiyatlarında yüzde 20 ila 30 veya daha fazla artış bekleniyor.",
+      "Artışın temel nedenlerinden biri yapay zeka veri merkezlerinin yüksek kapasiteli bellek ihtiyacı.",
+      "Xiaomi Başkanı Lu Weibing, bellek fiyatlarının yüzde 400'ün üzerinde arttığını açıkladı.",
+      "Xiaomi, artan maliyetler nedeniyle Çin'deki 14 farklı telefon ve tablet modelinin fiyatını artırdı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://imgrosetta.webtekno.com/file/624711/624711-640xauto.jpg",
+     "time": "2026-12-21T17:37+03:00",
+     "sources": [
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/yeni-bir-telefon-almak-istiyorsaniz-acele-etmeniz-mantikli-olabilir-h230959.html"
+      },
+      {
+       "name": "Mynet",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ29aaDg3VFVUV1k5cFJ6Mm5Pb0RvRVJ5bUNsWjItaS1rMHpJeThVS3JFUzl3NWRXRTBORGxyb1hGY0Fva0lQMGZ0RWh3M04ycV9xUERkaFhSLWRYUmNBaWg4ZWFXTDFzYnJLdEUtalBZeTk0ejR2Y1p5a2VfOGVTMWE2eGpLTGpYd3FzZ1FsTTl3c2p6YkNQLUxid2RRM0I40gGmAUFVX3lxTE1faDhDaTNRMEhZaTBCbnd2cWx6OHJLbXhpX2FySkxVaXRCMEY3UDhyeWctS1VkdlJIZE9MbWNRTTJaakduNHlRdGJfZ2xqYTB1ZWg0ckZYYTh5MFNLLVhFNU5YZ3NhWTVfTkVhYW1QeGpKTXBZWkFWSXprcXNoaTNRSTZYNUVVMEJjQnBsRF84OUNKbHY3X2JaNWVrTlV6cTV6akRYb0E?oc=5"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/bir-sonraki-telefonunuz-daha-pahali-olabilir-maliyetler-artiyor--214460"
+      },
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/cip-fiyatlari-telefon-2027-zam"
+      }
+     ]
+    },
+    {
+     "title": "SpaceX Starship 16. Test Uçuşu Teknik Sorunlar Nedeniyle Ertelendi",
+     "orig": "Starship Flight 16'da Super Heavy yakalandı",
+     "key": "SpaceX, fırlatma platformundaki teknik sorunlar, olumsuz hava koşulları ve güzergahtaki gemiler nedeniyle Starship'in 16. test uçuşunu erteledi.",
+     "summary": "SpaceX, Teksas'taki Starbase tesisinden gerçekleştirmeyi planladığı Starship 16. test uçuşunu yakıt yükleme sistemindeki sızıntı ve teknik aksaklıklar sebebiyle ertelemek zorunda kaldı. Elon Musk ve şirket yetkilileri, uçuşta ilk kez iki aşamanın da fırlatma kulesiyle yakalanmasının deneneceğini belirtirken, yeni denemenin salı günü gerçekleştirilmesi planlanıyor.",
+     "points": [
+      "Uçuş 20 Aralık Pazar günü Teksas Starbase tesisinden yapılacaktı.",
+      "Erteleme nedenleri arasında fırlatma platformu sorunları, hava koşulları ve rota üzerindeki gemiler yer aldı.",
+      "Yakıt yüklemesi sırasında ciddi bir sızıntı yaşandı.",
+      "SpaceX, yeni fırlatma denemesini Türkiye saati ile Salı günü 01:15'te yapacak.",
+      "Görevde Super Heavy güçlendirici ve Starship uzay aracının fırlatma kulesi yardımıyla yakalanması amaçlanıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/starship-flight-16-super-heavy-yakalama-kapak-2212.jpg",
+     "time": "2026-12-22T06:06+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/starship-flight-16-super-heavy-yakalandi"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/spacex-starship-in-16-test-ucusunu-erteledi--214474"
+      }
+     ]
+    },
+    {
+     "title": "GÖKSUR Gece Atışında Test Edildi ve F1 Füzesinin Uçuş Testleri Sürüyor",
+     "orig": "GÖKSUR gece atışında test edildi: Kacır görüntüleri paylaştı",
+     "key": "GÖKSUR gece atışında test edilirken, F1 füzesinin uçuş testleri başarıyla devam ediyor.",
+     "summary": "GÖKSUR sistemi gece atış testinden geçerken görüntüleri paylaşıldı ve Haluk Görgün F1 füzesinin uçuş testlerinin başarıyla sürdüğünü duyurdu.",
+     "points": [
+      "GÖKSUR gece atışında test edildi.",
+      "Haluk Görgün, F1 füzesinin uçuş testlerinin başarıyla sürdüğünü açıkladı."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "",
+     "time": "2026-12-22T02:23+03:00",
+     "sources": [
+      {
+       "name": "Yeni Akit Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVpQdVpkWl9OSmVhQVZZNnNBa3BBby1KVmJ2QThHZ3B1dUo4VjFUWEFiOWx2S1NXMmt0X2djV3o5UzlSMHVYdWdrZlpLaHBveHVKS3BVOEJYaHJCUjFOSVYzYU5hVzhnZlRHY0w0aGVXbE5MUTBvdy1WMUk5QWlBWEthU2swdEE5WGFSRDBTMXpua1AwYjhDVU1MZjhuN21fRmpDZk5XQUNfZ9IBrAFBVV95cUxQWDRxMVV0aTVnUENHVmNrbkdJRFZIa2piT2phVGdFbkpVMzJmczFwalhPc3B3cmJKR0dseHJ2TWVtd25XOXdYOUNfUy1XRFZodXRmRWVpN0V3WW9HMTc4YTV5UWt4SDR2WFkzTE9NUzYzMVZMMVNmQ3FmclNKM1Z5Wm5vb2pjQWs0TVhVem9VVG9mSXhrX2tjRjNrRUlpTlN3UURGTXpXV21zd0d5?oc=5"
+      },
+      {
+       "name": "İnternet Haber",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLUVhUWY1d25kckY2NldSa0o2dVcwX2FpZlRiNVRRYUVvV1Z5R0VWb1ZScXFIUVlWQ0g2SEZlcXB0eEZVTndHaE5vcVMyZEhzQVNJdGpqMjFyLWREdUNFdVJHSmFWNG1td0JkUUhNTkNXRmdBVnVhdHFWS0RpVnFickpEeFdLQjRQeG9vaXVaUDlLdDJGUXpuOXBaVHQ0ejVwWGhtN3hYanlwZTVT?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Google Antigravity Mobil Uygulaması Çıktı ve Ücretsiz Plana Remote Agents Eklendi",
+     "orig": "Antigravity ücretsiz planına Remote Agents geldi",
+     "key": "Google'ın Antigravity mobil uygulaması çıktı ve ücretsiz planına Remote Agents özelliği eklendi.",
+     "summary": "Google, yapay zeka ajanlarının işlerinin telefondan izlenip onaylanmasını sağlayan Antigravity mobil uygulamasını yayınladı; ayrıca ücretsiz hesaplara getirilen bulut tabanlı Remote Agents özelliği sayesinde bilgisayar kapalıyken bile görevler sürdürülebiliyor.",
+     "points": [
+      "Uygulama Türkçe dil desteği sunuyor ve Türkiye'den indirilebiliyor.",
+      "Ücretsiz planlardaki Remote Agents ile bilgisayar kapalı olsa bile görevler devam ediyor.",
+      "Yeni /theme komutu ile hareketli duvar kağıtlı temalar ajana hazırlatılabiliyor."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/google-antigravity-mobil-kapak-ender.jpg",
+     "time": "2026-12-21T20:42+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/google-antigravity-mobil-uygulamasi-cikti"
+      },
+      {
+       "name": "LOG",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbHNGMmZKVFNucUpyamtCb0pkazlfeWFqUVNreEJkSFJuekthRGp3WEJvcmNQZFg1TjB6cnQ5aUYwYXl4V1dvdkttS1NwVWZhbVdKR3hUQktMbVdtZFhJalRaM2pJdS1YbkVad3RtTDI3VGtON1ZzNjRzdF80YUljRQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "The Witcher 4'te İpuçları ve Ciri'nin Kararları Görev Sonuçlarını Değiştirecek",
+     "orig": "The Witcher 4'te ipuçları görevleri değiştirecek",
+     "key": "The Witcher 4'te oyuncuların ipuçlarını yorumlayarak vereceği kararlar görevlerin sonunu etkileyecek.",
+     "summary": "CD Projekt Red, The Witcher 4 oyununda hazır ipucu sistemi yerine oyuncuların kanıtları bizzat değerlendireceği bir mekanik sunacağını açıkladı. Ciri'nin soruşturma sırasında elde ettiği bulgulardan çıkardığı sonuçlar hikâyenin ve görevlerin gidişatını doğrudan değiştirecek.",
+     "points": [
+      "Anlatı yönetmeni Philipp Weber, oyuncuların kanıtları kendilerinin değerlendireceğini belirtti.",
+      "Yan görevlerde korku, romantizm ve gerilim gibi farklı anlatım türlerine yer verilecek.",
+      "Oyunun 2028 yılında PC, PlayStation 5 ve Xbox Series X/S platformlarına çıkması bekleniyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/the-witcher-4-ciri-ipucu-kapak-2112.jpg",
+     "time": "2026-12-21T19:36+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/the-witcher-4-ipuclari-gorev-sonu-sorusturma"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/the-witcher-yeni-oynanis-bilgileri-h230968.html"
+      }
+     ]
+    },
+    {
+     "title": "Otomotiv Sektöründen Made in Europe ve Sıfır Araç Pazarı İçin Kritik Uyarılar",
+     "orig": "Made in Europe Türk otomotivini nasıl etkiler?",
+     "key": "Otomotiv sektörü temsilcileri, sıfır araç pazarının 2027 yılında 900-950 bin adet bandında kalabileceğini belirtti.",
+     "summary": "2PLAN'ın düzenlediği konferansta sektör temsilcileri, finansman ve ÖTV koşullarının değişmemesi durumunda sıfır araç pazarının 2027 yılında 900-950 bin adet seviyesinde kalabileceğine dikkat çekti.",
+     "points": [
+      "Değerlendirme 2PLAN'ın konferansında sektör temsilcileri tarafından yapıldı.",
+      "Finansman ve ÖTV koşulları değişmezse pazar 900–950 bin adet bandında kalacak."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/2plan-otomotivde-yeni-donem-konferansi-2112.jpg",
+     "time": "2026-12-21T17:52+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/made-in-europe-turk-otomotiv-2027-sifir-arac-satislari"
+      },
+      {
+       "name": "BirGün Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFJMNVRLdjRzUGFfeWJicUY3cC1lV2lYclF5MTFuLXhqVlpOV1gzdlZaTUhrQnduQTNGNVZMVnRDTEtvUWdkcjUtQmQzR0J5UVpGdHpQWHV1a3VKZzM3MDlLRlc0eU91ODRCRmprUjlhLWpNaE5sWGRNOE5nR3BpNE9GZFQ3dndQUUpUXzUtLUdUcDhhQ3R4ZUoxcTltbE1FU1poLTNnUnN5ZTBrT3c?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Samsung Yeni Nesil Yapay Zekalı TV Serisi İçin The First Look 2027'yi Duyurdu",
+     "orig": "Samsung 2027 TV serisi geliyor: The First Look 2027 etkinliği duyuruldu",
+     "key": "Samsung, yeni yapay zekâ destekli televizyonlarını tanıtacağı The First Look 2027 etkinliğinin tanıtım videosunu yayınladı.",
+     "summary": "CES yaklaşırken Samsung, siyah beyaz televizyonlardan bugüne uzanan tarihi hatırlattığı ve yeni yapay zekâ özelliklerine işaret ettiği tanıtım videosuyla The First Look 2027 etkinliğini duyurdu. 4 Ocak'ta gerçekleştirilecek etkinlikte televizyonların yanı sıra ev aletleri ve mobil cihazları kapsayan bütünleşik vizyonun paylaşılması bekleniyor.",
+     "points": [
+      "Tanıtım videosunda 1973 model siyah beyaz ve 1977 model renkli televizyonlara yer verildi.",
+      "Etkinlik 4 Ocak tarihinde gerçekleştirilecek.",
+      "Odağında televizyonlar yer alsa da ev aletleri ve mobil cihazlar da tanıtılacak."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://imgrosetta.webtekno.com/file/703906/703906-640xauto.jpg",
+     "time": "2026-12-21T17:38+03:00",
+     "sources": [
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/samsung-the-first-look-2027-tanitim-videosu-h230963.html"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/samsung-2027-ai-tv-modelleri-geliyor-etkinlik-duyuruldu--214463"
+      }
+     ]
+    },
+    {
+     "title": "Chery Rely Hi800 Tanıtıldı: 476 Beygir Güç ve 1.350 Km Menzil Sunan Dizel Hibrit Pikap",
+     "orig": "Chery'den 1.350 km menzilli dizel hibrit pickup",
+     "key": "Chery, 476 beygir güç üreten ve toplamda 1.350 kilometreden fazla menzil sunan dizel hibrit pikabı Rely Hi800'ü tanıttı.",
+     "summary": "Çinli üretici Chery, 2.5 litrelik turbo dizel motoru şarj edilebilir hibrit teknolojiyle buluşturan Rely Hi800 modelini tanıttı. 2027'nin ilk çeyreğinde Çin pazarında satışa çıkması beklenen araç, tam elektrikli modda 135 kilometre yol alabiliyor ve hibrit sistemle toplamda 1.350 kilometreyi aşan menzil sunuyor.",
+     "points": [
+      "Araç 476 beygir (350 kW) güç ve 800 Nm tork üretiyor.",
+      "33,7 kWh LFP batarya ile yalnızca elektrikli olarak 135 kilometre gidebiliyor.",
+      "NEDC ölçümüne göre toplam menzil 1.350 kilometreyi aşıyor.",
+      "Kabininde 15,6 inç multimedya ekranı, 10,25 inç dijital gösterge ve Snapdragon 8155 işlemci bulunuyor.",
+      "2027'nin ilk çeyreğinde Çin pazarında satışa çıkacak."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://imgrosetta.webtekno.com/file/703900/703900-640xauto.jpg",
+     "time": "2026-12-21T17:37+03:00",
+     "sources": [
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/chery-rely-hi800-fiyati-ve-ozellikleri-h230962.html"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/chery-den-1-350-km-menzilli-dizel-hibrit-pickup--214453"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "name": "Ekonomi",
+   "color": "#d9a21b",
+   "pulse": [
+    1,
+    6,
+    5,
+    18,
+    12,
+    6,
+    9,
+    3,
+    4,
+    12,
+    8,
+    5,
+    2,
+    2,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0
+   ],
+   "stories": [
+    {
+     "title": "Fitch ve S&P'den Türkiye icin 2027 beklentileri aciklandi",
+     "orig": "Fitch ve S&P'den Türkiye için 2027 öngörüleri",
+     "key": "Uluslararasi kredi derecelendirme kuruluslari S&P ve Fitch, Turkiye'nin 2027 yili sonunda enflasyonun gerilemesini ve politika faizinin yuzde 29'a inmesini bekliyor.",
+     "summary": "S&P Global Ratings ve Fitch Ratings, Turkiye ekonomisine iliskin 2027 yili ongorulerini paylasti. Ikili, dezenflasyon sürecinin devam edecegini ve TCMB'nin politika faizini yuzde 29 seviyesine dusurecegini ongorurken, uzun vadeli kredi notunu BB- ve gorunumu durağan olarak surduruyor.",
+     "points": [
+      "S&P, 2027'de Turkiye'nin yuzde 3,5 buyumesini ve yil sonunda enflasyonun yuzde 20,8'e gerilemesini bekliyor.",
+      "Fitch, 2027 enflasyon tahminini yuzde 23,5'ten yuzde 26'ya yukseltti ve petrol fiyati beklentisini varil basina ortalama 80 dolar olarak belirledi.",
+      "S&P'nin 2027 degerlendirme takvimi 16 Nisan ve 15 Ekim olarak belirlenirken, Fitch'in takvimi 15 Ocak, 9 Temmuz ve 17 Aralık'ta gerceklesecek.",
+      "Her iki kurulus da TCMB'nin 2027 sonunda politika faizini yuzde 29'a indirmesini onguruyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/fdff90/1200/675/0/0/1672/941?u=https://isbh.tmgrup.com.tr/sbh/2026/12/21/fitch-ve-spden-turkiye-icin-2027-tahminleri-enflasyon-ve-faiz-beklentileri-belli-oldu-1797853626233.jpg",
+     "time": "2026-12-21T14:47+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/fitch-ve-spden-turkiye-icin-2027-tahminleri-enflasyon-ve-faiz-beklentileri-belli-oldu-7726487"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/uluslararasi-kredi-derecelendirme-kuruluslari-turkiye-ekonomisi-icin-2027-ongorulerini-acikladi/4165661"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/fitch-ve-s-p-den-turkiye-icin-2027-ongoruleri-3798360"
+      }
+     ]
+    },
+    {
+     "title": "AB'de Made in Europe duzenlemesinde uzlasma saglanamadi",
+     "orig": "OSD'den Made in Europe uyarısı: Gümrük Birliği hükümlerine aykırı",
+     "key": "AB uyesi ulkelerin otomotivde menser kriterleri uzerinde uzlasma saglayamamasi nedeniyle Made in Europe duzenlemesi 2027'ye kaldi.",
+     "summary": "Avrupa Birligi'nin Sanayi Hizlandirma Yasasi kapsamindaki Made in Europe duzenlemesi ve otomotiv emisyon standartlarinda 27 uyke uzlasma saglayamadi. OSD, Turkiye'nin bu surecten dislanmasinin Gumruk Birligi'ne aykiri oldugunu ve sektorde risk yarattigini vurguladi.",
+     "points": [
+      "AB Daimi Temsilciler Komitesi toplantisinda uzlasilamamasi nedeniyle gorusmeler Ocak 2027'ye ertelendi.",
+      "OSD, Turkiye'deki nihai montaj ve parca mensei kriterlerinin duzenleme kapsamina kalici olarak alinmasini istedi.",
+      "Avrupa Komisyonunun ilk teklifinde Turk parcalari kamu desteklerinde es deger kabul edilirken, Avrupa Parlamentosunun metninde bu korunmadi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://geoim.bloomberght.com/l/2026/12/21/ver1797848019/3798375/jpg/1280x720",
+     "time": "2026-12-21T13:12+03:00",
+     "sources": [
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/made-in-europe-duzenlemesi-2027-ye-kaldi-3798375"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/abde-made-in-europe-ve-otomotiv-emisyon-duzenlemeleri-2027ye-kaldi/4165809"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri-967317.html"
+      }
+     ]
+    },
+    {
+     "title": "Fed buyuk bankalara ek sermaye gerekliligini sabitledi",
+     "orig": "Fed, ek sermaye gerekliliğini 2027 sonuna kadar mevcut seviyesinde tutacak",
+     "key": "ABD Merkez Bankasi (Fed), en buyuk bankalara yonelik ek sermaye gerekliligini 2027 sonuna kadar mevcut seviyelerinde tutacak.",
+     "summary": "Fed, bankacilik sistemindeki dalgalanmalarin onune gecmek amaciyla en buyuk ve karmasik bankalara uygulanan ek sermaye gerekliliklerini 31 Aralik 2027'ye kadar 2026 seviyelerinde koruma karari aldi. Yeni duzenleme 1 Ocak 2028'de yurluge girecek.",
+     "points": [
+      "Bank of America'nin ek sermaye gerekliligi yuzde 3 olarak uygulanacak.",
+      "JPMorgan Chase'in ek sermaye gerekliligi yuzde 4,5 olarak belirlendi.",
+      "Sermaye kurallarini modernize eden nihai duzenlemeler 10 Aralik'ta onaylandi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1478000/fed-1478695.jpg",
+     "time": "2026-12-22T03:30+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/fed-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak-967388.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/fed-buyuk-bankalara-yonelik-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak/4166665"
+      }
+     ]
+    },
+    {
+     "title": "Volkswagen'de ocak ayi icin grev ihtimali guclendi",
+     "orig": "Volkswagen'de ocak ayında grev yolu açıldı",
+     "key": "Almanya'nin en buyuk sendikasi IG Metall, ucret kesintileri nedeniyle Volkswagen'de ocak ayindan itibaren uyari grevlerine gidilmesini tavsiye etti.",
+     "summary": "Isveren Hannover, Emden ve Zwickau fabrikalari icin yuzde 14'e varan ucret kesintisi ve haftalik calisma saatinin 40'a cikarilmasini istiyor.",
+     "points": [
+      "Sendika, bu adimin 10 binden fazla ek istihdam kaybi olusturacagini belirtiyor.",
+      "Calisanlar 2024 anlasmasiyla sirkete yillik 1,5 milyar avro katkı saglamisti.",
+      "Taraflar arasindakiikinci tur gorusmeler sonuclari cikmadi ve 7 Ocak'ta gorusulecek."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://geoim.bloomberght.com/l/2026/12/21/ver1797867846/3798422/jpg/1280x720",
+     "time": "2026-12-21T18:43+03:00",
+     "sources": [
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/volkswagen-de-ocak-ayi-icin-grev-ihtimali-guclendi-3798422"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/volkswagende-ocak-ayinda-grev-yolu-acildi/4166215"
+      }
+     ]
+    },
+    {
+     "title": "Borsa gunu yukselisle tamamladi",
+     "orig": "Borsa günü 11.098,00 puandan kapattı",
+     "key": "BIST 100 endeksi gunu yuzde 0,80 deger kazanarak 11.098,00 puandan kapatti.",
+     "summary": "Borsa Istanbul'da BIST 100 endeksi onceki kapanisa gore 88,04 puan artarken, toplam islem hacmi 91,5 milyar lira olarak gerceklesti. Bankacilik endeksi yuzde 2,35 deger kazandi.",
+     "points": [
+      "BIST 100 endeksi 11.098,00 puandan kapandi.",
+      "Toplam islem hacmi 91,5 milyar lira oldu.",
+      "En cok kazandiran sektor yuzde 2,35 ile bankacilik, en cok kaybettiren yuzde 3,19 ile orman kagit basim oldu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1478000/borsa-istanbul-1478165.jpg",
+     "time": "2026-12-21T18:29+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-1109800-puandan-kapatti-967362.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4166237"
+      }
+     ]
+    },
+    {
+     "title": "IEA Baskani Birol'dan 2027'de siber guvenlik uyarisi",
+     "orig": "IEA Başkanı Birol'dan 2027 için enerji uyarısı! Siber saldırılar yüzde 400 arttı",
+     "key": "Uluslararasi Enerji Ajansi Baskani Fatih Birol, siber guvenligin 2027'de kuresel enerji sektorunun onemli gundem maddesi olacagini belirtti.",
+     "summary": "Fatih Birol, elektrik santrallerine yonelik siber saldirilarin son 4 yilda yuzde 400 arttigini acikladi. Birol, Hurmuz Bogazi'ndaki belirsizlikler ve enerji altyapisinin korunmasinin 2027'de kritik olacagini vurguladi.",
+     "points": [
+      "Elektrik santrallerine yonelik siber saldirilar son 4 yilda yuzde 400 artis gosterdi.",
+      "Hurmuz Bogazi'ndaki saldirilar sonrasi petrol fiyatlari 90 dolarin ustune cikti.",
+      "Avrupa'nin soguk ve ruzgarsiz bir kista dogal gaz tedarikinde sorun yasayabilecegi uyarisi yapildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/aaf8d8/1200/675/1/0/738/414?u=https://isbh.tmgrup.com.tr/sbh/2026/12/21/iea-baskani-biroldan-2027-icin-enerji-uyarisi-siber-saldirilar-yuzde-400-artti-1797861583126.png",
+     "time": "2026-12-21T17:00+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/iea-baskani-biroldan-2027-icin-enerji-uyarisi-siber-saldirilar-yuzde-400-artti-7726550"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-kuresel-enerji-sektorunde-siber-guvenligin-one-cikacagini-belirtti/4166024"
+      }
+     ]
+    },
+    {
+     "title": "Turistik Dogu Ekspresi yeni sezon seferlerine basladi",
+     "orig": "33 saatlik kış yolculuğu başladı! Turistik Doğu Ekspresi yeniden raylarda: İşte 2026-2027 bilet ve güzergâh takvimi",
+     "key": "Ankara-Kars guzergahinda hizmet veren Turistik Dogu Ekspresi 2026-2027 sezonu ilk seferine basladi.",
+     "summary": "Ulastirma ve Altyapi Bakani Abdulkadir Uraloğlu, Ankara-Kars arasinda 33 saat surecek yolculuk icin yeni sezonda karsilikli toplam 70 sefer duzenlenecegini ve 10 binin uzerinde yolcunun hedefledigini acikladi.",
+     "points": [
+      "Tren 8 yatakli ve 1 yemek vagonundan olusup 160 yolcu kapasitesine sahip.",
+      "Ankara'dan 10 Mart 2027'ye kadar pazartesi, carsamba ve cuma gunleri hareket ediliyor.",
+      "Kars'tan 12 Mart 2027'ye kadar carsamba, cuma ve pazar gunleri hareket ediliyor.",
+      "2019'dan bu yana 91 bin 597 yolcu tasindi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/68b2d5/1200/675/0/0/1672/941?u=https://isbh.tmgrup.com.tr/sbh/2026/12/21/33-saatlik-kis-yolculugu-basladi-turistik-dogu-ekspresi-yeniden-raylarda-iste-2026-2027-bilet-ve-guzergah-takv-1797860347289.jpg",
+     "time": "2026-12-21T16:43+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/33-saatlik-kis-yolculugu-basladi-turistik-dogu-ekspresi-yeniden-raylarda-iste-2026-2027-bilet-ve-guzergah-takvimi-7726538"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yeni-sezonun-ilk-seferine-cikiyor-967277.html"
+      }
+     ]
+    },
+    {
+     "title": "Bundesbank: Cin rekabeti Alman ihracatini yavaslatiyor",
+     "orig": "Bundesbank'tan Çin uyarısı",
+     "key": "Almanya Merkez Bankasi, Cinli sirketlerin artan rekabet gucunun son 15 yilda Alman mal ihracatinin buyumesini yavaslattigini bildirdi.",
+     "summary": "Bundesbank raporuna gore, Cin'in dunya mal ihracatindaki payi 2025'te yuzde 14,7'ye yukseldi. Cin'in pazar payi kazanimlari olmasaydi Alman ihracat buyumesinin beşte bir oraninda daha yuksek olacagi belirtildi.",
+     "points": [
+      "Cin'in dunya ihracatindaki payi 1993'te yuzde 2,5 iken 2025'te yuzde 14,7'ye cikti.",
+      "Otomobil, makine ve elektrik muhendisliginde Almanya pazar kaybeterken Cin payini artirdi.",
+      "2022-2025 doneminde Almanya'nin Cin'e motorlu tasit ihracati yari yariya azaldi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://geoim.bloomberght.com/l/2026/12/21/ver1797859169/3798389/jpg/1280x720",
+     "time": "2026-12-21T16:18+03:00",
+     "sources": [
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/bundesbank-tan-cin-uyarisi-3798389"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/bundesbank-cin-rekabeti-alman-ihracatini-onemli-olcude-yavaslatiyor/4166075"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "futbol",
+   "name": "Futbol",
+   "color": "#3cae7a",
+   "pulse": [
+    2,
+    2,
+    1,
+    6,
+    5,
+    4,
+    1,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    4,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "stories": [
+    {
+     "title": "Beşiktaş'tan Hapoel Beer-Sheva maçı soruşturmasına ilişkin açıklama",
+     "orig": "Beşiktaş'tan Hapoel Beer-Sheva maçına ilişkin açıklama!",
+     "key": "Beşiktaş, UEFA soruşturmasında 11 Ocak 2027'deki duruşmanın ardından karar beklenildiğini ve kulübe henüz tebliğ edilen bir ceza olmadığını duyurdu.",
+     "summary": "Beşiktaş Kulübü, 26 Kasım 2026'da Batum'da oynanan Hapoel Beer-Sheva maçındaki olaylar nedeniyle UEFA tarafından disiplin soruşturması başlatıldığını açıkladı. Kulüp basın sözcüsü Mete Düren, 11 Ocak 2027'de yapılacak duruşmanın ardından karar çıkmasının öngörüldüğünü ve henüz kulübe ulaşan bir ceza tebligatı olmadığını belirtti.",
+     "points": [
+      "Olay tarihi: 26 Kasım 2026",
+      "Maçın oynandığı yer: Batum, Gürcistan",
+      "Öngörülen duruşma tarihi: 11 Ocak 2027",
+      "Kulüp açıklaması: Henüz alınmış bir disiplin kararı veya ceza tebligatı yok"
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2979a2972beacfe6f4e283.jpg",
+     "time": "2026-12-21T22:10+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/besiktastan-hapoel-beer-sheva-macina-iliskin-aciklama-43422191"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/besiktas-basin-sozcusu-mete-durenden-hapoel-beer-sheva-macina-iliskin-aciklama/4166464"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/21/besiktastan-uefa-sureci-aciklamasi"
+      }
+     ]
+    },
+    {
+     "title": "TFF Yönetim Kurulu yarın olağanüstü toplanacak",
+     "orig": "TFF'den olağanüstü toplantı kararı!",
+     "key": "Türkiye Futbol Federasyonu Yönetim Kurulu yarın saat 11.00'de olağanüstü gündemle toplanacak.",
+     "summary": "Türkiye Futbol Federasyonu Yönetim Kurulu, yarın saat 11.00'de olağanüstü gündem maddesiyle bir araya gelecek. Toplantının ardından saat 15.00'te Riva Hasan Doğan Millî Takımlar Kamp ve Eğitim Merkezi'nde basın toplantısı düzenlenecek.",
+     "points": [
+      "Toplantı tarihi: 22 Aralık Salı (yarın)",
+      "Toplantı saati: 11.00",
+      "Basın toplantısı saati: 15.00",
+      "Yer: Riva Hasan Doğan Millî Takımlar Kamp ve Eğitim Merkezi"
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b296190972beacfe6f4e22f.jpg",
+     "time": "2026-12-21T20:11+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/tff-yonetim-kurulu-yarin-olaganustu-gundem-maddesiyle-toplanacak/4166401"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/tffden-olaganustu-toplanti-karari-43422136"
+      }
+     ]
+    },
+    {
+     "title": "Fenerbahçe Ziraat Türkiye Kupası'nda Erzincan Futbol Yatırımları'nı konuk edecek",
+     "orig": "Fenerbahçe, kupada yarın Erzincan Futbol Yatırımları'nı konuk edecek",
+     "key": "Fenerbahçe, Ziraat Türkiye Kupası 5. eleme turunda yarın Erzincan Futbol Yatırımları ile karşılaşacak.",
+     "summary": "Ziraat Türkiye Kupası 5. eleme turunda Fenerbahçe, yarın Chobani Stadı'nda Erzincan Futbol Yatırımları'nı ağırlayacak. Saat 20.30'da başlayacak maçta sarı-lacivertlilerde sakatlığını atlatan Jayden Oosterwolde uzun süre sonra kadroda yer alabilecek.",
+     "points": [
+      "Maç saati ve yeri: Saat 20.30, Chobani Stadı",
+      "Rakip: Nesine 2. Lig Kırmızı Grup ekibi Erzincan Futbol Yatırımları",
+      "Eksikler: Sakat Marco Asensio ve bademcik iltihabı geçiren Nelson Semedo",
+      "Önemli detay: 4,5 aydır sakat olan Jayden Oosterwolde kadroda olabilecek"
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b28dfc95b4c3821c6ceb4c6.jpg",
+     "time": "2026-12-21T11:15+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-kupada-erzincansporu-konuk-edecek-43421471"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/fenerbahce-kupada-yarin-erzincan-futbol-yatirimlarini-konuk-edecek/4165549"
+      }
+     ]
+    },
+    {
+     "title": "EuroLeague'de Beşiktaş Fuzul ile Fenerbahçe Tarfin derbide karşılaşıyor",
+     "orig": "Basketbol Avrupa Ligi'nde yarın Türk derbisi oynanacak",
+     "key": "EuroLeague'in 19. haftasında yarın Beşiktaş Fuzul ile Fenerbahçe Tarfin derbi maçında karşı karşıya gelecek.",
+     "summary": "Basketbol Avrupa Ligi'nin (EuroLeague) 19. haftasında Türk derbisi heyecanı yaşanacak. Turkcell Basketbol Gelişim Merkezi'nde oynanacak karşılaşma yarın saat 20.00'de başlayacak.",
+     "points": [
+      "Müsabaka tarihi ve saati: Yarın, saat 20.00",
+      "Salon: Turkcell Basketbol Gelişim Merkezi",
+      "Beşiktaş Fuzul'ün durumu: 6 galibiyet, 12 mağlubiyet ile 17. sırada",
+      "Fenerbahçe Tarfin'in durumu: 13 galibiyet, 5 mağlubiyet ile 2. sırada"
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b28decf5b4c3821c6ceb4a6.jpg",
+     "time": "2026-12-21T11:10+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/euroleaguede-turk-derbisi-oynanacak-43421447"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-yarin-turk-derbisi-oynanacak/4165554"
+      }
+     ]
+    },
+    {
+     "title": "Getafe LaLiga'da Enes Ünal'ın penaltı golüyle Levante'yi yendi",
+     "orig": "LaLiga'da Getafe, uzatmalarda Enes Ünal'ın penaltı golüyle kazandı",
+     "key": "Getafe, LaLiga maçında Levante'yi Enes Ünal'ın uzatma dakikalarında attığı penaltı golüyle 1-0 mağlup etti.",
+     "summary": "İspanya Birinci Futbol Ligi'nin (LaLiga) 17. haftasında Getafe, Coliseum Stadı'nda Levante'yi konuk etti. Milli futbolcu Enes Ünal'ın 90+1. dakikada penaltıdan attığı golle maç 1-0 sona erdi.",
+     "points": [
+      "Maç skoru: Getafe 1 - 0 Levante",
+      "Gol: Enes Ünal (90+1. dakika, penaltı)",
+      "Kırmızı kart: Nacho Perez (90+2. dakika, Levante)",
+      "Puan durumu: Getafe puanını 16'ya yükseltti, Levante 13 puanda kaldı"
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b283a8c5b4c3821c6ceb270.jpg",
+     "time": "2026-12-20T23:29+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/getafe-laligada-enes-unal-ile-guldu-43421173"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/laligada-getafe-uzatmalarda-enes-unalin-penalti-goluyle-kazandi/4165403"
+      }
+     ]
+    },
+    {
+     "title": "Arsenal'e 3-2 yenilen Manchester United Premier Lig'de son sıraya düştü",
+     "orig": "Dev maçta 3 puan Arsenal'ın! Manchester United son sıraya demir attı",
+     "key": "Arsenal, Manchester United'ı 3-2 yenerek liderliğini sürdürürken Manchester United ligin son sırasına geriledi.",
+     "summary": "İngiltere Premier Lig'in 16. haftasında lider Arsenal, Emirates Stadı'nda Manchester United'ı 3-2 mağlup etti. Bu sonuçla üst üste ikinci galibiyetini alan Arsenal puanını 37 yaparken, Manchester United 11 puanla son sıraya düştü.",
+     "points": [
+      "Maç skoru: Arsenal 3 - 2 Manchester United",
+      "Arsenal'in golleri: Christos Tzolis (7'), Piero Hincapie (32'), Kai Havertz (49')",
+      "Manchester United'ın golleri: Bruno Fernandes (45+4' penaltı, 53')",
+      "Puan durumu: Arsenal 37 puanla lider, Manchester United 11 puanla 20. sırada"
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b281ed65b4c3821c6ceb205.jpg",
+     "time": "2026-12-20T21:54+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/premier-ligde-arsenale-3-2-yenilen-manchester-united-son-siraya-dustu/4165381"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/dev-macta-3-puan-arsenalin-manchester-united-son-siraya-demir-atti-43421118"
+      }
+     ]
+    },
+    {
+     "title": "Chelsea sahasında Aston Villa'ya 2-0 mağlup oldu",
+     "orig": "Chelsea, 10 kişilik Aston Villa’ya yıkıldı!",
+     "key": "Aston Villa, deplasmanda Chelsea'yi 2-0 yenerek puanını 25'e yükseltti.",
+     "summary": "Premier Lig'in 16. haftasında Chelsea, Stamford Bridge'de Aston Villa ile karşılaştı. Konuk ekip Aston Villa, Alysson'un golleriyle maçtan 2-0 galip ayrıldı.",
+     "points": [
+      "Maç skoru: Chelsea 0 - 2 Aston Villa",
+      "Goller: Alysson (9. ve 37. dakikalar)",
+      "Kırmızı kart: Joao Gomes (55. dakika, Aston Villa)",
+      "Puan durumu: Aston Villa 25 puana yükseldi, Chelsea 23 puanda kaldı"
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/6aac20/1200/675/0/0/2048/1152?u=https://isbh.tmgrup.com.tr/sbh/2026/12/22/chelsea-10-kisilik-aston-villaya-yikildi-1797890871031.jpg",
+     "time": "2026-12-22T01:07+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/21/chelsea-10-kisilik-aston-villaya-yikildi"
+      }
+     ]
+    },
+    {
+     "title": "FIFA'dan Kayserispor'a eski oyuncuları nedeniyle para ve tazminat cezası",
+     "orig": "FIFA'dan Kayserispor kararı! 1.8 milyon Euro ödenecek",
+     "key": "FIFA, Kayserispor'un eski futbolcuları Joao Mendes ve Majid Hosseini'ye toplam 1 milyon 832 bin 500 Euro ödemesine hükmetti.",
+     "summary": "FIFA Uyuşmazlık Çözüm Dairesi, Kayserispor ile eski futbolcuları Joao Mendes ve Majid Hosseini arasındaki alacak davasında kararını açıkladı. Kulüp, futbolculara toplam 1.832.500 Euro ödemeye ve Hosseini dosyasında 40 bin dolar para cezasına çarptırıldı.",
+     "points": [
+      "Joao Mendes'e ödenecek tutar: 220.000 Euro ücret alacağı ve 1.200.000 Euro sözleşme ihlali tazminatı",
+      "Majid Hosseini'ye ödenecek tutar: 412.500 Euro ücret alacağı",
+      "Toplam ödenecek miktar: 1.832.500 Euro (yıllık yüzde 5 faiz uygulanacak)",
+      "Ek ceza: Hosseini dosyasında 40.000 ABD doları para cezası"
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/56d4cc/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/21/fifadan-kayserispor-karari-18-milyon-euro-odenecek-1797886198858.jpg",
+     "time": "2026-12-21T23:50+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/21/fifadan-kayserispor-karari-18-milyon-euro-odenecek"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siyaset",
+   "name": "Siyaset",
+   "color": "#5b8def",
+   "pulse": [
+    1,
+    0,
+    0,
+    0,
+    2,
+    3,
+    0,
+    0,
+    5,
+    2,
+    14,
+    6,
+    9,
+    4,
+    3,
+    1,
+    0,
+    3,
+    1,
+    1,
+    0,
+    6,
+    0,
+    0
+   ],
+   "stories": [
+    {
+     "title": "Adalet Bakanı Gürlek 7 faili meçhul dosyasının yeniden açıldığını duyurdu",
+     "orig": "Akın Gürlek duyurdu: 7 faili meçhul dosyada tutuklama ve gözaltılar",
+     "key": "Yıllardır aydınlatılmayı bekleyen 7 faili meçhul soruşturma dosyası yeniden incelenerek 27 şüpheli hakkında işlem yapıldı.",
+     "summary": "Adalet Bakanı Akın Gürlek, Faili Meçhul Suçları Araştırma Daire Başkanlığı koordinasyonunda 7 ayrı dosyanın yeniden ele alındığını açıkladı. Teknolojik imkanlar, parmak izi, HTS kayıtları ve yeni tanık beyanları kullanılarak yapılan incelemeler sonucunda çok sayıda şüpheli gözaltına alındı veya tutuklandı.",
+     "points": [
+      "Çankırı'daki 2005 yılına ait Mehmet Güneş dosyasında 1 şüpheli tutuklandı.",
+      "Edirne'deki 2006 yılına ait Gülten Kavaklar dosyasında 1 şüpheli tutuklandı.",
+      "Adana'daki 2013 yılına ait Emrah Coşkun dosyasında parmak izi eşleşmesiyle 2 şüpheli tutuklandı.",
+      "Şanlıurfa'daki 2020 yılına ait Muzaffer Öztürk dosyasında cezaevindeki 1 şüpheli tutuklandı, 7 şüpheliye operasyon yapıldı.",
+      "Amasya, Balıkesir ve İstanbul'daki dosyalarda da yeni gözaltılar ve delillere ulaşıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/thumbs_b_c_756c5b1d4cb9f35eb371e1b453cf4e07-611244.jpg",
+     "time": "2026-12-21T18:19+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/7-faili-mechul-dosyasi-yeniden-acildi-27-supheli-hakiinda-islem-yapildi-1756601"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/akin-gurlek-duyurdu-7-faili-mechul-dosyada-tutuklama-ve-gozaltilar-2566936"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/7-faili-mechul-cinayet-dosyasi-yeniden-acildi-6-tutuklama-12-gozalti-967358.html"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2026/12/21/bakan-gurlek-acikladi-aydinlatilmayi-bekleyen-7-dosyayi-ele-aldik"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-acikladi-7-faili-mechul-dosyasi-daha-raftan-indi-43422002"
+      }
+     ]
+    },
+    {
+     "title": "Cumhurbaşkanı Erdoğan'dan Made in Europe düzenlemesine tepki",
+     "orig": "Cumhurbaşkanı Erdoğan: Yanlışta ısrar edilirse kendimize yeni bir rota çizeriz",
+     "key": "Cumhurbaşkanı Erdoğan, AB'nin 'Made in Europe' düzenlemesinde ısrar etmesi durumunda Türkiye'nin kendi yolunu çizeceğini belirtti.",
+     "summary": "Kabine Toplantısı sonrasında açıklamalarda bulunan Cumhurbaşkanı Erdoğan, AB'nin sanayi ve ekonomi politikalarında Türkiye'yi dışlayan 'Made in Europe' yaklaşımının siyasi olduğunu ifade etti. Bu yanlışlıktan dönülmemesi halinde Gümrük Birliği hakları ve sanayi menfaatleri doğrultusunda yeni bir rota çizeceklerini vurguladı.",
+     "points": [
+      "Toplantıda 18-25 yaş arası evlilik kredisinin 300 bin liraya, 26-29 yaş arası için ise 250 bin liraya yükseltildiği açıklandı.",
+      "Erdoğan, ABD Başkanı Trump'ın F-35 konusunda müspet bir yaklaşım içinde olduğunu belirtti.",
+      "Van'ın Muradiye ilçesinde meydana gelen depremlerde can kaybı yaşanmadığı ifade edildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/AA-20261221-43419531-43419524-CUMHURBASKANLIGI_KABINESI_TOPLANTISI_SONA_ERDI-269011.jpg",
+     "time": "2026-12-21T20:09+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kabine-toplantisi-sonrasi-aciklamalarda-bulunuyor-1756603"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/son-dakika-erdogan-dan-made-in-europe-cikisi-yanlista-israr-edilirse-2566979"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-baskan-erdogandan-kabine-toplantisi-sonrasi-onemli-aciklamalar"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html"
+      }
+     ]
+    },
+    {
+     "title": "Anayasa Mahkemesi Başkanlığında devir teslim töreni gerçekleştirildi",
+     "orig": "AYM Başkanlığı görevini devreden Kadir Özkaya: 'İnşallah kimsenin bilerek hakkına tecavüz etmemişizdir'",
+     "key": "AYM Başkanlığı görevini yürüten Kadir Özkaya, görevini Muhterem İnce'ye devretti.",
+     "summary": "Anayasa Mahkemesinde düzenlenen devir teslim töreniyle Kadir Özkaya başkanlık mührünü yeni başkan Muhterem İnce'ye teslim etti. Törende konuşan Özkaya adalet vurgusu yaparken, yeni başkan İnce görevin sorumluluğunun bilincinde olduklarını belirtti.",
+     "points": [
+      "Kadir Özkaya 2024 yılından bu yana yürüttüğü başkanlık görevini tamamladı.",
+      "Muhterem İnce, 9 Aralık'taki seçimde 15 üyeden 9'unun oyuyla 4 yıllığına AYM Başkanlığına seçildi.",
+      "Devir teslim törenine Yüksek Mahkeme üyeleri ve personeli katıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/22568fd4-a21c-4505-a298-33a23ed36813.jpg",
+     "time": "2026-12-21T19:12+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/aym-baskanligi-gorevini-devreden-kadir-ozkaya-insallah-kimsenin-bilerek-hakkina-tecavuz-etmemisizdir-2566978"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/anayasa-mahkemesi-baskanliginda-gorev-degisimi-967363.html"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2026/12/21/aym-baskani-kadir-ozkaya-gorevini-muhterem-inceye-devretti"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/aym-baskani-kadir-ozkaya-gorevini-devretti-43422105"
+      }
+     ]
+    },
+    {
+     "title": "AK Parti ve DEM Parti heyetleri Terörsüz Türkiye süreci için görüştü",
+     "orig": "Terörsüz Türkiye sürecinde kritik süreç: DEM Heyeti, Kurtulmuş ve AK Parti ile görüştü!",
+     "key": "AK Parti ve DEM Parti heyetleri Meclis'te bir araya gelerek Terörsüz Türkiye sürecini ve komisyon çalışmalarını değerlendirdi.",
+     "summary": "TBMM Başkanı Numan Kurtulmuş'un öncülüğündeki siyasi temaslar kapsamında DEM Parti İmralı Heyeti Meclis'te temaslarda bulundu. Heyet, TBMM Başkanı Kurtulmuş ve AK Parti heyetiyle ayrı ayrı görüşmeler gerçekleştirdi.",
+     "points": [
+      "DEM Parti heyetinde Pervin Buldan ve Mithat Sancar yer aldı.",
+      "AK Parti heyetinde Abdullah Güler, Efkan Ala ve Ömer Çelik yer aldı.",
+      "Görüşmelerde Milli Dayanışma ve Toplumsal Bütünleşmeyi İzleme Komisyonu'nun çalışmaları ele alındı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2964739a08a601f67d4d75.jpg",
+     "time": "2026-12-21T20:40+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/ak-parti-grubu-dem-parti-heyetiyle-terorsuz-turkiye-surecini-gorustu-43422149"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/imrali-heyeti-uyeleri-meclis-baskani-kurtulmus-ile-gorustu-1756605"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2026/12/21/terorsuz-turkiye-surecinde-kritik-surec-dem-heyeti-kurtulmus-ve-ak-parti-ile-gorustu"
+      }
+     ]
+    },
+    {
+     "title": "Siyasi isimlerden EOKA saldırılarında hayatını kaybedenler için anma mesajı",
+     "orig": "AK Parti Sözcüsü Ömer Çelik: Kıbrıs Türk davasını tüm kararlılığımızla desteklemeye devam edeceğiz!",
+     "key": "Türk siyasetçiler, Rum terör örgütü EOKA'nın Kıbrıs Türklerine yönelik başlattığı saldırıların yıl dönümünde şehitleri andı.",
+     "summary": "AK Parti Sözcüsü Ömer Çelik ve Cumhurbaşkanı Yardımcısı Cevdet Yılmaz sosyal medya hesaplarından yaptıkları paylaşımlarla 63 yıl önce EOKA tarafından katledilen Kıbrıslı Türkleri ve mücadele eden mücahitleri rahmetle andı.",
+     "points": [
+      "Saldırıların 63. yıl dönümü dolayısıyla anma mesajları yayımlandı.",
+      "Açıklamalarda Kıbrıs Türk davasının kararlılıkla desteklenmeye devam edeceği vurgulandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b294b039a08a601f67d4d43.jpg",
+     "time": "2026-12-21T18:51+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/cevdet-yilmaz-eoka-saldirilarinda-sehit-olan-kibrisli-turkleri-andi-43422111"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2026/12/21/ak-parti-sozcusu-omer-celik-kibris-turk-davasini-tum-kararliligimizla-desteklemeye-devam-edecegiz"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/msb-rum-teror-orgutu-eokanin-katlettigi-kibris-turklerini-andi-967307.html"
+      }
+     ]
+    },
+    {
+     "title": "TBMM Başkanı Kurtulmuş'tan yeni anayasa ve uzlaşma çağrısı",
+     "orig": "TBMM Başkanı Numan Kurtulmuş'tan 'yeni anayasa' mesajı",
+     "key": "TBMM Başkanı Kurtulmuş, 1982 Anayasası'nın darbeci ruhundan arınarak yeni ve sivil bir anayasa yapılması gerektiğini belirtti.",
+     "summary": "Milli Egemenliğin Hafızası: Anayasa ve Parlamentonun 150. Yılı programında konuşan Numan Kurtulmuş, mevcut meclisin yeni anayasa yapma iradesine ve gücüne sahip olduğunu ifade etti. Siyasi partilerin uzlaşma zemininde buluşmasının önemine dikkat çekti.",
+     "points": [
+      "Kanun-i Esasi'nin kabul edilişinin 150. yılı yaklaşırken Türkiye'nin geçmişte 5 anayasa yaptığı hatırlatıldı.",
+      "Meclisteki partilerin geniş bir temsil oranına sahip olduğu vurgulandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/f03213df-0869-4448-b23b-46c61c7ce4ce.jpg",
+     "time": "2026-12-21T17:45+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/tbmm-baskani-numan-kurtulmus-tan-yeni-anayasa-mesaji-2566944"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-parametrelerini-milletin-belirledigi-bir-metin-olmalidir-967336.html"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-anayasamiz-darbe-tortusundan-arinmali-43421716"
+      }
+     ]
+    },
+    {
+     "title": "Cumhurbaşkanı Erdoğan Şehit Ömer Halisdemir'in kızı ve damadını kabul etti",
+     "orig": "Cumhurbaşkanı Erdoğan, Şehit Ömer Halisdemir'in kızı ve damadını kabul etti",
+     "key": "Cumhurbaşkanı Erdoğan, 15 Temmuz şehidi Ömer Halisdemir'in kızı Elif Nur Halisdemir ve damadı Muhammed Aslankol'u kabul etti.",
+     "summary": "Cumhurbaşkanlığı Külliyesi'nde basına kapalı olarak gerçekleştirilen görüşmede Cumhurbaşkanı Erdoğan, şehit Ömer Halisdemir'in ailesini ağırladı.",
+     "points": [
+      "Kabul, Cumhurbaşkanlığı Külliyesi'nde basına kapalı olarak yapıldı.",
+      "Elif Nur Halisdemir Milli Savunma Üniversitesi'nden mezun olarak Özel Kuvvetler Komutanlığı'nda teğmen olarak göreve başlamıştı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/982cda/1200/675/0/0/800/450?u=https://isbh.tmgrup.com.tr/sbh/2026/12/21/baskan-erdogan-omer-halis-demirin-kizi-ve-damadini-kabul-etti-1797863008028.jpg",
+     "time": "2026-12-21T17:24+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2026/12/21/baskan-erdogan-omer-halis-demirin-kizi-ve-damadini-kabul-etti"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-sehit-omer-halisdemirin-kizi-ve-damadini-kabul-etti-43422011"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-15-temmuz-sehidi-omer-halisdemirin-kizi-ile-damadini-kabul-etti-967354.html"
+      }
+     ]
+    },
+    {
+     "title": "2027 yılı merkezi yönetim bütçesi TBMM Genel Kurulu'nda kabul edildi",
+     "orig": "2027 Bütçesi TBMM Genel Kurulu’nda kabul edildi: İktidardan ‘enflasyon’ itirafı",
+     "key": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi Meclis'te 326 oyla kabul edildi.",
+     "summary": "TBMM Genel Kurulu'nda yapılan oylama sonucunda 2027 bütçesi kabul edilirken, görüşmeler sırasında iktidar kanadından enflasyonla ilgili dikkat çeken değerlendirmeler geldi. Cumhurbaşkanı Yardımcısı Cevdet Yılmaz en çok zorlandıkları alanın enflasyon olduğunu belirtti.",
+     "points": [
+      "Bütçe oylamasında 326 kabul, 224 ret oyu kullanıldı.",
+      "Bütçe görüşmeleri 13 gün sürmüş ve yaklaşık 154 saat mesai harcanmıştır.",
+      "AKP Grup Başkanvekili Özlem Zengin, marketlerdeki fiyat artışlarından duydukları rahatsızlığı dile getirdi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/20b5a434-0dba-4540-ac66-d16457ca1546.jpg",
+     "time": "2026-12-22T04:00+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/2027-butcesi-tbmm-genel-kurulu-nda-kabul-edildi-iktidardan-enflasyon-itirafi-2566990"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-967261.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim",
+   "name": "Bilim",
+   "color": "#9b6bdc",
+   "pulse": [
+    0,
+    0,
+    1,
+    0,
+    3,
+    2,
+    3,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    1,
+    0
+   ],
+   "stories": [
+    {
+     "title": "Yerli meteoroloji platformu WStatMap dünya hava verilerini haritaya taşıyor",
+     "orig": "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor",
+     "key": "İTÜ'lü araştırmacılar Abdurrahman Durmaz ve Sinan Şahinoğlu tarafından geliştirilen WStatMap, Türkiye ve dünyadaki meteoroloji istasyonlarının anlık gözlem verilerini etkileşimli bir dünya haritasında sunuyor.",
+     "summary": "Eylül 2024'te geliştirilmeye başlanan yerli meteoroloji platformu WStatMap, internet sitesi ve mobil uygulaması üzerinden sıcaklık, yağış, rüzgar ve basınç gibi anlık gözlem verilerini haritaya taşıyor. Geleneksel hava durumu uygulamalarından farklı olarak tahmin modelleri yerine doğrudan meteoroloji istasyonlarının ölçümlerini gösteren sistem, aşırı yağışların ve hava olaylarının takibine olanak tanıyor.",
+     "points": [
+      "Platform, İTÜ İklim Bilimi ve Meteoroloji Mühendisliği Bölümü araştırma görevlileri Abdurrahman Durmaz ve Sinan Şahinoğlu tarafından geliştirildi.",
+      "WStatMap, sıcaklık, yağış, rüzgar, bağıl nem, basınç, uydu görüntüleri, radar haritaları ve hava kalitesi gibi katmanlar sunuyor.",
+      "Geliştirme sürecinde son bir yılda yapay zeka araçlarından faydalanıldı.",
+      "Sistem Ekim 2026'daki İstanbul seli ve Barcelona'daki yağışlar gibi olayların takip edilmesinde kullanıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/yerli-meteoroloji-platformu-aa-2512261.jpg",
+     "time": "2026-12-21T11:13+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-anlik-hava-durumu-verilerini-haritaya-tasiyor/4165644"
+      }
+     ]
+    },
+    {
+     "title": "Çarpanlara Ayırma Nedir ve Nasıl Yapılır",
+     "orig": "Çarpanlara Ayırma Nedir? Çarpanlara Ayırma Nasıl Yapılır?",
+     "key": "Çarpanlara ayırma, karmaşık cebirsel ifadeleri veya tam sayıları yeniden çarpıldığında başlangıçtaki ifadeyi veren çarpım bileşenlerine ayırma işlemidir.",
+     "summary": "Matematikte parantez açma ve terim dağıtma sürecinin tersi olan çarpanlara ayırma, bir ifadeyi toplam veya fark biçiminden çarpım biçimine dönüştürür. Ortak çarpan parantezine alma, gruplandırma, özdeşlikler ve ikinci dereceden ifadelerin ayrıştırılması temel yöntemler arasında yer alır.",
+     "points": [
+      "Bir tam sayının çarpanları, o sayıyı kalansız bölen tam sayılardır.",
+      "İşlemi doğrulamak için bulunan çarpım dağıtılarak açıldığında ilk ifadenin elde edilmesi kontrol yolu sunar.",
+      "Cebirsel bir ifadeyi ayrıştırmaya başlarken ilk denenecek adım bütün terimlerde ortak olan en büyük çarpanı aramaktır.",
+      "Ortak çarpan parantezine alma yöntemi, çarpmanın toplama üzerindeki dağılım özelliğini ters yönde uygular."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/23f0dcc4-3f12-4fdd-9150-540d06cc00c9.jpeg",
+     "time": "2026-12-22T04:46+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/carpanlara-ayirma-nedir-carpanlara-ayirma-nasil-yapilir-24479"
+      }
+     ]
+    },
+    {
+     "title": "SpaceX Starship Flight 16 Uzay Aracını Başarıyla Fırlattı",
+     "orig": "SpaceX, Ay'a dönüş projesinde kullanılacak Starship Flight 16 isimli uzay aracını başarıyla fırlattı",
+     "key": "ABD merkezli SpaceX şirketi, Ay'a dönüş projesinde kullanılacak Starship Flight 16 uzay aracını Teksas'taki üssünden başarıyla fırlattı.",
+     "summary": "20 Aralık'ta yakıt sızıntısı nedeniyle iptal edilen fırlatmanın ardından yaklaşık 40 katlı bina yüksekliğindeki 124 metrelik dev uzay aracı uzaya gönderildi. Fırlatmanın ardından birinci aşama itici roket rampaya dönerek fırlatma kulesinin mekanik kolları tarafından havada yakalandı.",
+     "points": [
+      "Starship Flight 16, 22 saatten fazla Dünya etrafında döndükten sonra geri dönecek.",
+      "Görev kapsamında 24 adet gelişmiş Starlink internet uydusu yörüngeye yerleştirilecek.",
+      "Uzay aracı, NASA'nın Ay'a dönüş kapsamındaki Artemis programında kullanılacak.",
+      "SpaceX, 2027 yılı tamamlanmadan astronotlu Ay'a inişin provasını yapmayı hedefliyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_591e4ca3f3913435a28bd9ee96eb4f48.jpg",
+     "time": "2026-12-22T03:19+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-aya-donus-projesinde-kullanilacak-starship-flight-16-isimli-uzay-aracini-basariyla-firlatti/4166667"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic Claude Opus 5.6 ve Claude Sonnet 5.6 Modellerini Tanıttı",
+     "orig": "Anthropic, Claude Opus ve Sonnet modellerinin yeni sürümlerini kullanıma sundu",
+     "key": "Anthropic, kodlama, analiz ve tasarım alanlarında gelişmiş yetenekler sunan Claude Opus 5.6 ve Claude Sonnet 5.6 modellerini kullanıma sundu.",
+     "summary": "Yeni sürümün yüksek hacimli işlerde daha güvenilir olduğu ifade edilen açıklamada, erken dönem test kullanıcılarının günlük sohbetlerinde eski sürüme göre daha net ve okuması kolay yanıtlar aldıklarını belirttikleri aktarıldı. Açıklamada, her iki modelin de Anthropic'in günlük işlere yönelik yapay zeka ajanı Claude Duet'e ve kullanıcı talimatlarıyla üç boyutlu modeller oluşturup geliştirebilen yeni bir çıktı türü olan Claude 3D Builds'e entegre edildiğine işaret edildi. Bu önlemlerin biyoloji, siber güvenlik, yapay zeka araştırmalarının belirli bir alanı olan büyük dil modellerinin ön eğitimi…",
+     "points": [
+      "Opus 5.6 önceki sürümle aynı fiyatla sunulurken görselleştirme ve üç boyutlu model üretmede daha yetenekli hale geldi.",
+      "Sonnet 5.6, Claude'un ücretsiz planında yeni varsayılan model olarak belirlendi.",
+      "21 Aralık - 3 Ocak tarihleri arasında uygun ücretli planlardaki müşterilerin kullanım limitleri 2 kata kadar artırılacak.",
+      "Modellerde biyoloji, siber güvenlik ve kriptografi gibi yüksek riskli alanlarda kötüye kullanımı önlemek için güvenlik önlemleri uygulandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_e7ae34bbdcc12a21df0ac812d297bc96.jpg",
+     "time": "2026-12-22T03:13+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claude-opus-ve-sonnet-modellerinin-yeni-surumlerini-kullanima-sundu/4166663"
+      }
+     ]
+    },
+    {
+     "title": "Homojen ve Heterojen Karışımlar Nelerdir ve Nasıl Ayrılır",
+     "orig": "Homojen ve Heterojen Karışım Nedir? Karışımlar Nasıl Ayrılır?",
+     "key": "Karışımlar, iki veya daha fazla saf maddenin kimyasal bağ kurmadan, değişken oranlarda fiziksel olarak bir araya gelmesiyle oluşur.",
+     "summary": "Saf maddeler sabit bir kimyasal bileşime sahipken, karışımları oluşturan maddeler kendi kimyasal kimliklerini korur. Karışımlar, bileşenlerin karışım hacmi boyunca dağılım biçimine göre homojen ve heterojen olarak ikiye ayrılır.",
+     "points": [
+      "Homojen karışımların bütün kısımları aynı fiziksel haldedir ve görünür sınırları yoktur, tuzlu su buna örnektir.",
+      "Heterojen karışımlarda tekdüze bütünlük bulunmaz ve birden fazla maddenin varlığı çıplak gözle veya mikroskopla ayırt edilebilir.",
+      "Demir talaşı ile kükürt tozu karışımı heterojen yapıya örnek oluşturur.",
+      "Fiziksel değişim maddenin kimyasal bileşimini değiştirmez; örneğin tuz suda çözünürken yeni bir bileşik oluşmaz."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/db12b2d1-d976-4af1-b8cb-b3804123e99e.jpeg",
+     "time": "2026-12-22T02:45+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/homojen-ve-heterojen-karisim-nedir-karisimlar-nasil-ayrilir-24477"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI Gelişmiş Yapay Zeka Yetenekleri İçin Voyager Programını Başlattı",
+     "orig": "OpenAI, gelişmiş yapay zeka yeteneklerini seçili şirketlere sunmak için Voyager programını başlattı",
+     "key": "OpenAI, iş ortağı şirketlere ve araştırmacılara gelişmiş yapay zeka yeteneklerine özel erişim tanıyacak Voyager programını tanıttı.",
+     "summary": "OpenAI, iş ortaklarının önemli projelerinde dönüşüm yaratacak yeni yapay zeka yeteneklerine erişim sağlayacağı Voyager programını küçük bir grup şirket ve araştırma kuruluşuyla başlattı. Program kapsamında sunulan ilk model olan GPT-Ada, büyük yazılımların bireyler tarafından geliştirilmesine olanak tanıyor.",
+     "points": [
+      "Voyager modellerinin uygulama alanları arasında çip tasarımı, çekirdek optimizasyonu, animasyon, oyun geliştirme ve robotik yer alıyor.",
+      "GPT-Ada modeli güvenlik, sistem güvenliği ve uyum testlerinden geçerek yerleşik koruma önlemleriyle sunuldu.",
+      "Sam Altman'ın model hakkında yaptığı paylaşım sosyal medyada büyük etkileşim topladı.",
+      "Duyuru, Anthropic'in büyük dil modelleri araştırmalarına yönelik kısıtlama kararının ardından geldi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_e4a57c346c9bd82206809c5b603edfea.jpg",
+     "time": "2026-12-21T20:18+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-gelismis-yapay-zeka-yeteneklerini-secili-sirketlere-sunmak-icin-voyager-programini-baslatti/4166409"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic Aralık 2026 Raporu Yapay Zekanın Verimliliği Artırdığını Gösteriyor",
+     "orig": "Anthropic'in Aralık 2026 Raporu: Yapay Zeka Verimliliği Artırıyor mu?",
+     "key": "Anthropic'in Aralık 2026 Ekonomi Endeksi raporu, yapay zekaya açık sektörlerde saatlik işgücü verimliliğinin diğer sektörlere kıyasla çok daha hızlı yükseldiğini ortaya koydu.",
+     "summary": "ABD ekonomisini inceleyen rapora göre, ChatGPT'nin çıkışından bu yana yapay zekaya açık sektörlerde verimlilik yüzde 20'den fazla artarken diğer sektörlerdeki artış yüzde 3 düzeyinde kaldı. Özellikle 2025 sonrasında iki grup arasındaki verimlilik makası belirgin şekilde genişledi.",
+     "points": [
+      "ABD genelinde tarım dışı işgücü verimliliği 2023'ten bu yana yıllık yüzde 2,8 hızına ulaştı.",
+      "Bilgisayar sistemleri tasarımı, veri işleme, bankacılık ve yazılım yayıncılığı yapay zekaya en açık üst çeyrek sektörler arasında yer alıyor.",
+      "Yapay zekaya maruziyetteki her 10 yüzde puanlık artış, yıllık 2,4 yüzde puan daha hızlı verimlilik artışıyla ilişkili.",
+      "Rapor yazarları, 2025'ten bu yana yapay zeka kaynaklı ek ABD işgücü verimliliği artışı için yıllık 0,3 ile 1 yüzde puanlık temkinli bir tahmin sunuyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/0a869e36-eed5-4413-bb39-e64997aaa384.jpeg",
+     "time": "2026-12-21T20:00+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/anthropicin-aralik-2026-raporu-yapay-zeka-verimliligi-artiriyor-mu-24475"
+      }
+     ]
+    },
+    {
+     "title": "Mauritius Tip 2 Diyabet Oranlarını Düşüren İlk Ülke Oldu",
+     "orig": "Mauritius Tip 2 Diyabet Artışını Tersine Çeviren İlk Ülke Oldu!",
+     "key": "Hint Okyanusu'ndaki ada ülkesi Mauritius, kapsamlı halk sağlığı önlemleriyle artan tip 2 diyabet oranlarını tersine çeviren ilk ülke oldu.",
+     "summary": "Kayıtların tutulmaya başlandığı 1980'lerden itibaren obezite ve diyabet oranlarında keskin artış yaşanan ülkede, 2009 yılında oranlar zirve yapmıştır. 2009 ile 2021 yılları arasında ise hastalık oranlarında gerileme kaydedilmiştir.",
+     "points": [
+      "1987 ile 2009 yılları arasında diyabet oranları erkeklerde %61, kadınlarda %56 arttı.",
+      "2009 ile 2021 yılları arasında diyabet oranları erkeklerde %11, kadınlarda %16 geriledi.",
+      "Çalışma The Lancet Diabetes & Endocrinology dergisinde yayımlandı.",
+      "Hastalığa yakalananların oranı 2009'da ulaştığı %23,3'lük zirveden 2021'de %19,9'a düştü."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/153b857c-4bd7-49c5-8d6e-cdbe08e06b8f.jpeg",
+     "time": "2026-12-21T17:07+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/mauritius-tip-2-diyabet-artisini-tersine-ceviren-ilk-ulke-oldu-24449"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
