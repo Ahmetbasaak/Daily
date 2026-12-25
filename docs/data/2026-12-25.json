@@ -1,0 +1,1915 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-25T14:08+03:00",
+ "diag": {
+  "ai": "ok",
+  "notes": [],
+  "texts": "50/52",
+  "google": "0/6"
+ },
+ "topics": [
+  {
+   "id": "trabzonspor",
+   "name": "Trabzonspor",
+   "color": "#c4284f",
+   "pulse": [
+    5,
+    2,
+    1,
+    7,
+    3,
+    4,
+    10,
+    7,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    15,
+    7,
+    14,
+    17,
+    27,
+    8
+   ],
+   "stories": [
+    {
+     "title": "Trabzonspor Ziraat Türkiye Kupası'nda Sebatspor'u 4-1 Yenerek Son 16'ya Yükseldi",
+     "orig": "Trabzonspor 4 golle son 16'da!",
+     "key": "Trabzonspor, Ziraat Türkiye Kupası 5. turunda Sebatspor'u 4-1 mağlup ederek adını son 16 turuna yazdırdı.",
+     "summary": "Ziraat Türkiye Kupası 5. tur maçında Trabzonspor ile Sebatspor Akyazı Stadyumu'nda karşı karşıya geldi. Rakibini 4-1 mağlup eden bordo-mavililer son 16 turuna yükselirken, iki Trabzon ekibi 21 yıl aradan sonra ilk kez resmi bir maçta kozlarını paylaştı. Karşılaşmada sakatlığı düzelen Batagov 290 gün, Dju ise 59 gün sonra ilk 11'de forma şansı buldu.",
+     "points": [
+      "Trabzonspor'un gollerini 16'da Malinovskyi (penaltı), 19'da Dju (Franculino), 76'da Folcarelli ve 90+5'te Umut Nayir (penaltı) kaydetti.",
+      "Sebatspor'un tek golünü 88. dakikada Harun Özcan attı.",
+      "Arseniy Batagov geçirdiği ameliyatın ardından 290 gün sonra formasına kavuştu ve ilk yarı sahada kaldı.",
+      "İki kulüp resmi maçlarda en son 2004-2005 sezonunda Süper Lig'de karşılaşmıştı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://im.haberturk.com/l/2026/12/24/ver1798134812/3937633/jpg/1920x1080",
+     "time": "2026-12-25T10:38+03:00",
+     "sources": [
+      {
+       "name": "Akdenizmanset",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOEFLRENwYjJWWVhzZ3VDMjAwZWpQdE4zR1lnMFJITDJVd3pRbXJ3QlIzV1VoNHlwc1hid2VWYmFzRGp5QTQ3UnYxcVIzajA0WU13dUMyN3FDSTBiOVRTTDJFZlhCbWt6NDYzOEE2NlFSMlVLaDZqR29qU0dab0NRVDNNREZvb3dSeEpYT29aT0RRcG16SkRMU0dmQi1mZ3I5OVdsVHY3Yl8?oc=5"
+      },
+      {
+       "name": "Ordu Ulak",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zTDc4SF9IZnBrak1EVG4taklBTWdjTTNLN1FPQkkyUmgzWWsybmZVU0dvVm9kMEVmSHp3ZDh5SDNhNmZJdF9YWk1NYWlRalp4aTFwazZpbXAzbGZDMm1pc0tsdjJXeVFha2t4RnlxZzRNWkJubVAybzNKT0E?oc=5"
+      },
+      {
+       "name": "Turkuvaz Radyolar",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOR3N0OUY1dG1JV0k3ZEc0YWV5MUhiX09CSTNnNnVVMTJmWUt1LUxfaEt5bzZ3bURIdnM5NTBLODJvS2ZmVkRBZ1d1WW1pRkg4eDdQM2ptOWhFUDFaUWVqVmxDdGkwQ1FyTjFPSjZ3V2ItMVhEU012bW9sd000LTRPMVh6Ym5sMlJKbWJFUTZ2S1kzUkRBc2pRWl9NalZ2OTdaVGRGdGRTeUxtTVh3clp3OUlNa2RQZVRNSVFxUjlmR2JqWFVYV1Y5WmpuUV9NVXlnWlFxWEdPTGZ6M0JlSkZqRXcyeElpc0FGdDI3VzFpazZaNkFP?oc=5"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yN3ctN1g1c1I2UmhFcnNadHA4el9wM3g2X01FbDFsdDRDS3JTX0pNMnRZTXczblljYlBXc2tLc3BTWGQ0ZjhiV3E2cVhENDVPS2R5Z0k0THE4TUNyZnV4RFdWS1BtT1FLSmpNdDBfc0Q?oc=5"
+      },
+      {
+       "name": "Anadolu Ajansı",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRmxqWTVNUmd0MkdjbEdMVEZzMVE5SjVsNUFobjJIdXFieWdKT2xhLUQ5SnlMUFlMTWdnRzd4NFZ2U1VKR0VGbHRCTmhPODA4OUZfSGVXWnhQc2ZvVTFiQnJCRldoRGVlTGJwbnhqYldEZzhsSU5ta2ViajI3c01iWFhuU3NnWm9tRkV0TDY3ZHI3eXR1V1ZJSHl0RVpYdw?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa29iU0ZlU2dJaUM4ZGNiemdVaDA4bDRqbkpCbjJBdzlXdVVzeU9VaXpzdjhfeGtiN0hmaDdpdEtRMzlEUFZFTnhiQW1UWjlfSk5vTzhoN2txY2o3WHJyR2NXTzA0OWd1ZUdLN0NjMkZGYWZuUjFrVTJRTVVkRFhYZ05PVG8tVW5uRzZnQUQzVUxDQmVnSVpWVWRVdzFGWWc?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://www.haberturk.com/spor/trabzonspor-4-sebat-spor-1-mac-sonucu-iste-ts-sebat-spor-maci-ozeti-ve-golleri-turkiye-kupasi-3937633"
+      },
+      {
+       "name": "DHA | Demirören Haber Ajansı",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hWmh4Ylh2U2xqNHBQWUtoLVl4aXhTRWZvNWFpUlZHU3RTYmdSOTNza3NLREVwenYwZ2JiNlZHbHVXT2dwLUxmaEE3V2QwR2JkOXIxUEhWcFRNeUxRc2hIbzlYR2ZEYzJDSkkzYmV3?oc=5"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/trabzonspor-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170343"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/canli-veya-trabzonspor-sebatspor-canli-anlatim-p393408"
+      },
+      {
+       "name": "Haber 7",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVDF4U0xOb1hFQ1VnaWlYQXRycDlZXzZPeGotOHZKT0pTSXo0OUZVNllzdGZlWTRKeVAzcWdlQ1hHSDJmaHhSS1cwR0EyRnM4TDVZUXlJUEJlNWFxblVPS3k3Tmsta0hMWWZuNExBeU1KbmV1eFlRbWl6YlRHTVp0YTZIcW5NX1pNRjdWNEowWURaN3BUcUdESm1USkJYM3JhYVN4MFRzM1VNSzh4YjBUbDhUQ2Zra1NTWEU0V181V2piWEHSAcoBQVVfeXFMTkVsVlk5Q0JKaW9udTZrc3padEQ5TDlOdFhDY3FjRGhvcXJRM2Jsa3BfUi1EZTZmemdVenhwSmExWGFMU1FnWnFpd28xUWpSTVBScVVhN1RHdjNNNnFDbDU3RUY3cFloWWZubkNSWXZMNF9hUHlCVDJ1VG90cEVSQmw4Y09GaTNKbXo1V2RTbEpFeWFmZHo4dEQ3V0FmWXZGaUZ2TVM0ejRJX3FhRW52NjMzdkFxeHF5dTREQXRDdWFIVk9jQTNLMmJrdw?oc=5"
+      },
+      {
+       "name": "Trabzonspor Kulübü Resmi Web Sitesi",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRHNNaG9INFFOOTNfcFN5MDE3QW5PN0tndmhaRE81SmtvQ3pPSG1EVFMyTE5KMDR2M1hvSHg4MXQ3UFJSM1ZLMnkyMlJxVzlRYVo5Tm5mTDZlbXNBYXcyN2hIckNSV3pPM3RmOUtNQUpsX01xYWZPN0JCcFQxWFJXRkZabXFCVmM?oc=5"
+      },
+      {
+       "name": "Fotospor",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVJnVE5tU2hYUmJYTE9WMlh4OFJtQmpIaVh6Q0JadTJCSENZcU5RejBIOWhHX011UWloOWIzemFiaTNJaHQxODlNMWhfS0ZPVl9kdjZ0U3RoN1pfdzJ0c2pGajczZ0dNTzZDMmV0dkF5SGdmaU1mQTZNNjVyM2NnZjV5eFgyZXhiLVJURm9VaFRhNmswSTNXTXNUZzNEbFRUb0FMLXBXVU9aRFRacXA0Mw?oc=5"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFc4Rmo1bUM3OUZyYmJuZWUzSFhZVG8tcHMtZ2RTNUNxRzdpVkotTWMzX0swam9qQldoS1lLV0w0bFVFeUZZcDIxcjk3ZW96Mi1rV2tXODdFMS1ISXM5VUhCeU43cm1RVENKalMwVll6X2liZGIxRThIYXZoYXIweW1Tc0YydHd5YWNwMnRVMnRCTFBjbTlxRENMWHE5NmVRY0o3aGhZMEg2QQ?oc=5"
+      },
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYXYwV3E3QkRIbGp6ak5ZZVctZDhhRC0wSFR5R3lMcF9sTUVBd3NVd0hJSUtjWGxUbzdvN1E4cEN2b3VZeU1BWTZJdXpvc1JhRW5VOFFlMUpiQnh6UTh6Q25OeVJzaHZqbmVNRjNTbkwzMDNzVmtLdVpxUFNLQmhscFY3TC1aZw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor Başkanı Ertuğrul Doğan Adına Yapılan Dolandırıcılık Girişimine Suç Duyurusu",
+     "orig": "Trabzonspor'dan dolandırıcılık uyarısı!",
+     "key": "Trabzonspor, Kulüp Başkanı Ertuğrul Doğan'ın adı ve fotoğrafı kullanılarak mesajlaşma uygulamaları üzerinden yürütülen dolandırıcılık girişimlerine karşı suç duyurusunda bulundu.",
+     "summary": "Trabzonspor Kulübü, Başkan Ertuğrul Doğan'ın ismi ve fotoğrafı taklit edilerek WhatsApp üzerinden bilgi edinmeye çalışan dolandırıcılara karşı kamuoyunu uyardı. Kullanılan telefon hattının Doğan ve kulüple hiçbir ilgisinin bulunmadığı açıklanarak hukuki işlem başlatıldığı bildirildi. Vatandaşlardan kişisel veya maddi taleplere itibar etmeyip durumu emniyet birimlerine aktarmaları istendi.",
+     "points": [
+      "Kulüp hukuk birimi dolandırıcılık girişimleriyle ilgili resmi suç duyurusunda bulundu.",
+      "Dolandırıcılık girişimlerinde 0501 633 98 66 numaralı telefon hattının kullanıldığı tespit edildi.",
+      "İletişimin WhatsApp ve çeşitli mesajlaşma programları üzerinden sahte profil ile kurulduğu belirtildi.",
+      "Vatandaşlara maddi talepte bulunulması veya bilgi istenmesi halinde emniyete başvurmaları uyarısı yapıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://im.haberturk.com/l/2026/12/25/ver1798190464/3937775/jpg/1920x1080",
+     "time": "2026-12-25T14:05+03:00",
+     "sources": [
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUHpmVTBKR2E3WnRlMjgyZFE3NXRFRUNaWE90Z2p5cmJCX1B1cFJ4N0VvNHItdDc0bE5kbzRmTEw3MjBaRzhCLXZLNFRxWS1zdFFWRThxU05rSkZ3aUd0dllSME1IckVYMGlDc2xIVDhlMVhCMjZLaHMxWHhhdTRTZTlSb01hU3FvMEN4S2dMUlg?oc=5"
+      },
+      {
+       "name": "T24",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVVc0ZldVOW1Vd3pGWFl4U2lUdlFzNlBUem9fZy1DTzI4bWNkQkhBZ20wZ2pZSXdYM0lqQkVGaUhrYVQzMjNnU1o0NDktb3gxeVJBMHU2Z2RVR0xCcjFOTGdmRm1mdnFyclg5ZDNOV0lhOFlfTjJuTXpDS0xWYUdBX0JNcUVYc3RCUE9oTnZwTGdEQkVaT2I3UFNjaElDLUpkNk1oM2M3eloxNzgzeGhRd1NkYWdKRnhfX1hhSWR3?oc=5"
+      },
+      {
+       "name": "Canlı Gaste",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXZ4ZFFhVTZOS2NSdXR6OG10eE01RUpDYTNSQTBjVDhBektPQWQtVGE2aGoxSUY5RkpCeWpYcXp3T04wUVRtUjU4OUMtWEJNM3h5ekZSVHdKdmlBei11RTFSeEhWekJVXzE1Z05SMG10V0lJSTdSNVk0cDJOTVM5UzJxai1KRlBBNXp5U2xGMGxwN0t5MkRmWWJvUQ?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeUNwdUIyUGFoSVRLWFkxREItQlRfeDZXLW9WYlNjQ3QtY2U4SHBnVkZPUlNYTzdkYXdVdGg2YUZYcWZYSkEyWHlkN0g2RmV2S0c2Zm1tOWNiVjhRcG12RWJZY3VrMHcyT3FWN0F1QTRjUE9Bdmp4ZnZTbzFHY3d5TVZacmpmbnhXUnppcDlhODlBczZuRGg0YThBVVdIWWhWLVdHSTNJSGRSN3JFNHVRNGJVYW5Jc3ZfRDQwbFBoRkZTbGR6eFYwY25ya3JMNnc3cUY4X3dJZDdub1c5UzVHVklR?oc=5"
+      },
+      {
+       "name": "Trabzonhaber24",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ISFVXOWxPV2d4NWEwYkxSeTl5ZGE2RkRVNEtPcXVsRzVHbURxNHVqX21nUmUzcVBJQmI1NHVLRHp4V1JHbkhlXy0yc1NFWWVsZFpzU3cxTXl3dWNjNnNJYUhMNEwzWE5IVUlZdWdCeXc1a0EwbnQycV9Bcw?oc=5"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1hCNTRYMDdpeDFBVEdLTTZyMnMyc1hiQ0J3R1dVdXkwRVF3UlFpb3ZhcXBONmplUXB0YlJjVnJxX1Y4a1VqQnJWNXlMdDNkdjBFWk1qNXB5eENOY2I5dDB0R1h3M29HOFJZWnZvQnNFVElVUG1XVjRJRmNFLTVoWlRsa1hzT0pZV3ZHcVVINURPM19tMERicXNuWDkxM2ZNVFBuNmxnUUpiUQ?oc=5"
+      },
+      {
+       "name": "NTVSpor",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkJPaWxyaEFQdkRfdjNhcHUxV3dPRjZWTHphRmZQa2pOX0QyeEVEZTN3SFdzYUN3bDktZm54UWROak5WWlB2TUZiYzJ1dDNyT0NjRkZ0TmtLeC0zNGZIM0Fldll4MlNqRnE1ak9zcVRHYS1SYkw5MURETTRNZVhyUWxHYkNfSjg1OVZ6Wkk2NnZUTXp0TnpXWjFTZjRuWFdjQ1lPTHhrWGpXeGF2S3c3Sk5pbWZRWk1UWGNJT0FVd2VQMFlKU281TWdnUdIB0AFBVV95cUxQNVZMa2t2N2M0X25jQjR0VWJ0aEktcTFpVzZJWHBVaFlwazBNV2NFX3lZcXpiczJYZnVWX2dvS2RFSVlzamtMYm9rcm5aSWpTck9jOFpibV9oUXpyVGE1NUgzWlpES1IyNjVJVU9tVUlyZ19yUkYtS2FwdXRmcG9wcTdubzZRSllfdEY3a29iOXNfbVFRbmpxYm40UFlMQzdSdmRVM2lldWNMWGtMSnllMWI3SDBoTVdrRHRiSWtXRUxxcWFEWkhHUE1ocXBVODNR?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yQXZsb1BqU0JhNklPT2dPZVVTN3FSdHF0bmprN1VVa040RXhRbktrZkNGYmVldzVud2J2NjM1Uk9EbnNOd2JZVXhqUmxHVnp0NG9WWDlPcWYwR1Q0Sk16WFpVdWRxYWFPa3ROZjB1SXlHM0Fqajh1N2VYQdIBgAFBVV95cUxOMlV4dkVYZUlNc002Mkdnam9CNnI5bGtzcFlXd2FVeFJlTjNvVm9fLVZDNUx6RllaVHljNGljemw3UDVoMk5iRGQ3OFczc0JtRFNwVExORVhqQ3E4TjZNbzgzemlwZUxZcmoxTFduay12MnhBRWJMUlJxWG81elNmNg?oc=5"
+      },
+      {
+       "name": "Fotomaç",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORDZ3TXNJZW5qX09vdnd3LWEyUEZyclRiaXNOcGZYdkdSeXpvb2h0UDgxd20yMmhvZ0FDMXJIRi0wako2VWdqSHdpU1RWS3d5dlh5WWFlYnFoWmdNa3VxWVF5b1hZLVBsLW94aEZiWmtlY2NxTHhmMDRWMXdSSzJpLWFtUTh2WkVDZzBhclV3allVQ2pI0gGaAUFVX3lxTE5WYjZWQ05BZndha2prOVpJTGRkeWk3eGFjVFRaclB0WkxxWkJLWHpveUkxdlRzZGQ2NERmNzR3XzFmOVIxcW9wQkVwSnVPcXozZjR6UFhsc2dXZkplNldlRXRQQ05KVHNpV0dINkZ6cTZlVzR2TDJjdk0yWjlvMElqNE1VT1NPbTJXQlhnYjhiRGtvQ2l4WGR3V2c?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMmlaYWlzcFdXWUl0d0NGR2tNcGF5R3hULXBhdlR0WUpOODBUR19leDd2Z1FYVTJRSmVzX2pqQzd5aWZhb1dvblZXejBFVFdXWHliclRiZXpuTk8wRzg4SERKZXJjeEpjaTNCOW1wNGl5bXY0RUhZc21NcTBWVnhINDNPNHZsXy0zaFFfTXhsSmJibnF1Z0hDTU95WlNtdW9PejNqSGtkR1lSSTZ5ZEhrdHduT2FrMUtkd0Ytc01B?oc=5"
+      },
+      {
+       "name": "Trabzonspor Kulübü Resmi Web Sitesi",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55SXdWX2xpaHpFdUF4Z05uamdNemV6VEdTTXJzbFpCSnlMaDNwd21YXzZyV0dpMVVzbXU2cnI5aDhpVk5xV0x4Y1BRZnNIYlNPQWFpazhtWnBqVFp4YkFrSGtJa2hPcW5JUTQ2TmtjcnJQcEZn?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor Richarlison Transferini Açıkladı: Tottenham'a 8 Milyon Euro Bonservis",
+     "orig": "Trabzonspor Richarlison'u açıkladı!",
+     "key": "Trabzonspor, Tottenham forması giyen Brezilyalı golcü Richarlison ile 2,5+1 yıllık sözleşme imzaladığını ve İngiliz ekibine 8 milyon euro bonservis ödeneceğini duyurdu.",
+     "summary": "Trabzonspor, Tottenham Hotspur'da forma giyen Brezilyalı forvet Richarlison de Andrade'yi kadrosuna kattığını Kamuyu Aydınlatma Platformu'na bildirdi. Anlaşma gereği İngiliz ekibine 6 yıla yayılmış 12 taksitte 8 milyon euro ve şarta bağlı bonuslar ödenecek. 29 yaşındaki futbolcu ile 1 yılı opsiyonlu olmak üzere toplam 3,5 yıllık sözleşme imzalandı.",
+     "points": [
+      "Richarlison için Tottenham'a 6 yılda 12 taksit halinde 8 milyon euro bonservis ve olası satış karından yüzde 20 pay verilecek.",
+      "Futbolcuya 2026-27 sezonu ikinci yarısı için 3 milyon euro, sonraki iki sezon için yıllık 6 milyon euro garanti ücret ödenecek.",
+      "Sözleşmedeki 2029-30 sezonu opsiyonunun kullanılması durumunda oyuncunun garanti ücreti 7,5 milyon euro olacak.",
+      "Richarlison bu sezon Tottenham formasıyla 2 resmi maçta görev alıp 1 gol atmıştı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://im.haberturk.com/l/2026/12/24/ver1798119564/3937553/jpg/1920x1080",
+     "time": "2026-12-25T11:44+03:00",
+     "sources": [
+      {
+       "name": "Goal.com",
+       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMXVsa1RFaW5yVkJyNEM4cGY2QzRLaXF0T1NBelRVOFVCeFB1T1JJU01OY2hfMzdNR0FRRC1WempwZWY5bThHNnlEbjZHM3lHLUxDa2M4dWZ1dEpfNy1RM3BhMk5acEw3TzVGaHJwaVBuSEFLZmJyYmpBNlNmS21QZzhjVGkwZTdIVEpNOThaakZtaWVSRks3VnIyZG1Vc0s2MUpVYU92YmZrZXZHY1RiWE41OEV1cGcxOWJFY3VabVhlcElVTUFONWJpOWpydEVLLWhhb1p4NlA2bUlDdXYxaHVzR2RaOTd2Snh5YTlSbkprNUxYMTM3cE1zT0p1aWluZHo1YndZWEVaQXk5RDg2SEtB?oc=5"
+      },
+      {
+       "name": "Turkuvaz Radyolar",
+       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQQ1M1ZEoxcDBCUFJMNFpqeUl0VjA3dXZ0STk5T3VPdXlETTg1WkRBM0o4bnN5OEZ0RXNzYmhTYTlEWHFFN1o0Y3VVQThPOUxTN0ZTRXZkS3NUeUJJOENVeGtwbTFLdVE4TlE0OURxX1F1bmJqWlZpRzUzWE1zai1tNWhHalRLR3B5TU9WT1d1ejNiMHI0LVV4Z3kwWVFmV3VNbkN5cVl5amY5OUpCZXBJMGFwU1lWQ0xGd1Z6dXJFd2Z3b1dTZkJud09zaFNFOTlINnYyRWdEVklucUZlSXh2U0ZMZVdCNXExWXY4WWQyMUg1T0tsQzVJTHJZbjJSSW5iUEx4ZDZRNTl3SEo5ZGpfZkl3RFVUV21uRkotQS05MXRoanZRM203Ug?oc=5"
+      },
+      {
+       "name": "Denizli Yeni Olay Haber",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1R5TEtDM0lxZnF4MzlzSVAtYUlCeGZuaXo3bGJOcGxnNU5qd2VBek9aT25zM3N4LXY2YWo1U2RhUVp5OHdyZFc1LUVEZUlYSWJ6Z1k0Vm5tM1dabEdDSm9XVzN2MXRvMy16QlBPTjVONExDSWkyRE44d3hrZDNudHRjZ3c3X3pab0hTbWNtSGJNUVR3NkVYbGladEJjaS1KUEUwd0RqMHN6ZzI2eHc?oc=5"
+      },
+      {
+       "name": "TRTSpor",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXhPLXVibDNCMXEzeG1wbTBORGhxVUxseFBOOGFaeXRmYU56M19VQ2NJSGpKSFY1UmR5alRLWkJDcnN0eG5qcTVxSW50WVdnaHVBU2pIS1N5aHhSOGdJZC1Pd2QxTkltOWZmS0dSZndDelA4SFJqVDcyTzlwVGkyZFRRV0pMNzE0NWtJSXJzUWtvdHVBQ1E?oc=5"
+      },
+      {
+       "name": "Şarkul Avsat Türkçe",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWRoblAxbThSU1dFRExUbVR6Tk1TRnYzVkY5QTYxV1BkSmxSVjZhNmIzUmtScEpDakJPNFFBZTU1Y2hpcDRqbmpITmN4Mnk4SGt3VUlYelB6bkkyMzJLZTNnbGhUWUd3Z0ZGZjhjVEtXTTJ6S1p5ZFN0WDkxeFZqaENfcDJvYmhiZ3FQWU15WUIxWEU2?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://www.haberturk.com/spor/son-dakika-trabzonspor-richarlison-u-acikladi-3937553"
+      },
+      {
+       "name": "Transfermarkt",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGc5V0ptdzN6Q3E2ZURMVzdPdWhPRzNKeXl6R3dPeXJkakVWQVVZRXRIdE1OWVBEX2hJLVducUFJeE1VNzFaZXZjblRRejZxeENhNFlSdjg2YjQtNlRLdnRuZGFEMUVCaTNfbUEzYldaOHRCYXhNSzRtS2tnT0JCUFFIenV2cGFLaVZOUjNVemNYWnN4MnM2aHlKS3AwVHkwS21MRGpWbURHMFZrV3VSbVZJbEVUZkotMkRIMzB0MndLR21WSXBqVjJJVQ?oc=5"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/trabzonspor-brezilyali-forvet-richarlisonu-renklerine-bagladi/4169988"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObl9BY0FBTmNkZXdaOHZkWS1nWGk3cnRzck13WVdNT2FYdnVidlF5UzhfWEQtNTZUSkU2Z1lKeFhmNWd4MWZTWDFRNEliM09vTjNCRFRlTmNnSUk2by1yd1hpQmh0ZmxZQ2dRXzI2QlJVb2NWZ0ZScWtKSVZiTDh2Q2dLajNIZXR1R3hLeldRT1E?oc=5"
+      },
+      {
+       "name": "NTVSpor",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdnFITWNvbkVhZFVFTHZWYjBiLUZhdVVJUjRHNzYxODVJa3B4eUJxWDlfOW9JQ3k3NmliLUVTeWdhTkROTC1jSTJMUnQ5Vm9ybVluNUdORG5XMkxFbHNhVGlzVGpQVXZfR0Y4REFocjBUOEpzalJfbzI0M09MT0xTc3FFX2tCdG5mdXQxbnFSMkRSOUhFNnFyanRSWjFUS1hncDJPQlJXNmRtS1VsQ2hvd3M5QmZ2ZEVuRnBn0gHAAUFVX3lxTFBiOGtqV2VLc2tvckdxSHBVRXZ3c012TmtVNkN3cVZNR1JQX0QwRVkwSWVQaWFCcWtmUkZ5UmQ5b2hKRmlfamJoV21yWlpiQVJ3b2JhOFBKQWtQOGI1Qk94eVZlVzhicWREZFNzOTk0QW1tckVkR2V1T1lKVl9SNXltSTZvWkprUGlobHY2ZGR2NGhoejVhWFItWGYwVUFjd0NESHJKc09RYlo3SUMwWjBwb2NIckIyN1d4d1Vzd19MZg?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/24/son-dakika-transfer-haberi-ve-richarlison-resmen-trabzonsporda-iste-sozlesme-detaylari"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor'da Süper Lig'in İlk Yarısında En Çok Süre Alan İsim Andre Onana Oldu",
+     "orig": "Trabzonspor'da istikrar abidesi Andre Onana!",
+     "key": "Süper Lig'in ilk 16 haftasında Trabzonspor'da 1440 dakikanın tamamında sahada kalan Kamerunlu kaleci Andre Onana takımın en istikrarlı futbolcusu oldu.",
+     "summary": "2026-2027 Trendyol Süper Lig sezonunun 16 haftalık ilk bölümünde Trabzonspor'da 23 farklı futbolcu süre aldı. Kamerunlu file bekçisi Andre Onana 16 maçın tamamında forma giyerek zirvede yer aldı. Yeni transferler arasında ise Mısırlı yıldız Muhammed Salah 1322 dakika ile en çok süre bulan oyuncu olarak öne çıktı.",
+     "points": [
+      "Andre Onana 16 müsabakanın tamamında 90 dakika oynayarak 1440 dakika sahada kaldı.",
+      "Onana'yı 1349 dakika ile Stefan Savic ve 1343 dakika ile Chibuke Nwaiwu takip etti.",
+      "Yeni transferler sıralamasında Muhammed Salah 16 maçta 1322 dakikayla zirveye yerleşti.",
+      "Yeni transferlerden Samet Akaydin 2 maçta 10 dakika ile en az süre alan isim oldu.",
+      "Sakatlıkları süren Arseniy Batagov ve Okay Yokuşlu ligin ilk 16 haftasında forma giyemedi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://im.haberturk.com/l/2026/12/25/ver1798186780/3937749/jpg/1920x1080",
+     "time": "2026-12-25T12:35+03:00",
+     "sources": [
+      {
+       "name": "beinsports.com.tr",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIWlRTNUJBdWxwTGU0d2I2Z25ibzN0UERfc1dHeTdDNkxkXzFjT21iSkp0ZFVKeEJKQzYtT25JbF9qRTRhWkw0LXRCSFN5dzV4WlBSdUJvYVNJR3EzYkRpTExEemE1NTdOR1FKdGM3ZEZ4VmluNHZnZ204Rmt6Z9IBhgFBVV95cUxNRFVaTEItRDRXb1Ruejdjdm80WUIzcmVDc29BdXBESFZSQU9pTXR1UDBlSm1OcTNXRDVYNTJLWE1pZXh5TFl0bWpSOXg3WHdicmk3ZHFETTE0aG1BNnZhM1FMdE9JSGtCQnpPc0hmQmU1ZjNkNnhCOWVYWVl0VmxWSkpJSnhQZw?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWg3YzB1UV9vNjBOYWQ1RkZjSExTVDhNazkyTENZbnB3dHNqR2RyNjlHQ2JzTURqXzl6cGdOSnd5dzN3RlB3ZS1iUExjVTJBUGctQ3Y2RGNjNjFuc2JicVV1UUpIZndGNFpTTnpoclZlS0FHOXI0dWRscDY3U1h3QnZ3b0IzbXE3eVo4TnhJcS1vMnJfcW91NGZLcUgyT09QM2Q5T2FIUjRnUngx?oc=5"
+      },
+      {
+       "name": "Türkiye Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXFVMTBCc1pCTWpQTElVRUdPYUF5NUduX2ZIb2Y2VXhCa3RiQXgwbkVpd3RlVmM3NldaTDdoNldRcTZ4a2lPNXpnYU1mUnkyakx5ZDZ6Q2pfTVlGb3FDeVJhNkhpd3UzcUhlTHZWenRXNXdIVEg3b2VHcGo4NUpWV1dKMGl0R0ZHVG83aWtvLThuX2hkeHR0TzR2X1pKWXg2dHdWTkVkWmhHR0QxZGhrMGkzYW16UQ?oc=5"
+      },
+      {
+       "name": "Manşet Haber",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lVzdUZV85T0pSX3pMUHJZNXZiT1NuWEZ4X3Qzemw3V2ZEWjF0YUcxajZMeVd4bzIyQ0tVelBDUy1QeTBXSjZES3hKdHpsMU1FMjluODZLekxEVjljaXBCdTBPS3FRcHFsYTRhWUxKVWhwREcyVGc?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOclh6Q2pjSUYtM3JSWDBlaVRVZ0kyMnZPQzhIT0JjbTR3a2YzaTZreXBab25qZ1JXdFpQWEpDM0RjUW04S3l1RmN4NWVvb09oSUhpM2FMRjhJV0dhU0lrRzR2V2YwNGpPbkNwbGZhUFcydFE3bWRRMW5sRnhpOExoRUdxLWZYdVdyVDh1RkZkMG81MDNXWE9QTDZBbTBkRUdXV1B4dUZrOWcyRmp5ZFNDYmdpcw?oc=5"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWMtOU9ZOUw4UU9ZWFpTbkdmTTE4NzNaZHBwams1UEp5LWs3c2MxSDdlclE5NS1Kbms1b1paSEI0Ynp3VEVGNml0b2VfVEZRcm9uTGd2bkNncWpMeE5CNmxIVVJudEtIamdubmEwY1NJV0JtblRYVThsUkJmXzhPRnhn?oc=5"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/25/trabzonsporda-istikrar-abidesi-andre-onana"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/trabzonsporda-super-ligin-ilk-bolumunde-en-fazla-sureyi-andre-onana-aldi/4170678"
+      }
+     ]
+    },
+    {
+     "title": "Ertuğrul Doğan: Richarlison Transferi Yalnızca Bir Başlangıç",
+     "orig": "Trabzonspor Başkanı Ertuğrul Doğan'dan flaş transfer açıklaması! \"Richarlison sadece başlangıç\"",
+     "key": "Trabzonspor Başkanı Ertuğrul Doğan, Richarlison transferinin yalnızca bir başlangıç olduğunu ve kadroya yeni yıldızlar katılacağını açıkladı.",
+     "summary": "Tottenham'dan Richarlison'u transfer eden Trabzonspor'da kulüp başkanı Ertuğrul Doğan, Mısır basınına transfer planları hakkında açıklamalarda bulundu. Bu transferle yetinmeyeceklerini belirten Doğan, hedeflerinin tüm kulvarlarda yarışacak güçlü bir kadro kurmak olduğunu dile getirdi. Doğan, taraftarlara yolda yeni ve güçlü sürpriz transferlerin olduğunu da duyurdu.",
+     "points": [
+      "Açıklamalar Mısır basınına yapıldı.",
+      "Doğan, 'Richarlison transferi, önümüzdeki dönem için planladıklarımızın yalnızca bir başlangıcı' ifadesini kullandı.",
+      "Başkan, Trabzonspor taraftarına güçlü transferlerin ve yeni sürprizlerin yolda olduğunun garantisini verdi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/81e4e5/1200/675/0/0/1600/899?u=https://isbh.tmgrup.com.tr/sbh/2026/12/25/1798193015877.jpg",
+     "time": "2026-12-25T13:23+03:00",
+     "sources": [
+      {
+       "name": "Odatv",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHhzUGxkZ0o3c0dCc0Y1VVBrSC0zRWlOY2l0djlXYnZyX2NYOFVHcGdfVVRtU2U3a0l0clBwaG9ac3M4RFdjbUdjRVdERlhucmdWMmNRaFVlTUo4UkFNTmNCR2d2WWlhRDJTbkR3YUZlbHYwY2JnWWRpVlo2VkJHUzNwNGdZbGdpamRxZjkzUUJFQlhDbWVTYUJYRnBrcThUcWZ1dGtKcnZiekZXeFc4cnNzbEc?oc=5"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/25/ertugrul-dogandan-transfer-mujdesi-richarlison-sadece-baslangic"
+      },
+      {
+       "name": "Fotomaç",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZUxHX2FBaHZZZEloNGtjc3hkcWRZRGI2U3hsMUdyRXdoU0FQZEVqRF9kUnkzdEtmNHRBeVRVWUtoY2trQThQQWo3MXN2dTJnMGlBVXdoeTRheWxPLVM2QkJTTlFELUhKem96RVZGTURtTGYwUS13QnRFMFBCY2JXSmV6cUVfelUzVnczMjlka1RTTmdZY2lfNGZGNFNGMWp4YjdTVVlBODlWblk1NDQ3ODJfeW9MeXZCVFE4SUY1cTNYTVNpTlMzUnpRMi1xQdIB0wFBVV95cUxNWE1aeGhJX2l5VHpQS2ltQ2JpQ3k4X1F5ZkxWQjlmdnFIemZ4V3VBSzlyRmNiRmJyVXZjNldyb2d3WXZmbTM1ZDFuQjNfcFlsNWJuM3hxcDhZT3pHeHZNVzFSVzdTN3BvMkdYQm4xbl94cWJVaHBQR3F4a2NpT0UzUVVJbWhfdURVa1lqX1ZKZDZLRXRBWXlvVm5GYWdCNy1DSkxMeUh4cEVEdGF5WFV2QUVFb3ZBVGhuUGdZZGFPSHdqQjhVemFzb04zQ05PUXMzeHdJ?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQem9fOTdCMm1mMlduYWxUeUFKLVdCRjhpM2NZWUVxNnI0LXJzQmxrV005T3h0T0pCTC1XbU0zR28yaXRHcVAxV29hS2RaVFNRMWN2a2xfTzM3My10YlJnczhMYXlDcmJLeXJzT19UWjR6a1FaZHpHVWhIUnZ0NXdUYlFsNTF4bGR3Rkt2cm9CSURvak9paUV1S09Wa3V6dC1XaENPUGl1Wm5fR3UyWGRZTzg1S2NWYUNyaVg5Tk9zWWVQMTFuRFZmVjBjTVFFRzdJT0FTeGFB0gHbAUFVX3lxTE5sT3pFd1BTQ0h3c2RiSHpEM2pzRGNILTg3MVFneHV4VEg0c0hHQzlQZG1FaC1ldmVDaEgzN1pOeDlwU1JMX3ZBWkcxRm9uekdzb0FwSHhxbHpvUEpJTmhxbUNOWjN2VGRjYmNKTmlVLW5mNWJ1SnZFcDEyVV8xaDE2S2dUMDlnVXB3RGhiQzNWLXowYko4WTFwa1E2cElnaUZlNDZhM3czYUZOTi1Tcnl5QlJyc09CQU55b3BFdzFTU0lpOERfSldIY3dVaGxPeGF3c1hERkxlRDY4RQ?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/ertugrul-dogan-richarlison-transferi-sonrasi-bombayi-patlatti-yalnizca-bir-baslangic-p393631"
+      },
+      {
+       "name": "Takvim",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGt5REdwajNrWmtxN2hBRGkweURTYS11RkZxSWFDY1ZneXNqck9sdnFfUlg3RmJjUXRGb294WFNlSUxjM1IyUlN2UjZxMU9sMy1MZG1NWUczQkhGR093SFdlZ2dqam90clZWbWYtVVJGRm5sOWxmMUJqbE9zSDBaYVZlY01WR1VWdmhkSGd5ZWR1NnRacF9iUjBORW9MMzB6eWU0MU5KLVpRdnh2N0l1RXhXVQ?oc=5"
+      },
+      {
+       "name": "Haber 7",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb25DeUZnclBEVG1QcXhaNW4zd3U2MTdaUGZRbUhwam9VR2Q1LThHM3pOQXRuVVNwUlBvdnZnUG5FSWkxTkRFNlNrOTdjblNrNHNhRENwZHlib01ZSkNiamVjYVpkY3JRN1k4bklySld4U2syOG15VUhUbWpaamNxU2N3QWNRRmdpR2NiVUhYZ04zWTQ4ZlFRazFHU3h3bUp0Q21nNmRSOGVOUEN4ZlZpQtIBtwFBVV95cUxNN1JsMmVCWEJiS0VreFRSdThvUkJCMFRXYXlHN25SeHNmTzg4NXBqMFYyMXdHbENVQVdQZFZvNk1pY2NYMGx4SG9wQWNiVnU1T24ycUlDMndzQ2ozbGJkYmdWdExmWkIyTHhTeXJoN2E5aDRzelU2Z1NIR1hpVUhxcXpvaXN2SHNoWUw5QWp6d0NMT2Q3ZGlyNUxfSGNqVU1NQ2FtWWd0clhFTFZ2NDZFQ1VSUzNPM0k?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Richarlison Trabzonspor Tarihinin 210'uncu Yabancı Futbolcusu Oldu",
+     "orig": "Richarlison, Trabzonspor'un 210’uncu yabancısı oldu",
+     "key": "Tottenham'dan transfer edilen Richarlison, Trabzonspor kulüp tarihinin 210'uncu yabancı ve 20'nci Brezilyalı futbolcusu oldu.",
+     "summary": "Trabzonspor'un Tottenham'dan kadrosuna kattığı Richarlison, kulübün 59 yıllık tarihindeki 210'uncu yabancı transferi olarak kayıtlara geçti. Karadeniz ekibi tarihinde en çok transferi 20 oyuncuyla Brezilya'dan yaparken, Richarlison aynı zamanda Ertuğrul Doğan başkanlığı döneminde transfer edilen 40'ıncı yabancı oyuncu oldu.",
+     "points": [
+      "Trabzonspor ilk yabancı transferini 1970-1971 sezonunda Rumen oyuncu Reculen Koska ile yapmıştı.",
+      "Kulüp tarihinde bugüne kadar 54 farklı ülkeden yabancı futbolcu forma giydi.",
+      "En fazla yabancı transferi 20 oyuncu ile Brezilya'dan yapılırken, onu 10 oyuncu ile Belçika takip etti.",
+      "Mart 2023'te göreve gelen Ertuğrul Doğan döneminde Richarlison ile birlikte 40 yabancı transferi gerçekleştirildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/e40aef/1200/675/0/0/800/450?u=https://isbh.tmgrup.com.tr/sbh/2026/12/25/richarlison-trabzonsporun-210uncu-yabancisi-oldu-1798193192494.jpeg",
+     "time": "2026-12-25T13:06+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/25/richarlison-trabzonsporun-210uncu-yabancisi-oldu"
+      },
+      {
+       "name": "Karadeniz Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVk2M3BIOGNyNWVVSlhOc1NMd01RdlJnMU9lLW8tR2NfWFV5N3JOTlRBUmIyZURkTFBtaFJTcXNpZktxZWZud0hRV1ctZW55LXNwTUdESDlMMHNyWEFpdnV1S2x5TUZXUElNdzhxUTd1VVlGbGxGVGRkQ2EtSGVBNE5fUzJocHQ3Rmk2N2MtZmM2YzFRd0NzTWJR?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWkJuODZnb1VYZzBiMzFnZVNzTkVnN3ZNdUFmdlA5c28wSFBKaVJDODlDSWhYRUotTUFUenNScnI5ZWRQOXF1QXBvZ2NnbjdRbHNqMmJZa1RBZXhWT1VBeDN2RDhvSG53UFdMYkFtWll3UGF1cEVpVm1BVFVES0pNSFZFQVRkTjlUMk9sdXdTZUs0blYxal95TEl3RQ?oc=5"
+      },
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaXdYVDhZLUlzVkxPcmg2TUFNbGNENnpTeTRqNUxUbmVOWGYwMjhBYWo4TG83WENtN3R5d01nalA4WUFCNEYwdV9aVEVqanp2YTRtcUNaQ3hVTU9YMktRMExiek0zYlh1TGh5WkI2UTAyQ05ZM08waGhjUlBfbWs0MWQ2LVRkQ1d5NktyTzJEakh3N1BDMkE?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjlEZnN0QWNkaGlreVg0N0FZdDVQZllUSE1FdV9DQUgxVDZFZ2JNRnF4eFRNWUhUYW1DNWRzV1N2U0pQNG52cnktSng0MHVXZVE1OHNFcG13Z3NaRW41MU1xVlMwcld4c0NxVjZncHRUYUVuRGczb3VIMmhJUzh4cFNhd2RlYnZrUy1SV2N4TzNEM0dsSjZwaUhiZS1WVnFOeXUxNGlXd3o0dXI1SHlpYnFQRQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Braga Trabzonsporlu Sidny Cabral İçin Yeniden Devreye Girdi",
+     "orig": "Trabzonspor'un yıldızına sürpriz talip: Yeniden devreye girdiler",
+     "key": "Portekiz ekibi Braga, Trabzonspor'un sezon başında Benfica'dan transfer ettiği 24 yaşındaki Sidny Cabral için resmi teklif yaptı.",
+     "summary": "Trabzonspor'un Benfica'dan kadrosuna kattığı 24 yaşındaki Sidny Cabral için Portekiz temsilcisi Braga devre arası transfer döneminde yeniden resmi girişimde bulundu. Trabzonspor yönetiminin gelen teklifi değerlendirdiği öne sürülürken, mali detaylara dair iki kulüpten henüz resmi bir açıklama yapılmadı.",
+     "points": [
+      "Braga, Trabzonspor'un Benfica'dan transfer ettiği 24 yaşındaki futbolcu için resmi girişim başlattı.",
+      "Cabral, daha önce Benfica'ya gitmeden önce Braga ve Sporting ile menajerinin temas kurduğunu açıklamıştı.",
+      "Trabzonspor yönetiminin gelen teklifi masaya yatırdığı iddia edildi ancak resmi bir duyuru yapılmadı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/cabraljpg-WevHGhXUh0GrhdNJSsFlvA.jpg",
+     "time": "2026-12-25T10:46+03:00",
+     "sources": [
+      {
+       "name": "Günaydın Trabzon",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT0pKdDFiSjhfQlF2cko4dkc0aTZCVm9sTnUxQUdYNlE3amEwMU45VGhXbjFkamxlVUh1dFplTGlSUWdzUEJrNXdScDRfOGhYRDFjSmhNd0lMV2hHR0VRWFYtUkdSMS1laUxSM0lBeUlOT2ROa1VkdTdmMUxTVUFmOFB4Nk5UbkhmNWFDMmpzRG5ZM2JLN1YwcVhIRjM5cmZkLTViOE9Ia3cxU2pZY0d2b25SbUNhTHJJ0gG-AUFVX3lxTE1zOEdRRTZfdzl2UmVhTmVUOGhBQURybXdUVlFGRWRNNW5jTjJsWnEyVUpUWE9FS1pXdGhWellNY0ZQdjhqbmxKS21NM25EWUdTdUEwcm13eC1OQmpyRlhwdlg2RF9VdHFBWVBiVWNqMG9maEw1RUJqLVhuc0Rabld1VF9RSjhLRWpYaHgtNWtpWWtyek5fOWVYakY3YnBvcUw1dWh6Z3dTWG1wZ2xTdXNjcFh1UnZ2djBLZ00xbWc?oc=5"
+      },
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFZzck9hdm0tQ3VFSXA5M0JsbDRxTlpxUzFWTlVnTVdIMHkzM093OUZpOVNFUDFudDk0eGF5QXZXSld6TURFSy04d05WQVpIR0JOQnVrOVdjZjNHUFAyUlJKS0JyUmVlcmlwMmRtOC1ZdkxLWXBBaENpQjBBV2VKeVBJQTVSekZpbExFNmFJYmdjZFhBelRPSF95OGU?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/trabzonspor-un-yildizina-surpriz-talip-yeniden-devreye-girdiler-p393565"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdzdWSmxnNFVLWGdkTDJfMTREaUp3d0NMaHF1T1BuUHB3d25DdkpKMFY1MUU2dkRLNk44NUotZlRZUXJvRG5PbU4zWkxmVFA3VlJ5MzhVRWtBUHlsczd3ZGdhV2tpcXNETEtJQnh2c292NjVOZkZhWkRDZHlyWHZTSE4wWUJJRTBiS25wems0SFZiNEo4ejg2WEtrN3gta284TkU4eEEycTJMYmFQNmpmUFNR?oc=5"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFpaSm0xNUZQanRrazRCbXZfOFdGekpHMW54enBjSWZ5ajg0bTRGT3NjOEVmM1dNaTBSNGgxLWR3NDlHQllqcERvU3lTY0pPS01aWG5OVlpBWUNwMC1MY3d1YkUySW9uRW8tVC1JOGJBS1hGZDhacTZZU0J2MWx2MkJEZzdTZkk?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor'un Ziraat Türkiye Kupası'ndaki Rakibi Kura Çekimiyle Belli Oluyor",
+     "orig": "Trabzonspor kupada devam ediyor! Muhtemel rakipler",
+     "key": "Ziraat Türkiye Kupası'nda yoluna devam eden Trabzonspor'un son 16 turundaki rakibi kura çekimiyle belirlenecek.",
+     "summary": "Ziraat Türkiye Kupası'nda bir üst tura adını yazdıran Trabzonspor'un muhtemel rakipleri kura çekimi sonrasında netleşiyor. Bordo-mavili ekip ve taraftarlar, bugün gerçekleştirilecek eşleşme kura çekimine odaklandı.",
+     "points": [
+      "Trabzonspor Türkiye Kupası'nda son 16 turuna yükselerek kura çekimine katılma hakkı kazandı.",
+      "Kupadaki rakip bugün yapılacak kura çekimiyle belli olacak.",
+      "Detaylı eşleşme ve takım listesi hakkında haber içeriğinde veri bulunmamaktadır."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "",
+     "time": "2026-12-25T13:44+03:00",
+     "sources": [
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aUGtkbDZITHlxcmZRWFFpQnBEN0JIQkl0RVdpM1FVbVk5cGdicThRTWhUQTVMbmYwbHotRmZ0Wm04MHJuRm5WTlFGU1BCSG5tTU55Y2lwZ21RU0sxRTVHWGk1Y1RlbS1EMV9IYldvdmItaF9KSjRJc3NORmI?oc=5"
+      },
+      {
+       "name": "Günaydın Trabzon",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZlNPVG13bzZ3MXQzWG9COTZoTUFWaEFpdC11NlR5SFdOT3luSXF6MlJqZTQxWmRjeFk3WjF6Y051dGtxZHRtMkRObldmcHkwcm14ZklvOUh6aUhHaU9PbG9VNWJZOG81djROQnVkNlBYUFB1MGhOV0gyQmlPZ080Qm9VMTZaOVQ1aGlDQ2lFY2ZGUG1LMUV3cGFaUHdsc053eG4xMkl4aWVqalNmckREZHNBbV9MaEJz0gG-AUFVX3lxTE5ULUNTYktOVGdDWVJBdng3MTFleVJaakYyNjVsQnFzUHBIUU9PTncxUVNzUHY1ZUE4dDBGcnBXQmIyZ0kydHM1aGtXMTFNUzd1bWhSVXZwUWtIMDJvN3dCZkV4ZVRYWWRQdDlZN0ROOWw0MXNSZlhQT2N1QkYtc3dXdzVOcXRyUnBpZk9NbnFMNTdjVWQ2UTVra1RDeUEtSFM2MURDbGFWZVJWaXVkVlk4MUlFMFNhWGcxYlAwd3c?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNC1ZVzNLNkMtOUJkdDN3NElxR2FQZ2NMT2h1NUlaOTJzWHV6Q1JCNGptcWdyeXFCWHpsYklMd3czX19pQ1lldmJYcy1BQWNIUFF0Uk5CY08xaTVmcUFOT2pJdVJoMmZiNXpsOFBHNjJ3UHlvakt0S3BfR1Q4ekpDNHc1Nmw2dEtkODFva05ZdGdtb21hT01hWTUxMGlLTFptVU9DTG9ramZTT3hmbjY4dw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "name": "Dünya Gündemi",
+   "color": "#e8743b",
+   "pulse": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    4,
+    3,
+    4,
+    3,
+    1,
+    1,
+    15,
+    5,
+    5,
+    23,
+    21,
+    25,
+    20,
+    15
+   ],
+   "stories": [
+    {
+     "title": "Trump Kübaya askeri müdahale olasılığının birkaç haftada netleşeceğini söyledi",
+     "orig": "Trump: Küba'ya olası askeri müdahale birkaç hafta içinde netleşecek",
+     "key": "Trump, Küba'nın ordu ve silaha sahip olmasını istemediklerini ve askeri müdahale olasılığının birkaç hafta içinde netleşeceğini belirtti.",
+     "summary": "ABD Başkanı Donald Trump, Küba'nın ABD'ye tehdit oluşturacak silahlara ve orduya sahip olmasını kabul etmeyeceklerini bildirdi. Küba'ya yönelik olası bir askeri müdahalenin önümüzdeki birkaç hafta içinde netleşeceğini ifade eden Trump, rejim değişikliği olasılığına dair ise kesin bir şey söyleyemeyeceğini dile getirdi.",
+     "points": [
+      "Trump, Küba'yı 'başarısız devlet' olarak nitelendirip saldırgan hiçbir unsura sahip olamayacağını söyledi.",
+      "Olası askeri müdahale sorusuna 'Önümüzdeki birkaç hafta içinde bunu netleştireceğiz' yanıtını verdi.",
+      "Dışişleri Bakanı Marco Rubio'nun Küba tarafıyla hem dil hem tavır olarak sık sık temas kurduğunu belirtti.",
+      "Daha önce Venezuela'yı ele geçirdiklerini ve haftada milyonlarca dolar kazandıklarını ifade etti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/2026-12-24T225849Z_1943345178_RC2MEPAF0HW3_RTRMADP_3_USA-TUMP-461377.JPG",
+     "time": "2026-12-25T03:17+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/dunya/trumptan-kuba-aciklamasi-silaha-ve-orduya-sahip-olmalarini-istemiyoruz-1757129"
+      },
+      {
+       "name": "NTV Haber",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa1FvTGZoWnBxYURqeTFqVmdBMnRhNnhTSUFFTXNOOWVPS3k2VktDUXlaNXNjNDRQd1o4cDd1WGVkQW1aLWd5LTdYMmlqR25LNm42YU9DWW1VYjlULUJoc1IwQ3VsWHhsalNrblhWNEdaWDJKZ0hIN20yclVKdEZCV0xDb0xPdHJsZnd3YXFRSVAtcXYxLUtTdEh6LTRLYTgtSm9UcWtWa24yWU3SAbABQVVfeXFMUHhLSDBqQThpdk5MTEZIWjFaM0l6RTJQSHl4LUoydmxFWnRobUVuS2MxRHBaUlBSV19ZZVhpa09pRjNsandCYnVjSWJUUkVzQk5xR01sd2p6N1RDeXZnMmo2Qm12ZHVZTlVXSzI4V3lFTFB2ZHpRZVhJZVVTcmFGQ3N5U3pPTDE3M3h3Wk1CMFZja0d1QXB2djBnY3k5MHdFSTZRUjA0OGh2cFZNYVZwUHg?oc=5"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/dunya/abd-baskani-trumptan-kuba-aciklamasi-ne-olacagini-yakinda-gorecegiz-7729166"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/trump-ilerleyen-zamanda-kubaya-ne-olacagini-gorecegiz-43426190"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-ilerleyen-zamanda-kubaya-ne-olacagini-gorecegiz/4170520"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/trump-kubaya-olasi-askeri-mudahale-birkac-hafta-icinde-netlesecek-967810.html"
+      }
+     ]
+    },
+    {
+     "title": "Güney Kore gümrük sistemine siber saldırı 860 bin kişinin verisi çalınmış olabilir",
+     "orig": "Güney Kore'nin gümrük sistemine siber saldırıda yaklaşık 860 bin kişinin verisi sızdırılmış olabilir",
+     "key": "Güney Kore'nin gümrük beyannamesi sistemine yapılan siber saldırıda yaklaşık 860 bin kişinin kişisel verilerinin ele geçirilmiş olabileceği bildirildi.",
+     "summary": "Güney Kore Gümrük Dairesinin internet sitesine yetkisiz şüpheli erişim tespit edildiği ve sisteme siber saldırı düzenlendiği açıklandı. Olay neticesinde son 5 yıllık dönemde toplanan yaklaşık 860 bin kişiye ait verilerin sızdırılmış olabileceği duyuruldu.",
+     "points": [
+      "Sızdırılan veriler arasında isim-soyisim, doğum tarihi ve pasaport numaralarının ilk üç hanesi bulunuyor.",
+      "Yetkisiz erişim engellenerek kapsamlı inceleme başlatıldı ve etkilenen kişiler bilgilendirildi.",
+      "Ulusal Güvenlik Kurumu, Noel ve yılbaşı tatil sezonunda siber saldırı önlemlerini artırdı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2290000/kuzey-kore-guney-kore-afp-2290143.jpg",
+     "time": "2026-12-25T13:14+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/guney-korenin-gumruk-sistemine-siber-saldirida-yaklasik-860-bin-kisinin-verisi-sizdirilmis-olabilir/4170863"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/guney-korenin-gumruk-sistemine-siber-saldirida-yaklasik-860-bin-kisinin-verisi-sizdirilmis-olabilir-967873.html"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUUg5MWswNXp1dTA5dEtBd1NwWDN2dDZZMFZYb2lDNW1CYWhZaTNKdzJPUmhXbHFuRVAyQmVIa2xYVm1VQnRUQzFCSXlZdTFYS0oxTnU4MmR0ckx0SVZDdFBySXU1eHR0bUdON0JPWEc3c1FaSkFxR2t0ZW4tVC1yNHNQUG0?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "İsrail ateşkese rağmen Lübnanın güneyine hava saldırıları düzenledi",
+     "orig": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik hava saldırılarını sürdürdü",
+     "key": "İsrail ordusu, yürürlükteki ateşkese ve çerçeve anlaşmasına rağmen Lübnan'ın güneyindeki bölgeleri hava saldırılarıyla vurdu.",
+     "summary": "İsrail savaş uçakları, varılan ateşkes ve çerçeve anlaşmasını ihlal ederek Lübnan'ın güneyindeki Zıbkin Vadisi ve Nebatiye'ye bağlı Mifadun beldesine hava saldırıları gerçekleştirdi. Mifadun'da patlayıcı yüklü bir İHA bir evin çatısında infilak etti.",
+     "points": [
+      "Saldırılar Lübnan'ın güneyindeki Zıbkin Vadisi ile Nebatiye vilayetine bağlı Mifadun beldesini hedef aldı.",
+      "Mifadun beldesinde patlayıcı yüklü bir İsrail İHA'sı bir evin çatısında patladı.",
+      "Lübnan ile İsrail arasında 17 Nisan'da yürürlüğe giren ateşkes ve 26 Haziran'da imzalanan çerçeve anlaşması bulunuyordu.",
+      "Lübnan Sağlık Bakanlığı, 2 Mart'tan bu yana düzenlenen saldırılarda en az 4 bin 393 kişinin öldüğünü bildirmişti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2e3a009a08a601f67d6448.jpg",
+     "time": "2026-12-25T12:40+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/israilden-guney-lubnana-pes-pese-hava-saldirilari-43426648"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu-967867.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu/4170795"
+      }
+     ]
+    },
+    {
+     "title": "Kongo Demokratik Cumhuriyetindeki sel felaketinde en az 115 kişi öldü",
+     "orig": "Kongo Demokratik Cumhuriyeti'ndeki selde en az 115 kişi hayatını kaybetti",
+     "key": "Kongo Demokratik Cumhuriyeti'nin başkenti Kinşasa'da şiddetli yağışların yol açtığı sellerde en az 115 kişi yaşamını yitirdi, 12 kişi kayboldu.",
+     "summary": "Kongo Demokratik Cumhuriyeti'nin başkenti Kinşasa'da pazartesiden perşembeye kadar süren şiddetli yağışlar büyük bir sel felaketine yol açtı. Duvar çökmeleri, toprak kaymaları ve nehir taşkınları nedeniyle en az 115 kişi hayatını kaybederken 5 bin 600'den fazla hane etkilendi.",
+     "points": [
+      "Ölümlerin 34'ü pazartesi-salı, 81'i ise çarşamba-perşembe günleri meydana geldi.",
+      "Felakette en az 5 bin 600 hane sular altında kaldı ve 12 kişinin kayıp olduğu bildirildi.",
+      "Kinşasa Valisi Daniel Bumba, can kayıplarının duvar çökmesi, heyelan ve nehir taşmasından kaynaklandığını açıkladı.",
+      "Şiddetli yağışlar kentsel drenaj yetersizliği nedeniyle Ndjili Nehri'nin taşmasına neden oldu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2e3297052c311acfb60dcc.jpg",
+     "time": "2026-12-25T12:09+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/afrika-ulkesinde-sel-felaketi-115-olu-43426592"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTNXTnlGOWUxRUhPTF96Q2FTZEo3bnpGb0JXSFZHOXk0ZVp6ajlXcW16NDB4NFB4Qk9YTVBVZjVJUmtya0syOVZDcHRCQXdQblpSR0R5ZXVrLTlSNjQ3Y09Fa0I2ZHJmekNYdkhmS0ZCSGU1MXNTbU90N3NBTHNvZFlYVnItd1hKRG1BSi1ROG5TUV9kUVZYUnllQ3FmejVXZzBXV0tDLXV4VjJE?oc=5"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/kongo-demokratik-cumhuriyetindeki-selde-en-az-115-kisi-hayatini-kaybetti-967832.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teknoloji",
+   "name": "Teknoloji",
+   "color": "#22b8cf",
+   "pulse": [
+    5,
+    9,
+    11,
+    15,
+    8,
+    6,
+    4,
+    2,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    3,
+    2,
+    2,
+    6,
+    10,
+    9,
+    6,
+    13
+   ],
+   "stories": [
+    {
+     "title": "Ekşi Sözlük'te veri ihlali: IP adresleri ve bazı mesajlar sızdırıldı",
+     "orig": "Ekşi Sözlük'te veri sızıntısı: IP adresleri ve özel mesajlar sızdırıldı",
+     "key": "Çalışan oturumunun ele geçirilmesi sonucu kullanıcıların IP adresleri, e-postaları ve şikayet edilmiş özel mesajları sızdırıldı.",
+     "summary": "Ekşi Sözlük, 21 Aralık'ta bir çalışan oturumunun ele geçirilmesiyle gerçekleşen ve yapay zeka destekli olduğu belirtilen bir veri ihlali yaşandığını açıkladı. İhlalden kullanıcıların bir kısmı etkilenirken e-posta, IP adresleri ve şikayet edilen bazı özel mesajlara yetkisiz erişim sağlandı. Platform, kullanıcı parolaları ile ödeme bilgilerinin güvende olduğunu ve hukuki sürecin başlatıldığını bildirdi.",
+     "points": [
+      "Saldırı 21 Aralık saat 04.03'te gerçekleşti, 22 Aralık 00.38'de tespit edilip 00.55'te erişim kesildi.",
+      "Kullanıcı adları, e-postalar, doğum tarihleri, son 12 aya ait giriş IP'leri ve şikayet edilmiş özel mesajlar sızdı.",
+      "Kullanıcı parolaları, silinmiş içerikler ve ödeme/abonelik bilgileri ihlalden etkilenmedi.",
+      "KVKK ve Siber Güvenlik Başkanlığı'na resmi bildirimler yapıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/2024/01/eksi.jpg",
+     "time": "2026-12-25T12:29+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/eksi-sozluk-veri-sizintisi"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/eksi-sozluk-te-veri-sizintisi-ip-adresleri-ve-ozel-mesajlar-sizd--214643"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/teknoloji/galeri-eksi-sozluke-siber-saldiri-ip-adresleri-ve-bazi-ozel-mesajlar-ele-gecirildi-1757178"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html"
+      }
+     ]
+    },
+    {
+     "title": "İkinci el araç satışında 6 ay şartı 4 aya indi, kilometre sınırı kalktı",
+     "orig": "İkinci el araç satışında 6 ay şartı 4 aya indi",
+     "key": "İkinci el araç satışındaki 6 ay bekleme süresi 4 aya indirildi ve 6 bin kilometre şartı tamamen kaldırıldı.",
+     "summary": "Ticaret Bakanlığı'nın Resmi Gazete'de yayımlanan yeni yönetmeliğiyle ikinci el araç ticaretinde bekleme süresi 6 aydan 4 aya düşürüldü. Düzenleme kapsamında 6 bin kilometre şartı tamamen yürürlükten kaldırıldı. Sıfır araç tavsiye fiyatının üzerinde ilan verilmesini engelleyen kural ise 1 Temmuz 2027 tarihine kadar uzatıldı.",
+     "points": [
+      "Düzenleme otomobil, arazi taşıtı ve motosiklet satışlarını kapsıyor.",
+      "6 bin kilometre sınırı aranmaksızın 4 ayın ardından satış yapılabilecek.",
+      "Tavsiye edilen liste fiyatı üzerinde ilan verme yasağı 1 Temmuz 2027'ye kadar uzatıldı.",
+      "Ticaret Bakanlığı bu süreyi 6 aya kadar uzatma yetkisine sahip olacak."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://imgrosetta.webtekno.com/file/704590/704590-640xauto.jpg",
+     "time": "2026-12-25T13:29+03:00",
+     "sources": [
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/ikinci-el-arac-satisinda-6-ay-6-bin-kilometre-kurali-degisti-h231226.html"
+      },
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/ikinci-el-arac-satisinda-6-ay-sarti-4-aya-indi"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/ikinci-el-aracta-6-ay-6-bin-kilometre-sarti-degisti--214634"
+      }
+     ]
+    },
+    {
+     "title": "489 TL değerindeki Sea of Stars, Epic Games Store'da ücretsiz oldu",
+     "orig": "Epic Games'te yıl sonu sürprizi: 9. ücretsiz oyun belli oldu!",
+     "key": "489 TL değerindeki Sea of Stars: Sunset Edition oyunu Epic Games Store'da ücretsiz olarak sunuldu.",
+     "summary": "Epic Games, yıl sonu ücretsiz oyun kampanyası kapsamında normal fiyatı 489 TL olan Sea of Stars: Sunset Edition'ı oyunculara sundu. Kullanıcılar, sıra tabanlı RPG türündeki yapımı 25 Aralık tarihine kadar ücretsiz şekilde kütüphanelerine ekleyebilecek.",
+     "points": [
+      "Ücretsiz sunulan sürüm Sea of Stars: Sunset Edition oldu.",
+      "Oyunun normal satış fiyatı 489 TL olarak belirtildi.",
+      "Kampanya 25 Aralık saat 19.00'a kadar geçerli.",
+      "Yapım, Epic Games'in yılbaşına özel ücretsiz oyun serisinin 9. oyunu oldu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://imgrosetta.webtekno.com/file/704563/704563-640xauto.jpg",
+     "time": "2026-12-25T10:12+03:00",
+     "sources": [
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/epic-games-ucretsiz-oyun-24-25-aralik-h231217.html"
+      },
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/sea-of-stars-epic-games-ucretsiz"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/epic-games-te-yil-sonu-surprizi-iste-9-ucretsiz-oyun--214630"
+      }
+     ]
+    },
+    {
+     "title": "Apple'dan iPhone Duo uyarısı: Ekrana koruyucu film takmayın",
+     "orig": "Apple'dan iPhone Duo uyarısı: Bu hatayı yapmayın!",
+     "key": "Apple, ekran koruyucuların kalınlık ve sertlik nedeniyle katlanabilir ekrana zarar verebileceğini belirterek takılmaması gerektiğini açıkladı.",
+     "summary": "Apple, katlanabilir akıllı telefonu iPhone Duo için yayımladığı bakım kılavuzunda iç ekrana koruyucu film takılmaması gerektiği uyarısında bulundu. Şirket, koruyucu filmlerin ekranın kalınlığını artırarak katlanma esnekliğini bozduğunu ve panele hasar verebileceğini belirtti. Ayrıca menteşeye kum kaçmaması ve cihaz kapatılırken arada sert nesne kalmaması gerektiği vurgulandı.",
+     "points": [
+      "Nano dokulu koruyucu katmanın sökülmemesi veya üzerine ek film takılmaması istendi.",
+      "Türkiye'de iç ekran hasarı onarım bedeli 114.939 TL, kapak katmanı değişimi 2.789 TL olarak listelendi.",
+      "Menteşe temizliğinde kürdan, iğne veya SIM kart aparatlarının kullanılmaması gerektiği belirtildi.",
+      "Cihaz IP68 sertifikasına sahip olsa da kum ve yabancı maddelerin menteşe hareketini zorlayabileceği ifade edildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/26-12/24/iphone-duo-ekran-koruyucu-kapak-2412.jpg",
+     "time": "2026-12-24T14:41+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/iphone-duo-ekran-koruyucu-apple-uyari"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/apple-dan-iphone-duo-uyarisi-bu-hatayi-yapmayin--214597"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/iphone-duo-bakim-kilavuzu-uyarilari-h231172.html"
+      }
+     ]
+    },
+    {
+     "title": "2026'nın en çok satan oyunu GTA 6 oldu",
+     "orig": "2026'nın en çok satan oyunları belli oldu",
+     "key": "2026'da çıkan ve 55,4 milyon adet satan GTA 6, yılın en çok satan oyunu unvanını elde etti.",
+     "summary": "Alinea Analytics verilerine ve satış rakamlarına göre 2026'nın en çok satan oyunu, 55,4 milyonluk satışla yılın son haftalarında çıkış yapan GTA 6 oldu. İki kişilik bir ekip tarafından geliştirilen Meccha Chameleon ise 20 milyondan fazla satarak listenin ikinci sırasına yerleşti.",
+     "points": [
+      "GTA 6, PC ve konsolda toplam 55,4 milyon satış rakamına ulaştı.",
+      "Bağımsız yapım Meccha Chameleon, 20 milyonun üzerinde satışla ikinci sırada yer aldı.",
+      "EA Sports FC 27 yaklaşık 15 milyon, How to Fish ise yaklaşık 12 milyon sattı.",
+      "Pazar genelinde mobil oyunlar yüzde 56'lık pay ile PC ve konsol toplamını geride bıraktı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://shiftdelete.net/static/img/content/26-12/02/gta-6-money.jpeg",
+     "time": "2026-12-25T14:01+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/2026-en-cok-satan-oyunlar"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/2026-en-cok-satan-10-oyunu-h231178.html"
+      }
+     ]
+    },
+    {
+     "title": "BYD, 15 dakikada şarj olan elektrikli kamyonu T5'i tanıttı",
+     "orig": "15 dakikada şarj, 800 bin km garanti: Yeni BYD T5 tanıtıldı",
+     "key": "BYD'nin yeni elektrikli kamyonu T5, 15 dakikada yüzde 10'dan yüzde 97 batarya doluluğuna ulaşıyor.",
+     "summary": "BYD, binek araçlardaki hızlı şarj altyapısını ticari sınıfa taşıdığı elektrikli hafif ticari aracı T5'i Shenzhen'de tanıttı. 1.000 voltluk mimariye ve 343 beygir güce sahip araç, bataryasını 15 dakikada yüzde 10'dan 97 seviyesine çıkarabiliyor. Model ayrıca batarya ve çekiş sistemleri için 10 yıl veya 800 bin kilometrelik garantiyle sunuluyor.",
+     "points": [
+      "Batarya yüzde 10'dan yüzde 70 doluluğa 8 dakikada, yüzde 97'ye ise 15 dakikada çıkıyor.",
+      "Eksi 20 derece soğuk havada yüzde 20'den 97'ye şarj süresi 18 dakika sürüyor.",
+      "Batarya, motor ve elektronik kontrol sistemlerine 10 yıl veya 800 bin kilometre garanti verildi.",
+      "Binek otomobillerin ultra hızlı Flash Charging istasyonlarıyla uyumlu tek soket kullanılıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://imgrosetta.webtekno.com/file/704572/704572-640xauto.jpg",
+     "time": "2026-12-25T13:30+03:00",
+     "sources": [
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/800-bin-km-menzil-sunan-byd-t5-tanitildi-h231220.html"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/byd-den-15-dakikada-yuzde-97-sarj-olan-elektrikli-kamyon--214610"
+      }
+     ]
+    },
+    {
+     "title": "Akkuyu NGS'de fiziksel başlatma başlıyor, ilk elektrik 2027'de",
+     "orig": "Akkuyu'da fiziksel başlatma aşaması başlıyor",
+     "key": "Akkuyu Nükleer Güç Santrali'nin ilk reaktöründe fiziksel başlatma aşamasına geçilecek ve ilk elektrik 2027'de üretilecek.",
+     "summary": "Türkiye'nin ilk nükleer güç santrali olan Akkuyu NGS'nin ilk reaktöründe birkaç gün içinde fiziksel başlatma aşamasına geçiliyor. Reaktöre nükleer yakıt yüklenerek kontrollü zincirleme reaksiyon başlatılacak santralin ilk elektriği 2027'de şebekeye vermesi planlanıyor.",
+     "points": [
+      "İlk reaktörde nükleer yakıt yükleme ve ilk kontrollü zincirleme reaksiyon başlatma süreci başlıyor.",
+      "Santralde ilk elektrik üretiminin 2027 yılında gerçekleştirilmesi hedefleniyor."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/26-12/25/akkuyu-1-unite-fiziksel-baslatma-kapak-2512.jpg",
+     "time": "2026-12-25T07:41+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/akkuyu-fiziksel-baslatma-asamasi-basliyor"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/akkuyu-ngs-de-kritik-asamaya-geciliyor-ilk-elektrik-2027-de--214625"
+      }
+     ]
+    },
+    {
+     "title": "Tesla Cybercab ilk sahibine teslim edildi: Eve sürücüsüz gitti",
+     "orig": "Tesla Cybercab kendi kendini teslim etti: İlk sahibinin evine sürücüsüz gitti",
+     "key": "Pedalsız ve direksiyonsuz Tesla Cybercab, ilk bireysel sahibinin evine otonom sürüşle kendi kendine gitti.",
+     "summary": "Tesla, direksiyon ve pedalları bulunmayan otonom robotaksisi Cybercab'in ilk bireysel teslimatını ABD'nin Teksas eyaletinde gerçekleştirdi. Araç, satın alan kişinin evine sürücüsüz olarak ulaştı. 32 bin 299 dolara satılan aracın çalışabilmesi için aylık 299 dolarlık zorunlu abonelik gerekiyor.",
+     "points": [
+      "Aracın ilk sahibi Austin'de emlakçılık yapan Matt Holm oldu.",
+      "Cybercab vergi ve harçlar dahil 32 bin 299 dolara satın alındı.",
+      "Kullanım için ilk ayı ücretsiz olmak üzere ayda 299 dolar abonelik ücreti şart koşuldu.",
+      "Teslimat, ABD'de güvenlik standartlarına ilişkin federal soruşturma sürerken yapıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/2026-12-23T180655Z_1435354219_RC2WBOAGKFB3_RTRMADP_3_TESLA-AUTONOMY-CYBERCAB-476342.JPG",
+     "time": "2026-12-25T06:31+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/teknoloji/ne-direksiyonu-ne-pedali-var-sahibine-kendi-kendine-gitti-1757138"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/tesla-nin-direksiyonsuz-otomobili-ilk-sahibine-ulasti--214601"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "name": "Ekonomi",
+   "color": "#d9a21b",
+   "pulse": [
+    2,
+    7,
+    5,
+    1,
+    4,
+    2,
+    3,
+    4,
+    4,
+    0,
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    25,
+    19,
+    16,
+    3,
+    7
+   ],
+   "stories": [
+    {
+     "title": "TÜİK 2026 Bitkisel Üretim İstatistiklerini Açıkladı",
+     "orig": "Türkiye'nin bitkisel üretiminde güçlü artış: Meyve üretimi yüzde 62,9 yükseldi",
+     "key": "TÜİK verilerine göre 2026'da tahıl üretimi yüzde 17,1, meyve üretimi yüzde 62,9 artarken, sebze üretimi yüzde 0,3 azaldı.",
+     "summary": "Türkiye İstatistik Kurumu, 2026 yılı bitkisel üretim istatistiklerini kamuoyuyla paylaştı. Üretim miktarı tahıllar ve diğer bitkisel ürünlerde 78,4 milyon tona, meyve grubunda 32 milyon tona yükselirken sebzede hafif düşüş gerçekleşti. Tahıl ürünleri genelinde yüzde 31 artış kaydedilirken buğday ve arpa üretiminde belirgin yükseliş görüldü.",
+     "points": [
+      "Tahıllar ve diğer bitkisel ürünlerin üretimi yüzde 17,1 artışla 78,4 milyon ton oldu.",
+      "Meyveler, içecek ve baharat bitkileri üretimi yüzde 62,9 artarak yaklaşık 32 milyon tona ulaştı.",
+      "Sebze üretimi yüzde 0,3 azalarak 33,2 milyon tona geriledi.",
+      "Buğday üretimi yüzde 37,9 artarak 24,8 milyon ton, arpa üretimi yüzde 66,7 artarak 10 milyon ton oldu.",
+      "Süs bitkileri üretimi bir önceki yıla göre yüzde 4,8 arttı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2380000/ankara-bugday-aa-2381197.jpg",
+     "time": "2026-12-25T11:58+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/bitkisel-uretim-tahillar-ve-diger-bitkisel-urunlerde-artti-967864.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-bu-yil-tahillar-ve-diger-bitkisel-urunlerde-yuzde-17-1-artti/4170633"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/2026-da-bitkisel-uretimde-toparlanma-3798818"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/turkiyenin-bitkisel-uretiminde-guclu-artis-meyve-uretimi-yuzde-629-yukseldi-7729280"
+      }
+     ]
+    },
+    {
+     "title": "EPDK Enerji Piyasalarında 2027'de Uygulanacak İdari Para Cezalarını Belirledi",
+     "orig": "EPDK 2027 yılı ceza tarifesini açıkladı: Cezalar 148 milyon lirayı aştı",
+     "key": "EPDK, enerji piyasalarında 2027 yılından itibaren uygulanacak idari para cezalarını yüzde 27,83 oranında artırdı.",
+     "summary": "Enerji Piyasası Düzenleme Kurumu'nun doğal gaz, petrol, LPG ve elektrik piyasalarında uygulayacağı ceza tebliğleri Resmi Gazete'de yayımlandı. Yeniden değerleme oranı kapsamında güncellenen limitlerle birlikte ihlal türlerine göre uygulanacak cezalar artırıldı. Yeni tarife 1 Ocak 2027 tarihinde yürürlüğe girecek.",
+     "points": [
+      "İdari para cezaları 2026 yılı yeniden değerleme oranı olan yüzde 27,83 oranında artırıldı.",
+      "Petrol ve LPG piyasalarındaki cezalar 3 bin 689 lira ile 148 milyon 573 bin 934 lira arasında değişecek.",
+      "Doğal gaz piyasasında uygulanacak cezalar 11 milyon 604 bin 293 lira ile 23 milyon 208 bin 755 lira aralığında belirlendi.",
+      "Elektrik piyasasındaki ceza limitleri 10 bin 475 lira ila 32 milyon 82 bin 773 lira oldu.",
+      "Yeni ceza tarifesi 1 Ocak 2027'de yürürlüğe girecek."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/a9e776/1200/675/0/0/864/486?u=https://isbh.tmgrup.com.tr/sbh/2026/12/25/epdk-2027-yili-ceza-tarifesini-acikladi-cezalar-148-milyon-lirayi-asti-1798182044233.jpg",
+     "time": "2026-12-25T10:00+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/epdk-2027-yili-ceza-tarifesini-acikladi-cezalar-148-milyon-lirayi-asti-7729271"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/enerji-piyasalarinda-uygulanacak-cezalar-yeniden-belirlendi-967849.html"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/epdk-2027-de-uygulanacak-idari-para-cezalarini-yeniden-belirledi-3798810"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/epdk-enerji-piyasalarinda-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi/4170577"
+      }
+     ]
+    },
+    {
+     "title": "Tüketici Hakem Heyetlerine Başvuru Limiti 237 Bin Liraya Yükseltildi",
+     "orig": "Alışverişte sorun yaşayanları ilgilendiriyor! İtiraz için yeni başvuru limiti açıklandı",
+     "key": "Tüketici hakem heyetlerine 2027 yılında yapılacak başvurulardaki parasal sınır 237 bin liraya çıkarıldı.",
+     "summary": "Ticaret Bakanlığı tarafından hazırlanan tebliğ Resmi Gazete'de yayımlanarak tüketici hakem heyetlerinin görev alanı yeniden belirlendi. Yeniden değerleme oranına göre güncellenen sınırla birlikte 237 bin liranın altındaki uyuşmazlıklarda il ve ilçe tüketici hakem heyetleri yetkili kılındı. Yeni düzenleme 1 Ocak 2027 tarihinde yürürlüğe girecek.",
+     "points": [
+      "Parasal sınır, yüzde 27,83'lük yeniden değerleme oranı esas alınarak 237 bin liraya yükseltildi.",
+      "2027 yılında değeri 237 bin liranın altındaki uyuşmazlıklar hakem heyetlerince incelenecek.",
+      "Hakem heyeti bulunmayan ilçelerde başvurular doğrudan kaymakamlıklara yapılabilecek.",
+      "Yeni başvuru limitleri 1 Ocak 2027 tarihinden itibaren geçerli olacak."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/f2d436/1200/675/0/0/1024/576?u=https://isbh.tmgrup.com.tr/sbh/2026/12/25/alisveriste-sorun-yasayanlari-ilgilendiriyor-itiraz-icin-yeni-basvuru-limiti-aciklandi-1798181399818.png",
+     "time": "2026-12-25T09:51+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/alisveriste-sorun-yasayanlari-ilgilendiriyor-itiraz-icin-yeni-basvuru-limiti-aciklandi-7729261"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi-967841.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi/4170558"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/tuketici-hakem-heyeti-basvuru-siniri-artirildi-3798797"
+      }
+     ]
+    },
+    {
+     "title": "Ticaret Bakanlığı Tüketicinin Korunmasına Yönelik İdari Para Cezalarını Artırdı",
+     "orig": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
+     "key": "Ticaret Bakanlığı, tüketici hakları ihlallerinde uygulanan idari para cezalarını 1 Ocak 2027'den geçerli olmak üzere artırdı.",
+     "summary": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari yaptırımlara ilişkin tebliğ Resmi Gazete'de yayımlandı. Fiyat etiketleri, garanti belgeleri, mesafeli sözleşmeler ve satış sonrası servis hizmetlerindeki kusurlara yönelik para cezaları yeniden değerleme oranında yükseltildi. Düzenleme 1 Ocak 2027 tarihinden itibaren uygulanmaya başlanacak.",
+     "points": [
+      "Fiyat etiketine uyulmaması ve sözleşme ihlallerinde her işlem başına ceza 5 bin 78 lira oldu.",
+      "Tüketicilere aidatsız kredi kartı sunmayan kuruluşlara 127 milyon 1964 lira ceza kesilecek.",
+      "Satış sonrası hizmet yeterlilik belgesi almayan üretici ve ithalatçılara 2 milyon 574 bin 351 lira ceza verilecek.",
+      "Aldatıcı ticari reklam ve haksız uygulamalara yönelik cezalar 126 bin 985 lira ile 51 milyon 25 bin 292 lira arasında değişecek.",
+      "Garanti belgesi ve kullanım kılavuzu teslim etmeyenlere 5 bin 13 lira idari para cezası uygulanacak."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2486000/kirtasiye-urunleri-denetim-aa-2487342.jpg",
+     "time": "2026-12-25T13:45+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-3798887"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi/4170879"
+      }
+     ]
+    },
+    {
+     "title": "İkinci El Araç Satışında 6 Bin Kilometre Şartı Kaldırıldı",
+     "orig": "MASFED'den ikinci el araç ticaretine yönelik düzenlemeye destek",
+     "key": "İkinci el motorlu kara taşıtı ticaretinde 6 bin kilometre şartı tamamen kaldırılırken satış kısıtlaması 4 aya düşürüldü.",
+     "summary": "Ticaret Bakanlığı, Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik'te değişikliğe gitti. Yapılan düzenlemeyle daha önce uygulanan 6 bin kilometre şartı yürürlükten kaldırılırken taşıtların ilk tescilden sonraki satış yasağı süresi 6 aydan 4 aya indirildi. Kısıtlama uygulamalarının geçerlilik süresi ise 1 Temmuz 2027'ye kadar uzatıldı.",
+     "points": [
+      "İkinci el araç satışındaki 6 bin kilometre şartı tamamen kaldırıldı.",
+      "Satış ve pazarlama için tescil tarihinden itibaren gereken bekleme süresi 6 aydan 4 aya indirildi.",
+      "Satış kısıtlaması ve tavsiye edilen fiyatın üzerinde ilan verme yasağı 1 Temmuz 2027'ye kadar uzatıldı.",
+      "Düzenleme motosiklet, otomobil ve arazi taşıtı ticaretini kapsıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2234000/otomotiv-otomobil-shutter-stock-2235358.jpg",
+     "time": "2026-12-25T12:34+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/masfedden-ikinci-el-arac-ticaretine-yonelik-duzenlemeye-destek/4170813"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-967845.html"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/ikinci-el-arac-satisinda-6-ay-sarti-4-aya-indirildi-kilometre-siniri-kaldirildi-3798795"
+      }
+     ]
+    },
+    {
+     "title": "Türkiye ile AB Arasında 2027 Gündemi Gümrük Birliği ve Made in EU Olacak",
+     "orig": "Türkiye-AB ekonomik ilişkilerinde 2027'nin gündemi Gümrük Birliği ve \"Made in Europe\" olacak",
+     "key": "Türkiye-AB ekonomik ilişkilerinde 2027 yılında Gümrük Birliği'nin güncellenmesi ile 'Made in Europe' düzenlemesi ana gündem maddelerini oluşturacak.",
+     "summary": "İktisadi Kalkınma Vakfı ve Ticaret Bakanlığı, Türkiye-AB ticari ilişkilerindeki son gelişmeleri ve yeni yol haritasını değerlendirdi. AB'nin hazırladığı Sanayi Hızlandırıcı Yasası'ndaki 'Made in Europe' şartının Türk üreticilerini dışlamaması için resmi temasların sürdüğü ifade edildi. Ticaret Bakanlığı da otomotiv sektör temsilcileriyle bir araya gelerek 2027 hedeflerini masaya yatırdı.",
+     "points": [
+      "İKV Başkanı Ayhan Zeytinoğlu, Türkiye'nin ihracatında AB'nin payının yaklaşık yüzde 40 olduğunu belirtti.",
+      "AB'nin Sanayi Hızlandırıcı Yasası tasarısı stratejik sektörlerdeki kamu desteklerinde AB'de üretim şartı getiriyor.",
+      "Ticaret Bakanlığı, 24 Aralık'ta OSD, TAYSAD ve OİB temsilcileriyle 2027 yılı yol haritasını görüştü.",
+      "Bakanlık, Türk otomotiv sektörünü haksız rekabetten korumak için tedbirler alacağını ve AB ile temasların süreceğini açıkladı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://geoim.bloomberght.com/l/2026/12/24/ver1798131746/3798779/jpg/1280x720",
+     "time": "2026-12-25T11:12+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-ab-ekonomik-iliskilerinde-2027nin-gundemi-gumruk-birligi-ve-made-in-europe-olacak-/4170693"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/ticaret-bakanligi-ndan-made-in-eu-aciklamasi-yol-haritasi-guncelleniyor-3798779"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligi-made-in-eu-konusunda-ortak-calismalarimizi-surduruyoruz-967796.html"
+      }
+     ]
+    },
+    {
+     "title": "DHMİ 52 ARFF Memuru ve 30 Hava Trafik Kontrolörü Alacak",
+     "orig": "DHMİ, 52 ARFF memuru ve 30 hava trafik kontrolörü alacak",
+     "key": "DHMİ, taşra teşkilatında görevlendirilmek üzere toplam 82 yeni personel istihdam edecek.",
+     "summary": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü, 52 ARFF memuru ile 30 hava trafik kontrolörü almak üzere sınav ilanı yayımladı. Adaylar başvurularını 30 Aralık 2026 ile 6 Ocak 2027 tarihleri arasında e-Devlet Kariyer Kapısı üzerinden yapabilecek. Alımlar yazılı, uygulamalı, bilgisayar destekli ve sözlü sınav aşamaları sonucunda tamamlanacak.",
+     "points": [
+      "Taşra teşkilatına 52 ARFF memuru ile 11'i asistan ve 19'u stajyer olmak üzere 30 hava trafik kontrolörü alınacak.",
+      "Başvurular 30 Aralık 2026 - 6 Ocak 2027 tarihleri arasında Kariyer Kapısı üzerinden kabul edilecek.",
+      "Şahsen veya posta yoluyla yapılan başvurular değerlendirmeye alınmayacak.",
+      "Hava trafik kontrolörlüğü için bilgisayar destekli ve sesli iletişimi içeren sözlü sınav yapılacak.",
+      "Sınav sonuçları kurumun resmi internet sitesi www.dhmi.gov.tr üzerinden duyurulacak."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/dd3780/1200/675/0/0/1280/720?u=https://isbh.tmgrup.com.tr/sbh/2026/12/25/dhmi-82-personel-alacak-arff-memuru-ve-hava-trafik-kontroloru-alimi-1798182850178.jpg",
+     "time": "2026-12-25T10:14+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/dhmi-82-personel-alacak-arff-memuru-ve-hava-trafik-kontroloru-alimi-7729289"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak-967847.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/dhmi-genel-mudurlugu-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak/4170582"
+      }
+     ]
+    },
+    {
+     "title": "BDDK Kredi Kartlarında Kullanılmayan Limitlerin Azaltılması Kuralını Kaldırdı",
+     "orig": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
+     "key": "BDDK, mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına yönelik önceki kararını yürürlükten kaldırdı.",
+     "summary": "Bankacılık Düzenleme ve Denetleme Kurumu, kredi kartı limit düzenlemelerinde değişikliğe gittiğini açıkladı. 1 Nisan 2027'de devreye girecek Basel III standartlarına uyum kapsamında, kullanılmayan limitlerin azaltılması hükmü kaldırıldı. Bankalara belgelenebilir gelir tespiti ve teyidi altyapısını hazırlamaları için 1 Temmuz 2027'ye kadar ek süre tanındı.",
+     "points": [
+      "Mevcut kredi kartlarının kullanılmayan limitlerinin düşürülmesini öngören düzenleme iptal edildi.",
+      "1 Nisan 2027'de yürürlüğe girecek Basel III standartlarıyla kullanılmayan limitlere yüzde 10 kredi dönüşüm oranı uygulanacak.",
+      "Gelir teyidi altyapısının kurulması amacıyla bankalara 1 Temmuz 2027 tarihine kadar süre tanındı.",
+      "Bu süreçte 400 bin liraya kadar olan limitlerde tahsis ve artış talepleri mevcut uygulamalarla sürdürülecek."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1478000/kredir-karti-depophotos-1479822.jpg",
+     "time": "2026-12-24T22:12+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/bddk-kredi-kartlarinin-kullanilmayan-limitlerinin-azaltilmasina-iliskin-hukumleri-yururlukten-kaldirdi/4170374"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "futbol",
+   "name": "Futbol",
+   "color": "#3cae7a",
+   "pulse": [
+    1,
+    1,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    2,
+    6,
+    8,
+    1,
+    2
+   ],
+   "stories": [
+    {
+     "title": "Beşiktaş'ta ligin ilk yarısında en çok süre alan isim Alexander Nübel oldu",
+     "orig": "Beşiktaş'ta sezonun ilk yarısında en çok süre alan futbolcu Alexander Nübel",
+     "key": "Süper Lig'in ilk 16 haftasında 16 maçın tamamında 90 dakika oynayan kaleci Alexander Nübel, 1440 dakika ile Beşiktaş'ın en çok süre alan futbolcusu oldu.",
+     "summary": "Süper Lig'de 2026-2027 sezonunun 16 haftalık ilk bölümünü 35 puanla tamamlayan Beşiktaş'ta teknik direktör Vincenzo Italiano 24 farklı isme şans verdi. Tüm maçlarda 90 dakika sahada kalan yeni transfer Alexander Nübel, takımın en istikrarlı oyuncusu olarak zirvede yer aldı. Nübel'i 1353 dakika ile Salih Özcan ve 1234 dakika ile Amir Murillo takip etti.",
+     "points": [
+      "Alexander Nübel 16 maçta 1440 dakika süre aldı ve 5 maçta kalesini gole kapattı.",
+      "Salih Özcan 16 maçta 1353 dakika, Amir Murillo 15 maçta 1234 dakika oynadı.",
+      "Takımın en tecrübeli ismi 32 yaşındaki Leandro Trossard, en genci ise 20 yaşındaki Yasin Özcan oldu.",
+      "Beşiktaş'ta ilk yarıda forma giyen 24 oyuncunun yaş ortalaması 26,03 olurken, 14 yabancı futbolcu görev yaptı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2e4de1640bbb504c8102b9.jpg",
+     "time": "2026-12-25T14:05+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/besiktasta-sezonun-ilk-yarisinda-en-cok-sure-alan-futbolcu-alexander-nubel-43426747"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/besiktasta-sezonun-ilk-bolumunde-en-cok-sure-alan-futbolcu-alexander-nubel/4170708"
+      }
+     ]
+    },
+    {
+     "title": "Galatasaray'da ilk 16 haftanın en istikrarlı ismi Uğurcan Çakır oldu",
+     "orig": "Galatasaray'ın en istikrarlı ismi Uğurcan Çakır!",
+     "key": "Trendyol Süper Lig'in 16 haftalık ilk bölümünde 1350 dakika sahada kalan kaleci Uğurcan Çakır, Galatasaray'ın en istikrarlı oyuncusu oldu.",
+     "summary": "Süper Lig'de devre arasına lider giren Galatasaray'da teknik direktör Okan Buruk ilk 16 haftada 24 farklı futbolcuya şans verdi. Karşılaşmaların 15'ine ilk 11'de çıkan Uğurcan Çakır, aldığı 1350 dakikalık süreyle takımının en çok oynayan ismi konumuna geldi. Uğurcan'ı savunma oyuncusu Davinson Sanchez ve kanat oyuncusu Yunus Akgün izledi.",
+     "points": [
+      "Uğurcan Çakır 15 maçta 1350 dakika forma giydi.",
+      "Davinson Sanchez 1220 dakika (14 maç), Yunus Akgün ise 1191 dakika (16 maç) süre aldı.",
+      "Yeni transferler arasında 14 maçta 914 dakika sahada kalan Rus orta saha Aleksey Batrakov en istikrarlı isim oldu.",
+      "Takımın en tecrübeli oyuncusu 36 yaşındaki İlkay Gündoğan, en genci ise 19 yaşındaki Renato Nhaga oldu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/6b00d6/1200/675/0/0/800/450?u=https://isbh.tmgrup.com.tr/sbh/2026/12/25/galatasarayin-en-istikrarli-ismi-ugurcan-cakir-1798186583864.jpeg",
+     "time": "2026-12-25T11:16+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/25/galatasarayin-en-istikrarli-ismi-ugurcan-cakir"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/galatasarayda-super-ligin-ilk-16-haftasinda-en-istikrarli-isim-ugurcan-cakir-oldu/4170663"
+      }
+     ]
+    },
+    {
+     "title": "Süper Lig'in ilk 16 haftasında 42 futbolcu maç kaçırmadı",
+     "orig": "Süper Lig'de 42 futbolcu maç kaçırmadı!",
+     "key": "Trendyol Süper Lig'in ilk 16 haftalık bölümünde 18 takımdan 42 futbolcu tüm maçlarda forma giyerken, bu isimlerin 25'i bütün müsabakalara ilk 11'de başladı.",
+     "summary": "Süper Lig'de 2026-2027 sezonunun ilk 16 haftasında 449 futbolcu süre alırken, 42 isim 16 maçın tamamında sahaya çıktı. Bu futbolculardan 14'ü tüm karşılaşmalarda 90'ar dakika (toplam 1440 dakika) forma giyerek tam süre aldı. Göztepe ve Erzurumspor FK beşer oyuncuyla tüm maçlarda oynayan futbolcu sayısında zirveyi paylaştı.",
+     "points": [
+      "Toplam 449 futbolcunun forma giydiği ligde 42 oyuncu 16 maçın tamamında süre aldı.",
+      "Göztepe ve Erzurumspor FK 5'er, Amed Sportif Faaliyetler 4 oyuncuyla bu alanda başı çekti.",
+      "Arca Çorum FK ve Gaziantep FK'den hiçbir futbolcu 16 maçın tamamında görev yapamadı.",
+      "Alexander Nübel, Andre Onana ve Taha Altıkardeş'in de aralarında bulunduğu 14 futbolcu 1440 dakikanın tamamında sahada kaldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/7376af/1200/675/0/40/2048/1192?u=https://isbh.tmgrup.com.tr/sbh/2026/12/25/super-ligde-42-futbolcu-mac-kacirmadi-1798186473705.jpg",
+     "time": "2026-12-25T11:14+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/25/super-ligde-42-futbolcu-mac-kacirmadi"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/super-ligin-ilk-bolumunde-42-futbolcu-16-macin-tamaminda-forma-giydi/4170667"
+      }
+     ]
+    },
+    {
+     "title": "İstanbul Başakşehir ligin ilk yarısında topladığı puanların çoğunu evinde aldı",
+     "orig": "İstanbul Başakşehir, Süper Lig'in ilk bölümünde iç saha performansıyla öne çıktı",
+     "key": "Süper Lig'in ilk bölümünü 25 puanla 8. sırada bitiren İstanbul Başakşehir, bu puanların 18'ini iç sahada kazandı.",
+     "summary": "Trendyol Süper Lig'de ilk 16 haftayı 7 galibiyet, 4 beraberlik ve 5 yenilgiyle tamamlayan İstanbul Başakşehir, son 4 sezonun en iyi 16 haftalık performansını sergiledi. Turuncu-lacivertliler topladığı 25 puanın 18'ini evinde elde ederken, attığı 31 golle de lig tarihindeki en golcü başlangıcını yineledi. Forvet Eldor Shomurodov hem süre hem de 9 gollük katkısıyla takımın en öne çıkan ismi oldu.",
+     "points": [
+      "Başakşehir iç sahada çıktığı 9 maçta 5 galibiyet, 3 beraberlik ve 1 yenilgi alarak 18 puan topladı.",
+      "Deplasmandaki 7 maçta ise 2 galibiyet, 1 beraberlik ve 4 mağlubiyetle sadece 7 puan hanesine yazdırdı.",
+      "Eldor Shomurodov, Olivier Kemen ve Andreas Skov Olsen 16 maçın tamamına ilk 11'de başladı.",
+      "Eldor Shomurodov 1370 dakika süre alıp 9 gol kaydederek takımın en istikrarlı ve en skorer futbolcusu oldu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/f7881f/1200/675/0/0/800/450?u=https://isbh.tmgrup.com.tr/sbh/2026/12/25/istanbul-basaksehir-evinde-guclu-1798186389051.jpg",
+     "time": "2026-12-25T11:14+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/25/istanbul-basaksehir-evinde-guclu"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/istanbul-basaksehir-super-ligin-ilk-bolumunde-ic-saha-performansiyla-one-cikti/4170685"
+      }
+     ]
+    },
+    {
+     "title": "Bursasporlu Kelechi Iheanacho 22 golle 1. Lig tarihine geçti",
+     "orig": "1. Lig'in ilk devresine Bursasporlu Iheanacho damga vurdu",
+     "key": "Bursasporlu Kelechi Iheanacho, 1. Lig'in ilk devresinde kaydettiği 22 golle ligin tek grupta oynandığı dönemde ilk yarıların en golcü futbolcusu oldu.",
+     "summary": "Trendyol 1. Lig'de Bursaspor forması giyen Nijeryalı forvet Kelechi Iheanacho, 19 maçın 17'sinde ağları sarsarak 22 gole ulaştı. Iheanacho, 2002-2003 sezonunda ilk devrede 18 gol atan Yunus Altun'un rekorunu kırarak lig tarihine geçti. Takımının attığı 41 golün yarıdan fazlasına imza atan futbolcu, gol krallığı yarışında zirveye oturdu.",
+     "points": [
+      "Iheanacho, 16. haftadaki Vanspor FK maçında attığı golle Yunus Altun'un 18 gollük rekorunu geride bıraktı.",
+      "Nijeryalı oyuncu ilk devrede oynanan 19 maçın 17'sinde gol buldu; 3 golünü penaltıdan attı.",
+      "Ligin ilk devresinde oynanan 190 maçta toplam 536 gol kaydedildi (maç başına 2,82 gol).",
+      "İlk devrenin en skorer takımı 44 golle Kayserispor olurken, Bursaspor 14 golle en az gol yiyen ekip unvanını aldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/f01934/1200/675/0/0/800/449?u=https://isbh.tmgrup.com.tr/sbh/2026/12/25/1-ligin-ilk-devresine-bursasporlu-iheanacho-damga-vurdu-1798186171022.jpg",
+     "time": "2026-12-25T11:11+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/25/1-ligin-ilk-devresine-bursasporlu-iheanacho-damga-vurdu"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/1-ligin-ilk-devresine-bursasporlu-iheanacho-damga-vurdu/4170680"
+      }
+     ]
+    },
+    {
+     "title": "Beşiktaş kupada Eskişehirspor'u 5-0 yenerek son 16 turuna yükseldi",
+     "orig": "Güntekin Onay'dan Beşiktaş'ın Eskişehir galibiyeti sonrası övgü! 'Kalite 3'e katlandı! 'Ben buradayım' dedi'",
+     "key": "Ziraat Türkiye Kupası 5. turunda Eskişehirspor'u 5-0 mağlup eden Beşiktaş, adını son 16 turuna yazdırdı.",
+     "summary": "Ziraat Türkiye Kupası 5. Eleme Turu'nda 3. Lig temsilcisi Eskişehirspor'u konuk eden Beşiktaş, mücadeleden 5-0'lık net bir galibiyetle ayrıldı. Karşılaşmaya sonradan giren Milot Rashica hat-trick yaparak galibiyette başrolü oynadı. Bu sonuçla siyah-beyazlılar iç sahadaki yenilmezlik serisini sürdürerek son 16 turuna adını yazdırdı.",
+     "points": [
+      "Beşiktaş'ın gollerini 25. dakikada Kartal Kayra Yılmaz, 44. dakikada Hyeon-gyu Oh ve 72, 88 ile 89. dakikalarda Milot Rashica attı.",
+      "Karşılaşmada iki asist yapan Taylan Bulut performansıyla öne çıktı.",
+      "İkinci yarıda oyuna giren Milot Rashica, Beşiktaş kariyerindeki ilk hat-trick'ine imza attı.",
+      "Beşiktaş bu sezon Tüpraş Park'ta çıktığı 15 resmi maçta yenilgi yüzü görmedi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2df8a9640bbb504c810111.jpg",
+     "time": "2026-12-25T07:52+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/guntekin-onaydan-besiktasin-eskisehir-galibiyeti-sonrasi-ovgu-kalite-3e-katlandi-ben-buradayim-dedi-43426202"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404"
+      }
+     ]
+    },
+    {
+     "title": "Galatasaray'da sakatlıkları bulunan Osimhen ve Leao özel programla çalıştı",
+     "orig": "Galatasaray'da Osimhen ve Leao, özel programları doğrultusunda çalıştı",
+     "key": "Galatasaray, sakatlıkları süren futbolcuları Victor Osimhen ve Rafael Leao'nun takımdan ayrı özel programlar dahilinde çalıştığını açıkladı.",
+     "summary": "Galatasaray Kulübü, tedavileri devam eden forvet oyuncuları Victor Osimhen ve Rafael Leao'nun antrenman durumlarına ilişkin bilgilendirmede bulundu. Osimhen çalışmalarını İstanbul'daki tesislerde fizyoterapistler eşliğinde sürdürürken, izinli olan Leao'nun ülkesi Portekiz'de çalıştığı bildirildi. İki oyuncunun da dönüş süreçlerinin planlanan takvimde ilerlediği kaydedildi.",
+     "points": [
+      "Victor Osimhen, Kemerburgaz Metin Oktay Tesisleri'nde salonda ve sahada fizyoterapistler eşliğinde çalıştı.",
+      "Noel tatili nedeniyle izinli olan Rafael Leao, kendisi için hazırlanan programı Portekiz'de uyguladı.",
+      "Her iki oyuncunun da tedavi ve sahaya dönüş süreçlerinin planlandığı şekilde devam ettiği açıklandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2d6dea9a08a601f67d6184.jpg",
+     "time": "2026-12-24T22:15+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/galatasarayda-osimhen-ve-leao-ozel-programlari-dogrultusunda-calisti/4170396"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-osimhen-ve-leao-aciklamasi-43426059"
+      }
+     ]
+    },
+    {
+     "title": "Fenerbahçe Kulübü Türk futbolunda köklü reform çağrısında bulundu",
+     "orig": "Fenerbahçe Kulübü, Türk futbolunda köklü reform yapılması çağrısında bulundu",
+     "key": "Fenerbahçe Kulübü, Türk futbolundaki yönetim krizleri ve yapısal sorunlara dikkat çekerek TFF, Tahkim ve MHK yapısını kapsayan köklü bir sistem değişikliği önerdi.",
+     "summary": "Fenerbahçe Kulübü, Türk futbolunda son dönemde yaşanan krizler, soruşturmalar ve hakem hataları nedeniyle kapsamlı bir reform çağrısı yaptı. Kulüp tarafından yayımlanan açıklamada sorunlar dört başlıkta toplanarak TFF Genel Kurulu, Yönetim Kurulu, Tahkim Kurulu ve MHK için somut çözüm yolları sunuldu. Açıklamada, köklü bir sistem değişikliğinin artık zorunluluk haline geldiği vurgulandı.",
+     "points": [
+      "Yaklaşık 320 kişilik TFF Genel Kurulunda profesyonel lig yöneticilerinin yüzde 80'lik paya sahip olduğu, amatör ve kadın kulüplerinin temsil adaletsizliği yaşadığı belirtildi.",
+      "Tahkim Kurulu üyelerinin TFF Genel Kurulunda seçilmesi ve mali-idari bağımsızlığının güvence altına alınması istendi.",
+      "MHK'nin 7 kişiden oluşması, üyelerinin Genel Kurulda seçilmesi, 2 üyenin ise YÖK ve TBB tarafından önerilmesi teklif edildi.",
+      "AİHM ve Anayasa Mahkemesi kararlarına atıfta bulunularak mevzuat düzenlemelerinin yapılmasında gecikildiği kaydedildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2ce3d89a08a601f67d5ceb.jpg",
+     "time": "2026-12-24T14:02+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/fenerbahce-kulubu-turk-futbolunda-koklu-reform-yapilmasi-cagrisinda-bulundu/4169865"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-turk-futboluna-cagri-koklu-sistem-degisikligi-zorunludur-43425252"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siyaset",
+   "name": "Siyaset",
+   "color": "#5b8def",
+   "pulse": [
+    1,
+    2,
+    0,
+    1,
+    1,
+    2,
+    4,
+    2,
+    3,
+    0,
+    3,
+    0,
+    1,
+    6,
+    0,
+    0,
+    8,
+    1,
+    0,
+    4,
+    8,
+    8,
+    8,
+    7
+   ],
+   "stories": [
+    {
+     "title": "Milli Muharip Uçak KAAN-1 ilk uçuşunu başarıyla tamamladı",
+     "orig": "Milli Savunma Bakanlığı'ndan KAAN paylaşımı",
+     "key": "Millî Muharip Uçak KAAN'ın seri üretime esas ilk prototipi KAAN-1, Mürted Hava Meydan Komutanlığında ilk uçuşunu başarıyla gerçekleştirdi.",
+     "summary": "Cumhurbaşkanlığı Savunma Sanayii Başkanlığı koordinasyonunda TUSAŞ tarafından geliştirilen KAAN-1, ilk uçuşunu başarıyla tamamladı. Cumhurbaşkanı Erdoğan ve Milli Savunma Bakanlığı projede emeği geçenleri tebrik ederek bunun tarihi bir dönüm noktası olduğunu belirtti.",
+     "points": [
+      "KAAN-1, seri üretime esas teşkil eden ilk prototip olarak geliştirildi.",
+      "Uçuş Mürted Hava Meydan Komutanlığında gerçekleştirildi.",
+      "Proje, TUSAŞ tarafından Hava Kuvvetleri Komutanlığının tecrübe ve katkılarıyla yürütüldü.",
+      "Cumhurbaşkanlığı Savunma Sanayii Başkanlığı (SSB) ilk uçuşa ilişkin yeni görüntüleri paylaştı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/ssb-kaan-2513119.jpg",
+     "time": "2026-12-25T11:28+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/ssb-kaan-1in-yeni-goruntulerini-paylasti-967858.html"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2026/12/25/kaanin-ilk-ucusuna-iliskin-yeni-goruntuler-gok-vatanda-yeni-bir-gurur"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-kaanin-seri-uretime-esas-ilk-prototipinin-ucusuna-iliskin-paylasim-43426155"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselecek-1757112"
+      }
+     ]
+    },
+    {
+     "title": "Şeyh Hamdullah hattıyla hazırlanan tarihi eserin tıpkıbasımı Erdoğan'a sunuldu",
+     "orig": "Bakan Ersoy’dan Cumhurbaşkanı Erdoğan’a asırlık ilim ve sanat mirası",
+     "key": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Şeyh Hamdullah'ın hattıyla hazırlanan Meşâriku'l-Envâri'n-Nebeviyye eserinin tıpkıbasımını Cumhurbaşkanı Erdoğan'a takdim etti.",
+     "summary": "Kültür ve Turizm Bakanlığı ile Okçular Vakfı iş birliğinde, İslam dünyasının temel başvuru kaynaklarından olan tarihi eserin tıpkıbasımı hazırlandı. Sultan II. Bayezid'in kütüphanesi için kaleme alınan ve Cumhurbaşkanı Erdoğan'ın takdim yazısıyla yayımlanan eser, Cumhurbaşkanına sunuldu.",
+     "points": [
+      "Eser, 13. yüzyıl âlimlerinden Radıyyüddin es-Sâgânî'ye ait Meşâriku'l-Envâri'n-Nebeviyye adlı hadis kaynağıdır.",
+      "Nüsha, Osmanlı hat sanatının kurucusu Şeyh Hamdullah tarafından Sultan II. Bayezid'in kütüphanesi için yazılmıştır.",
+      "Çalışma Türkiye Yazma Eserler Kurumu Başkanlığı ile Okçular Vakfı iş birliğinde ve Hattat Mehmed Özçay danışmanlığında gerçekleştirilmiştir.",
+      "Orijinal nüsha Süleymaniye Yazma Eser Kütüphanesi'nin Ayasofya Koleksiyonu'nda 898 numarada kayıtlıdır."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/erdogan-tipkibasim-2513152.jpg",
+     "time": "2026-12-25T12:13+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/seyh-hamdullahin-hattiyla-hazirlanan-eserin-tipkibasimi-erdogana-takdim-edildi-967865.html"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2026/12/25/500-yillik-sanat-mirasi-yeniden-hayat-buldu-bakan-ersoy-baskan-erdogana-takdim-etti"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-cumhurbaskani-erdogana-asirlik-ilim-ve-sanat-mirasi-43426333"
+      }
+     ]
+    },
+    {
+     "title": "Adalet Bakanı Akın Gürlek'ten Ekrem İmamoğlu'nun diplomasına tepki",
+     "orig": "Belçikalı üst düzey diplomat, İmamoğlu’nun diplomasına ilişkin konuştu: ‘Biz bu sürecin içinde yokuz’",
+     "key": "Adalet Bakanı Akın Gürlek, Ekrem İmamoğlu'nun Brüksel Özgür Üniversitesi'nden aldığı ikinci diplomayı eleştirerek belgenin hangi gerekçeyle verildiğini sorguladı.",
+     "summary": "Denizli'de açıklamalarda bulunan Adalet Bakanı Akın Gürlek, İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun Belçika'dan aldığı diplomayı eleştirdi ve muhalefeti hedef aldı. Öte yandan Belçikalı üst düzey bir diplomat, Belçika hükümetinin sürece dahil olmadığını, kararın üniversiteye ait olduğunu belirtti.",
+     "points": [
+      "Ekrem İmamoğlu'nun ilk diploması 2025 yılında iptal edilmiş, Brüksel Özgür Üniversitesi'nden Temmuz 2026'da yeni bir diploma aldığı ortaya çıkmıştı.",
+      "Adalet Bakanlığı konuya ilişkin Belçikalı adli makamlar üzerinden üniversiteye 19 soru gönderdi.",
+      "Belçikalı diplomat, federal hükümetin sürece dahil olmadığını ve sorumluluğun üniversiteye ait olduğunu açıkladı.",
+      "Bakan Gürlek, diplomanın evrensel kriterlere uymadığını ifade etti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2e2c58052c311acfb60d88.jpg",
+     "time": "2026-12-25T11:10+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/bakan-gurlekten-imamogluna-zor-soru-belcika-universitesi-bu-diplomayi-sana-neyin-karsiliginda-verdi-43426428"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/imamoglu-nun-ikinci-diplomasina-yeni-aciklama-adalet-bakani-gurlek-imamoglu-nu-hedef-aldi-2567978"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/bakan-gurlekten-ekrem-imamoglunun-belcikadan-aldigi-diplomayla-ilgili-aciklama-1757169"
+      }
+     ]
+    },
+    {
+     "title": "Bilal Erdoğan Moskova'da Putin ile görüştü ve Etnospor için anlaşıldı",
+     "orig": "Bilal Erdoğan Moskova'da Putin'le görüştü",
+     "key": "Dünya Etnospor Birliği Başkanı Bilal Erdoğan, Moskova ziyareti kapsamında Rusya Devlet Başkanı Vladimir Putin ile bir araya geldi.",
+     "summary": "Moskova'da temaslarda bulunan Dünya Etnospor Birliği Başkanı Bilal Erdoğan, Rusya Devlet Başkanı Vladimir Putin ile görüşme gerçekleştirdi. Ziyarette, 2027 Etnospor Kültür Festivali'nin Rusya'da düzenlenmesine yönelik iyi niyet anlaşması imzalandı.",
+     "points": [
+      "Bilal Erdoğan, Rusya Başbakan Yardımcısı Dmitriy Çernişenko ve Spor Bakanı Mihail Degtyarev ile görüştü.",
+      "2027 Etnospor Kültür Festivali'nin Rusya'da yapılması için iyi niyet anlaşması imzalandı.",
+      "Anlaşmaya Dünya Etnospor Birliği, World Friendship Games Komitesi ve Rusya Ulusal ve Olimpik Olmayan Spor Dalları Komitesi katıldı.",
+      "Putin ile yapılan baş başa görüşmenin içeriğine dair resmi bir açıklama yapılmadı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/bilal-erdogan-putin-iha-2513155.jpg",
+     "time": "2026-12-25T12:53+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-putin-ile-gorustu-967872.html"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/bilal-erdogan-moskova-da-putin-le-gorustu-2567949"
+      }
+     ]
+    },
+    {
+     "title": "Bakan Şimşek'ten enflasyon açıklaması: Fiyatlama davranışında bozulma var",
+     "orig": "Bakan Mehmet Şimşek de ekonomiden şikâyetçi! 'Fiyatlama davranışında ciddi bozulmayla karşı karşıyayız'",
+     "key": "Hazine ve Maliye Bakanı Mehmet Şimşek, enflasyondaki düşüşün arzulanan hızda gerçekleşmemesinde fiyatlama davranışlarındaki bozulmaların etkili olduğunu söyledi.",
+     "summary": "CNN Türk'te soruları yanıtlayan Hazine ve Maliye Bakanı Mehmet Şimşek, hayat pahalılığının en önemli gündem maddesi olduğunu belirtti. Enflasyonun yüzde 30 seviyesine gerilediğini ifade eden Şimşek, savaşlar ve fiyatlama davranışındaki yüksek kâr marjları gibi faktörlerin süreci yavaşlattığını kaydetti.",
+     "points": [
+      "Tüketici enflasyonu geçmişteki yüzde 64-65 ve yüzde 76'lık zirvelerden yüzde 30 civarına düştü.",
+      "Bakan Şimşek, ürün satanların geniş kâr marjlarıyla hareket ettiği ciddi bir fiyatlama davranışı bozulması bulunduğunu belirtti.",
+      "Yakın tarihteki savaş şoklarının (ABD-İran-İsrail ve Rusya-Ukrayna) enflasyona etkisinin 7 puan civarında olduğu ifade edildi.",
+      "Kira ve eğitim gibi hizmet enflasyonunda kanuni sınırlamaların kalkmasıyla artışlar yaşandığı vurgulandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/d03ea17b-c9b6-4631-8e3c-a2cfae2b40ae.jpg",
+     "time": "2026-12-25T11:09+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/bakan-mehmet-simsek-de-ekonomiden-sikayetci-fiyatlamada-davranisinda-ciddi-bozulmayla-karsi-karsiyayiz-2567980"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/son-dakika-hazine-ve-maliye-bakani-simsekten-cnn-turkte-onemli-aciklamalar-43425966"
+      }
+     ]
+    },
+    {
+     "title": "İçişleri Bakanlığı ve Meteoroloji'den kuvvetli yağış ve fırtına uyarısı",
+     "orig": "Kuvvetli yağış ve fırtına geliyor: Günlerce sürecek! Antalya ve İzmir dahil 12 il için sarı kodlu alarm, AKOM'dan İstanbul uyarısı!",
+     "key": "Meteoroloji ve İçişleri Bakanlığı, aralarında İzmir, Antalya ve Muğla'nın da bulunduğu 12 il için kuvvetli yağış ve fırtına uyarısında bulundu.",
+     "summary": "Yurdun batısında kuvvetli sağanak, Karadeniz bölgesinde ise fırtına bekleniyor. İçişleri Bakanlığı ve valilikler sel, su baskını, heyelan ve çatı uçması gibi olumsuzluklara karşı vatandaşları tedbirli olmaya çağırdı.",
+     "points": [
+      "İzmir, Aydın ve Antalya çevrelerinde yağışların kuvvetli, Muğla'da ise kuvvetli ve yer yer çok kuvvetli olması bekleniyor.",
+      "Batı Karadeniz'in doğusu ile Orta ve Doğu Karadeniz'de rüzgarın fırtına şeklinde (50-80 km/saat) esmesi öngörülüyor.",
+      "Kastamonu'nun kuzeyi, Sinop, Tokat, Ordu, Giresun ve Trabzon çevreleri fırtına uyarısı yapılan iller arasında yer alıyor.",
+      "Hava sıcaklıklarının mevsim normallerinin 5-8 derece üzerinde seyretmeye devam edeceği tahmin ediliyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/2619e821-e704-43a3-8215-4c3f547eb379.png",
+     "time": "2026-12-25T10:45+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/icisleri-bakanligi-ndan-pes-pese-uyarilar-kuvvetli-yagis-ve-firtina-bekleniyor-2567973"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/kuvvetli-yagis-ve-firtina-geliyor-gunlerce-surecek-antalya-ve-izmir-dahil-12-il-icin-sari-kodlu-alarm-akomdan-istanbul-uyarisi-43426197"
+      }
+     ]
+    },
+    {
+     "title": "Resmi Gazete'de yayımlandı: 152 mülki idare amirinin ataması yapıldı",
+     "orig": "Mülki idare amirleri ataması yapıldı",
+     "key": "Cumhurbaşkanı Erdoğan'ın imzasıyla yayımlanan 2026 Yılı Ara Kararnamesi ile 152 mülki idare amirinin görev yeri değiştirildi.",
+     "summary": "İçişleri Bakanı Mustafa Çiftçi, Resmi Gazete'de yayımlanan 2026 Yılı Ara Kararnamesi ile 152 mülki idare amirinin atandığını duyurdu. Kararname kapsamında 96 kaymakam adayı kura çektikleri ilçelere atanırken, AFAD Başkan Yardımcılığına Bayram İzzet Taşçı getirildi.",
+     "points": [
+      "Kararname ile 111. Dönem 96 kaymakam adayı ve 36 geçici görevli amir yeni yerlerine atandı, 20 mülki idare amirinin yeri değiştirildi.",
+      "AFAD Başkan Yardımcısı Hamza Taşdelen görevinden alınarak yerine Bayram İzzet Taşçı getirildi.",
+      "Hakan Burak Uz, Turgay Ünsal ve Turan Yılmaz İller İdaresi Genel Müdür Yardımcılığına atandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2004000/erdogan-imza-aa-2005882.jpg",
+     "time": "2026-12-25T02:11+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/mulki-idare-amirleri-atamasi-yapildi-967816.html"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftci-duyurdu-152-mulki-idare-amirini-kapsayan-kararname-resmi-gazetede-43426119"
+      }
+     ]
+    },
+    {
+     "title": "Van Muradiye depremlerinin ardından iyileştirme çalışmaları sürüyor",
+     "orig": "Bakan Kurum: Van'da 41 bağımsız bölümün yıkıldığını tespit ettik",
+     "key": "Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından bölgeye 230 yaşam konteyneri sevk edildi ve 40 milyon TL kaynak aktarıldı.",
+     "summary": "Van'da yaşanan depremlerin ardından bakanlıklar sahada hasar tespit ve iyileştirme çalışmalarını sürdürüyor. Toplam 813 bağımsız bölümün ağır hasarlı olduğu tespit edilirken, afetzedeler için çadır, konteyner ve sıcak yemek dağıtımı yapılıyor.",
+     "points": [
+      "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, 283'ü konut olmak üzere 813 bağımsız bölümün ağır hasarlı, 41 bağımsız bölümün yıkık olduğunu açıkladı.",
+      "Bölgede 1.723 personel ve 623 araç görev yapıyor.",
+      "Van Valiliği'ne AFAD ve Aile ve Sosyal Hizmetler Bakanlığı tarafından toplam 40 milyon TL acil yardım kaynağı aktarıldı.",
+      "Sevk edilen 230 yaşam konteynerinden 118'inin kurulumu tamamlandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/muradiye-aa-2512942.jpg",
+     "time": "2026-12-24T22:24+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-vanin-muradiye-ilcesine-230-yasam-konteyneri-sevk-edildi-967806.html"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-duyurdu-vanda-1-723-personel-ve-623-arac-sahada-40-milyon-tl-kaynak-aktarildi-43426051"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim",
+   "name": "Bilim",
+   "color": "#9b6bdc",
+   "pulse": [
+    1,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    3,
+    1,
+    3
+   ],
+   "stories": [
+    {
+     "title": "TÜBİTAK BİLGE Yapay Zeka Modelleri İçin Ulusal Yarışmalar Düzenleyecek",
+     "orig": "BİLGE'den yeni yapay zeka modelleri doğacak",
+     "key": "TÜBİTAK, BİLGE yapay zeka modelleri temelinde yeni türevler ve uygulamalar geliştirilmesi amacıyla gelecek yıl iki ulusal yarışma düzenleyecek.",
+     "summary": "TÜBİTAK, yerli büyük dil modeli ailesi BİLGE'yi ekosistemin kullanımına açarak özgün model geliştirme ve yenilikçi uygulamaları teşvik etmek üzere iki ayrı yarışma düzenliyor. 'Modelini geliştir, uygulamanı oluştur' sloganıyla duyurulan yarışmalara başvuruların 2027'nin ilk aylarında eş zamanlı açılması öngörülüyor.",
+     "points": [
+      "BİLGE-9B ile Model Geliştirme Yarışması'nda 9 milyar parametreli temel model kullanılarak Türkçe dil yetkinliği ve akıl yürütme kabiliyetleri geliştirilecek.",
+      "BİLGE Embedding ile Uygulama Geliştirme Yarışması'nda ise 1 milyar parametreli model ile anlamsal arama ve bilgiye erişim uygulamaları hedef alınacak.",
+      "Yarışmalara öğrenciler, araştırmacılar, girişimler ve şirketler bireysel veya takım halinde ücretsiz katılabilecek.",
+      "Her iki yarışmada ayrı ayrı birincilik, ikincilik ve üçüncülük ödülleri verilecek.",
+      "Kesin takvim ve şartname duyuruları www.bilge.gov.tr adresinden paylaşılacak."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-yapay-zekasi-bilge-2509859.jpg",
+     "time": "2026-12-25T11:18+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/bilim-teknoloji/bilgeden-yeni-yapay-zeka-modelleri-dogacak-967855.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-gelistiricileri-gelecek-yil-bilge-ile-iki-kulvarda-yarisacak/4170704"
+      }
+     ]
+    },
+    {
+     "title": "Kırşehirdeki Büyükteflek Roma Hamamında Alışılmadık Alçı Taşı Blokları Saptandı",
+     "orig": "Kırşehir'deki Büyükteflek Roma Hamamı'nda Alışılmadık Alçı Taşı Blokları Saptandı!",
+     "key": "Kırşehir'in Çiçekdağı ilçesindeki Büyükteflek Roma Hamamı'nın duvarlarında suya duyarlı alçı taşı bloklarına rastlandı.",
+     "summary": "MS 2. yüzyıla tarihlenen ve klasik Roma hamam mimarisi özelliklerini taşıyan Büyükteflek Roma Hamamı'nda yapılan incelemelerde, yapı taşı olarak alışılmadık şekilde alçı taşı blokları saptandı. Suya duyarlı bu malzemenin bölgedeki jeolojik birimlerle ilişkili olduğu düşünülürken, yapının ilerleyen dönemde kilise ve gömü alanı olarak kullanıldığı da belirlendi.",
+     "points": [
+      "Yapıda soyunma, soğukluk, ılıklık, sıcaklık bölümleri ile yerden ısıtma sistemi (hypocaust) bulunuyor.",
+      "Alçı taşı bloklarının kazı sonrasında 2012'den 2025'e kadar geçen sürede yüzey bozulması, çatlama ve malzeme kaybı gösterdiği gözlemlendi.",
+      "Yapının bir bölümünün Geç Antik Çağ'da kilise ve gömü alanına dönüştürüldüğü tespit edildi.",
+      "Gömüler üzerinde yapılan analizde en az 17 bireyin kalıntısına ulaşıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/70d3e33d-c5b6-470e-8adc-a5bca283e3c4.jpeg",
+     "time": "2026-12-25T13:57+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/kirsehirdeki-buyukteflek-roma-hamaminda-alisilmadik-alci-tasi-bloklari-saptandi-24498"
+      }
+     ]
+    },
+    {
+     "title": "İstanbul Boğazında 250 Binin Üzerinde Yarasa Geçişi Kaydedildi",
+     "orig": "İstanbul Boğazı'nda 259.654 Yarasa Geçişi Kaydedildi: Göç Koridoru Hipotezi!",
+     "key": "İTÜ ekibinin Avrupa yakasındaki dört noktada gerçekleştirdiği izlemede 12 yarasa türüne ait 259.654 geçiş kaydedildi.",
+     "summary": "İstanbul Teknik Üniversitesi araştırmacılarının Nisan-Kasım 2022 döneminde yürüttüğü pasif akustik izleme çalışmasında yüz binlerce yarasa geçişi tespit edildi. Bulgular sonbaharda göçmen türlerin etkinliğinin arttığını gösterse de Boğaz'ın kesin bir göç koridoru olduğu fikri henüz doğrulanması gereken bir hipotez olarak değerlendiriliyor.",
+     "points": [
+      "İzlemeler Sarıyer Ormanı, Atatürk Kent Ormanı, İTÜ Ayazağa Yerleşkesi ve Yıldız Parkı'nda gerçekleştirildi.",
+      "Kayıtlarda en sık rastlanan tür 212.012 geçişle yerleşik cüce yarasa oldu.",
+      "Küresel ölçekte Hassas kategorisindeki Nyctalus lasiopterus türü 11 gecede 22 kez tespit edildi.",
+      "Nathusius cüce yarasası grubundaki geçişlerin %84 ila %93'ü 14 Ağustos'tan sonra kaydedildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/6c7af687-d382-42b6-a813-e6596b162fc9.jpeg",
+     "time": "2026-12-25T13:57+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/istanbul-bogazinda-259654-yarasa-gecisi-kaydedildi-goc-koridoru-hipotezi-24497"
+      }
+     ]
+    },
+    {
+     "title": "Yapay Zeka Şirketlerinin Kitapları İmha Etmesi Endişelere Yol Açıyor",
+     "orig": "Yapay zeka şirketlerinin kitapları dijitalleştirip imha etmesi bilginin tekelleşmesi endişesini artırıyor",
+     "key": "Yapay zeka şirketlerinin modellerini eğitmek için milyonlarca kitabı dijitalleştirip ardından fiziksel kopyalarını imha etmesi tepki çekiyor.",
+     "summary": "Yapay zeka şirketleri daha nitelikli veri elde etmek amacıyla basılı kitaplar ve akademik kaynaklara yönelirken, 'tahribatlı tarama' yöntemiyle taranan fiziksel kitapların imha edilmesi telif hakları ve bilginin tekelleşmesi tartışmalarını artırıyor. Mahkeme belgeleri ve nakliye kayıtları, Anthropic ve Meta gibi dev şirketlerin bu amaçla milyonlarca kitabı hedefleyen projeler yürüttüğünü ortaya koydu.",
+     "points": [
+      "Anthropic'in 'Project Panama' projesi kapsamında milyonlarca basılı kitabı taramak için on milyonlarca dolar harcadığı belirtildi.",
+      "Şirketin Asya'dan temin ettiği 850 tonu aşkın (yaklaşık 2,1 milyon nüsha) kitabın dijitalleştirildikten sonra imha edildiği kaydedildi.",
+      "Meta'nın da 'Project Vellum' projesi kapsamında 20 milyona kadar basılı kitabı eğitim için planladığı aktarıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_1cddb73699b358a2bd62bada35839846.jpg",
+     "time": "2026-12-25T13:32+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-sirketlerinin-kitaplari-dijitallestirip-imha-etmesi-bilginin-tekellesmesi-endisesini-artiriyor/4170883"
+      }
+     ]
+    },
+    {
+     "title": "Türkiye'nin Bölgesel Kalkınma Projeleri ve İşlevsel Bölgeleri Nelerdir",
+     "orig": "Türkiye'nin Bölgesel Kalkınma Projeleri Nelerdir? GAP, DAP, DOKAP ve KOP Neleri Kapsar?",
+     "key": "Türkiye'deki bölgesel kalkınma projeleri, az gelişmiş alanlarda altyapı yatırımları ve sektör önceliklerini birleştiren planlama girişimleridir.",
+     "summary": "Bölgesel kalkınma politikaları ve projeleri, bölgeler arası gelişmişlik farklarını azaltmayı, üretim verimliliğini artırmayı ve istihdama katkı sağlamayı amaçlar. GAP, DAP, DOKAP ve KOP gibi büyük projeler bu kapsamda yürütülürken, coğrafi alanlar şekilsel ve işlevsel bölge kavramlarıyla ele alınmaktadır.",
+     "points": [
+      "Sanayi ve Teknoloji Bakanlığına bağlı kalkınma ajansları ülke genelinde, bölge kalkınma idareleri ise görece geri kalmış bölgelerde faaliyet göstermektedir.",
+      "Güneydoğu Anadolu Projesi (GAP) dokuz ili kapsamaktadır.",
+      "OECD bu projeleri altyapı iyileştirmesine ağırlık veren çok sektörlü girişimler olarak tanımlamaktadır."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/75135d26-44be-4de8-8df9-a25677c58ff3.jpeg",
+     "time": "2026-12-25T13:00+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/turkiyenin-bolgesel-kalkinma-projeleri-nelerdir-gap-dap-dokap-ve-kop-neleri-kapsar-24423"
+      }
+     ]
+    },
+    {
+     "title": "2026 Yılı Yapay Zeka Yarışı Rekor Yatırımlar ve Güvenlik Odaklı Geçti",
+     "orig": "Yapay zeka yarışı 2026'da rekor yatırımlar ve güvenlik kaygılarıyla şekillendi",
+     "key": "2026 yılı yapay zeka alanında yeni nesil model tanıtımları, rekor altyapı yatırımları ve siber güvenlik tartışmalarıyla şekillendi.",
+     "summary": "Teknoloji dünyasında 2026'da OpenAI, Google ve Anthropic gibi şirketler yeni amiral gemisi modellerini tanıtırken, bu modellerin yazılım açıkları bulma kapasiteleri ön plana çıktı. Çin cephesinde DeepSeek V4 önizlemeye açılırken, ABD ile Çin arasındaki rekabet çip ihracatı ve güvenlik düzenlemeleri etrafında sürdü.",
+     "points": [
+      "OpenAI, 3 Eylül'de yeni amiral gemisi modeli GPT-6 Astra'yı tanıttı.",
+      "Google, Gemini 3.1 Pro, Gemini 3.5 Flash ve eylül sonundaki Gemini 4 Argon modellerini duyurdu.",
+      "ChatGPT'nin haftalık aktif kullanıcı sayısı şubatta 900 milyona ulaştı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_3fba5175e4dc7205e59889ed7a36ccc6.jpg",
+     "time": "2026-12-25T11:12+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-yarisi-2026da-rekor-yatirimlar-ve-guvenlik-kaygilariyla-sekillendi/4170698"
+      }
+     ]
+    },
+    {
+     "title": "SSB Milli Muharip Uçak KAAN-1'in İlk Uçuşuna Ait Yeni Görüntüleri Paylaştı",
+     "orig": "SSB, KAAN-1'in ilk uçuşunun yeni görüntülerini paylaştı",
+     "key": "Cumhurbaşkanlığı Savunma Sanayii Başkanlığı, ser üretime esas prototip KAAN-1'in ilk uçuşunun yeni görüntülerini yayımladı.",
+     "summary": "Cumhurbaşkanlığı Savunma Sanayii Başkanlığı koordinasyonunda ve TUSAŞ ana yükleniciliğinde yürütülen Milli Muharip Uçak KAAN Projesi kapsamında geliştirilen KAAN-1 prototipinin uçuşuna dair yeni görseller kamuoyuyla paylaşıldı.",
+     "points": [
+      "KAAN-1, Milli Muharip Uçak Projesi'nin seri üretime esas prototipi olarak ilk uçuşunu başarıyla gerçekleştirmişti.",
+      "Projede TUSAŞ ana yüklenici olarak görev alıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_ed526d2ca906d1c4e77caa2fb6013a51.jpg",
+     "time": "2026-12-25T10:57+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/ssb-kaan-1in-ilk-ucusunun-yeni-goruntulerini-paylasti/4170656"
+      }
+     ]
+    },
+    {
+     "title": "Yutulan Sakızın Midede 7 Yıl Kaldığı İddiası Gerçek Dışı",
+     "orig": "Sakız Yutmak Zararlı mı? Midede Gerçekten 7 Yıl Kalır mı?",
+     "key": "Yutulan sakız midede 7 yıl kalmaz; sindirilemeyen sakız mayası sindirim kanalından geçerek dışkıyla atılır.",
+     "summary": "Bilimsel kaynaklar ve uzman görüşleri, yutulan sakızın midede yıllarca kaldığı yönündeki yaygın halk söylencesinin gerçeği yansıtmadığını belirtmektedir. Sakız mayası sindirilemese de, vücut tarafından emilebilen bileşenler dışında kalan kısım normal sindirim hareketleriyle dışarı atılır.",
+     "points": [
+      "Sakız mayası doğal çikle ile bütil kauçuk ve poliizobütilen gibi sentetik polimerler içerir.",
+      "Gastroenterolog Nancy McGreal, sakızın mide duvarına yapışmadığını ve besinlerle aynı yolu izlediğini belirtmektedir.",
+      "Çocuk gastroenteroloğu David Milov, klinik gözlem ve endoskopilerde sakızın en fazla bir haftalık izlerine rastlandığını aktarmaktadır."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/43f3f447-7353-4073-a118-06f1c95c067d.jpeg",
+     "time": "2026-12-25T10:00+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/sakiz-yutmak-zararli-mi-midede-gercekten-7-yil-kalir-mi-24529"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
