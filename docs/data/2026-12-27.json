@@ -1,0 +1,1731 @@
+{
+ "date": "2026-12-27",
+ "generated": "2026-12-27T14:55+03:00",
+ "diag": {
+  "ai": "ok",
+  "notes": [],
+  "texts": "44/52",
+  "google": "0/19"
+ },
+ "topics": [
+  {
+   "id": "trabzonspor",
+   "name": "Trabzonspor",
+   "color": "#c4284f",
+   "pulse": [
+    2,
+    2,
+    2,
+    5,
+    4,
+    8,
+    5,
+    4,
+    4,
+    2,
+    4,
+    1,
+    0,
+    0,
+    5,
+    8,
+    4,
+    7,
+    9,
+    7,
+    7,
+    11,
+    14,
+    5
+   ],
+   "stories": [
+    {
+     "title": "Galatasaray'ın Paul Onuachu ile ilgilendiği iddiaları yalanlandı",
+     "orig": "TRANSFER HABERİ: Al Shabab'dan Paul Onuachu açıklaması!",
+     "key": "Galatasaray'ın Trabzonsporlu Paul Onuachu'yu transfer etmek istediği yönündeki iddialar gerçeği yansıtmıyor.",
+     "summary": "Galatasaray'ın forvet arayışları kapsamında Trabzonsporlu Paul Onuachu ile ilgilendiği öne sürülmüştü. Ancak A Spor yorumcusu Kaya Temel, Galatasaray'ın böyle bir gündemi olmadığını açıkladı. Ayrıca Onuachu'nun Al Shabab'a transfer olacağı iddiaları da kulüp sözcüsü tarafından yalanlandı.",
+     "points": [
+      "Paul Onuachu'nun Trabzonspor ile 2028'e kadar sözleşmesi bulunuyor.",
+      "Onuachu bu sezon 21 maçta 5 gol ve 1 asist kaydetti.",
+      "Oyuncunun güncel piyasa değeri 5 milyon Euro.",
+      "Galatasaray, Victor Osimhen'in sakatlığı nedeniyle forvet arayışlarını sürdürüyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iaaspr.tmgrup.com.tr/60fd2f/0/0/0/0/1500/999?u=https://iaspr.tmgrup.com.tr/2026/12/27/paul-onuachu-galatasaraya-mi-gidiyor-transferde-gunun-bombasi-1798366404918.jpeg",
+     "time": "2026-12-27T13:48+03:00",
+     "sources": [
+      {
+       "name": "Karadeniz Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRGFkUnJsMjJGUWRjLVN1ZDdOMWxKQThXeWlUNGlrRVEzdlI3V1FfX3lIVDJmN1k5TDVYc3dSbjl5RUNlNkZzRWMxaU5XOUxDa3JMaHZXLUZSWi1ZN0lOWGpLT1Q3ZEZDajVWM2w3ZG1acTRxQ04wdmxXRXBvMGtFUDBTemExYWN4SlhCWXNvSkRrbkRZbVZBNEkyNnVFdmU0eDI5d3AyZWpDYTBjNEtQUXAzY3lCalNIODZVQ294WHpFUQ?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/galatasaray/2026/12/27/paul-onuachu-galatasaraya-mi-gidiyor-transferde-gunun-bombasi"
+      },
+      {
+       "name": "Demokrat32.com",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHVDM2NzSERuZ204a04ycFlqME1IR0hyS1dUM1hmMjdfYWpEODRkZ2J1NWdJMWZRajFXZ3Y1TzQtLVhwaEZZWWFhMEsxdEFmVTQ4dDBJYkR0Wk1IU3BkYUI0YUxfWWRwSjBjMU9UaFRQRUdaczQ1ajBxY0pkYWlBNzg0RFhLd2VqYjktT1RUWHlfSlE5Qm1jVlM0N2tTcWt2Q3ZiSkM2TjQ1WklBWDgyMkNYVzN2Z0VPRWtmSHFaWFJqU1NkWEZJMy1B?oc=5"
+      },
+      {
+       "name": "Fotospor",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWJJcVB4dFFPanhTSm9GaWE0akRHVDItdWFDUDkyS2R0dDM1bFd6MzlhWU9qUjVxUWVVZE9LUDFER0RqTkhVQVl6UjZzeGZkOHB1TEkzMjNKRkc2dG1oWlotdVZDWWtRelZ4RGtNQ013TjF4NXJ1NjMtaTJMczdDQnBhVkhaZC04WG1zTjJB?oc=5"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM05rNlZqSTRHOHhvOGFiQUI1U3M2amVPakJCbENCc1c4NEFXLTFEQ0tZRHN6Zjc1SjZkQ1dXLXZrN0c1SzZSa3BoRVhPcURPOGRBazQ3Q0dKRkxHYVJ6T21oNjBhOFctbV9DcXg4RVBuU3N1NkFxeEMxUmc0QmVuQXhWejA4cEpUX3NyUThMQnQyMkxF?oc=5"
+      },
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVC1oUjFvVzRwTHBaZGROR1h2cTVxSjBTUGRWclFjRUw1X0JEUGlXM1BRaDZwZU1yZ2N0ekJ5bksxdTJDM2tQWndzMFEyOWp1UlYteFRFODBUVDc2QjJqQ3lMTkdIZ2M0UXFIRFk5Zkc4SUxwN3Y2aXZKbEVCd1dwaW9BYU4zTC04ZUdWVWdOYkw0UjFlZ0pNZlBBQ3I4QnJNRWFwSTExUjJOQ0pRb0xDeHozRjV5YVFzYXc?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM0JQaDIyUzdkUVBITHJ5OHdEdUozbElwVGZhcG5hampjTzlib2hSTlVwOGFLOEpGcjBjOWh6NnVpUDMzRkotWTkzOXQ1SWh6bV9vQVdZR0hSWjZBODdlSXVkZC1BLUlhYlFmcDlHNDJhU1NiSlRtTFJnRlQ1NE5YbENiZFUzem92cTc0Qw?oc=5"
+      },
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVEs1ODI5ZVJFVEc5UUlCanRIMWVUVlBBTW1ubjhkWndlWGxRcHh4UmE0XzREMFE1aWpxTG4wdzEwOVVlTkRVYmk2c2hkMmx5NEs0NUQwa09FU2JXQ0xMOEF0cUFXOXpqeWVDbDVfcVcxYm0yRFJPVFpWNG1DSHpGallCVHB4RkZydzBLQUxFN1JpaFVJdkxiZ1YxNmlYV0FNeGxOU0U2R2VMN1pM?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/super-lig-i-sallayacak-gelisme-galatasaray-trabzonspor-un-yildizini-istiyor-p393913"
+      },
+      {
+       "name": "NTVSpor",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNenF4VHRLaHhrdWJGWk5SWGhDZHFlYXgxaVVkS0N1Vlpaelc4VzdGLUtTeDVlSUo5MkV3bjlIOFNFVEdXRXRVQnkwSTdZLW1lMEZaTnJiRkhHSkFWLUZOeXhzSUpOZ0JXb2M4TGpTRzFsSzYxaFNEWjlLUjYwNGY3R2JoaTJTa01PX1NHRkdkWTRJVmM5WEtLOVl4Y3d2UzFRZmZ1amhyV3dSNGlEN1NqTmtKRWFIR21JVERla1MzYU55WjjSAcgBQVVfeXFMTjNnQi1ZSXFIdFpjZjNQbXA4LXN0M3FqSVc4QWwtWVJvc0E2VjlSS2prb2NkUThNYlc2UDRVOVJGc0lFcWxEUFRqeXdtNlpYWU5RTVRiYnNUdnRucXlCakk3X18zWTFsVjJRMGo1dEVja2dUdTNwdnM0c1FaSzh2RFRheE05MlVWcHF5UTJvd1JiZEhQOEJfVlBmdncycjgybllvS3k4WFp1MUFaTFkyQ3RxV1FteTRBa0FrYTZ5MjR3TFVjbTROWk0?oc=5"
+      },
+      {
+       "name": "Milli Gazete",
+       "url": "https://www.milligazete.com.tr/trabzonspordan-ayrilabilir-paul-onuachu-icin-galatasaray-iddiasi"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor'un Richarlison transferi dünya basınında geniş yer buldu",
+     "orig": "Trabzonspor dünya basınının gündeminde: Richarlison ve Salah buluşması manşetlerde",
+     "key": "Trabzonspor, Tottenham'dan Richarlison'u kadrosuna katarak dünya çapında ses getiren bir transfere imza attı.",
+     "summary": "Trabzonspor, ara transfer döneminde Richarlison'u renklerine bağlayarak kadrosundaki yıldız isimlere bir yenisini ekledi. Dünya basını, bu transferi özellikle Muhammed Salah ve Fabinho ile aynı takımda buluşması üzerinden değerlendirdi.",
+     "points": [
+      "Richarlison 29 yaşında ve forvet pozisyonunda oynuyor.",
+      "Transfer, İngiltere, Brezilya, İspanya ve Portekiz basınında manşetlere taşındı.",
+      "Trabzonspor kadrosunda Salah, Fabinho ve Onana gibi isimler de bulunuyor.",
+      "Danilo transferi için görüşmelerin sürdüğü ancak oyuncunun Türkiye'ye gelmeye sıcak bakmadığı iddia ediliyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.bing.com/th?id=ONUT.-mw248w9cI5XQeMz13T2Ow&pid=News",
+     "time": "2026-12-27T11:44+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdEU0WlVQUTduY3pkem55MXRVRXIzZEtJeS1RZmtRV09PM0YwQVA0eU5PSlJNTFFSTElpTHpXbGFyZVM4OXRUUm1ub0VTQjM1d3dHcy0tVWQ4VlhfSWdSWm15cGVkandnZWdydm9ZTGNuaXM3NklGRkZueVUyTjNiZ01WOTFPY1YxN3JFR1FVQXpLV2VOR3FEMWZWSG9hS1pmUHhaaVVTRG1TMjU1TU5v0gGvAUFVX3lxTFB0RTRaVVBRN25jemR6bnkxdFVFcjNkS0l5LVFma1FXT08zRjBBUDR5Tk9KUk1MUVJMSWlMeldsYXJlUzg5dFRSbW5vRVNCMzV3d0dzLS1VZDhWWF9JZ1JabXlwZWRqd2dlZ3J2b1lMY25pczc2SUZGRm55VTJOM2JnTVY5MU9jVjE3ckVHUVVBektXZU5HcUQxZlZIb2FLWmZQeFppVVNEbVMyNTVNTm8?oc=5"
+      },
+      {
+       "name": "Rizedeyiz",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb3FDM1YwTUpoQ2hXNk1scGhBWWt1Sk5kdWYySlJTM19uM3EzdjZ6WUZhZnE2N1JJNUF3czNobzhYemRyUkZHTmZZd19FOU50dUljaUMxQWxhZ3I0VjhUb1NEc28yYzdlYlVPd0NOa3YxLTY5UVNwd0pqMmJhNVV0WXNTVmhMYjg3VXRB?oc=5"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkdueUpxdlFmS3BaOWZwNUpGQlhES1lkeXJEZ2FNVmFPSXVRN2wyWVExX1UtX0dxZ0RpZDNacHNUT0dEOWdEM204SzFybXR6ZUJqTHJvSnNzQnhUVWV5Qlg2b21tSE52MVhHNEpKeWlsZkJEeHZ1NzVjdkJzQmY0d2FKaXpjQS1hcUtjbHhoeWNWZ3IzWUJGSmdWVExKWUY5OVF3Q1l3aUF2em1VUnRxUTdJV1BMZUF0aFdIUVVicXZxcFZS?oc=5"
+      },
+      {
+       "name": "Güneydoğu Ekspres",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSlAxZkttd2JJUU9KekU5Q3l2MURNVEdUNFZqdlNJWXc3Y2NrREg5MkJkT3RGa2Q4T2g1blJ3Unp0MkZUODZ2cjJXaF9rNE81Q0JWRE9UY29GSTVTcTN2WGhvLUlqMl94UnhBVkNnLTVwWjRibnRvS0pfM3JuQTNma2gyaHpaSGxtT3BPSjh0UnVKRHdqRXpETGhobHlnbnRmT25tbktQWXVIaE9TdEtPRHY5aFdBMFgyRHdVNXNOZERHWjRsVXFhdFRkTjdkOHY4cWZrYg?oc=5"
+      },
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3dTYmF0ZWZVSXF0bjY3U2NxR0kxQ3I4M1gzS2FNREVhclZJSDNQemNQd1BuNk93SFR6V3pFQnpOTHVMYkFRbmo2NDRCUFNnbzdMcTJaMUlCNklncXhQWjlyb3NJVDBQQ19MLXZuZlcwMXJNN1k5NmQ1SUgzdDd2QWZyTm0zODJxWXhXZ0pxSE5PVjBXcGFFOWZaWnNqelFiZl9hODRKaHg3ZFpJT2JDMHRn?oc=5"
+      },
+      {
+       "name": "T24 on MSN",
+       "url": "https://www.msn.com/tr-tr/spor/other/trabzonspora-danilo-transferinde-brezilyadan-kötü-haber/ar-AA2koOKc"
+      },
+      {
+       "name": "beinsports.com.tr",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbXRmcmFDeDRpYUtlVElpUDNsYUdkS2JfRUlMbUZjd1ROMFdtaE5ldEQ3V0x0Vk5rNnRKVEJTZDcwbnAxdWNQeXJsd0FOTTRzNFNHWGVFa3JRS0pqNUFPVGFNQU9kcWRZeWRaOGhmdnIySmVRU05odGs1cFNrWmJpWV9xRU9LelB2VDV5X0hnMlVCd0tUMWfSAZ4BQVVfeXFMT1ZvNmx2eVBaYlZ4dmZaaWpLNWFJdDBNdF85eEpUbWVGU1lMUnNZbGZCYjlQMHhLUW9SNEcyV0RrVkF5NzBnRkl1UlNsdXpGSl9fUFpBalV0eWNhZHFSaUVJb2J0RGN2ZGRvTnhvOEFlUmhadC1UUzlpejljVGZUX3puVW0zR0dDckpXZzQwOWd2dE1JcUdrVnktU1RkZVE?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/26/trabzonspor-dunya-basininin-gundeminde-richarlison-ve-salah-bulusmasi-mansetlerde"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor'un Scott McTominay transferi bonservis engeline takıldı",
+     "orig": "Trabzonspor'dan Scott McTominay hamlesi! İşte Napoli'nin bonservis talebi",
+     "key": "Trabzonspor, Napoli forması giyen Scott McTominay ile ilgilenmesine rağmen yüksek bonservis bedeli nedeniyle transferi beklemeye aldı.",
+     "summary": "Orta sahasını güçlendirmek isteyen Trabzonspor, Napoli'nin İskoç oyuncusu Scott McTominay'i gündemine aldı. Ancak Napoli'nin talep ettiği 30 milyon Euro'luk bonservis bedeli transferin önündeki en büyük engel oldu.",
+     "points": [
+      "Scott McTominay 1,93 boyunda ve merkez orta saha oyuncusu.",
+      "Oyuncunun Napoli ile 2028 yılına kadar sözleşmesi bulunuyor.",
+      "McTominay bu sezon 19 maçta 8 gol kaydetti.",
+      "Galatasaray'ın da oyuncuyu takip ettiği belirtiliyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iaaspr.tmgrup.com.tr/6addfd/0/0/0/0/1500/1001?u=https://iaspr.tmgrup.com.tr/2026/12/26/trabzonspordan-scott-mctominay-hamlesi-iste-napolinin-bonservis-talebi-1798317445158.jpeg",
+     "time": "2026-12-27T13:42+03:00",
+     "sources": [
+      {
+       "name": "Sporx.com",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVXRBdDM2aGlmRkJjOF9EVk0xT1o5bVBRRnRUdk5WeE9UYXJxS3FvNk9rWC16NUEwczFXUFp3QjRxQVZtaGVTeFlqVDJfMFI2WUNhdWV4VzNZREI4SWs4QmowLWpuU0Q0WC0zVmIxNWF6a0hYVkpXOHBVX2ZGTjd2ZGl3c9IBhgFBVV95cUxNajA1SXdIc0FGdkhKeEtNaXJQOWRVSk1zRzJtbWs3cEp4Wm4wTmJ4SFE3enpJQW9kU1dNUzBUWTdpWldNcU1pYnYzNnVtMHdRLXNlMElNZUJiY3RsMDNwNVhuMkxMSDBmb29Lclk1RW1qd2xrYXZ0cGRfRTRpdGhxelFlWTBHdw?oc=5"
+      },
+      {
+       "name": "Karadeniz Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVlQtOFJ5dFAxR3M5SFQtbzc4d2xOaXpDOFZNNWg1Ni1pY2NocElMeUh6R0g5N0dvQjQxaU9EWG1Yd0c4d1lBYkpQQi1xU2NNX1hLVF9pemk1NUxTYmNmdjRRTGE1cnk0X0lISlFRUk0zMHZlV0ZrZ2h6RThwYTEzRXpBSjdQVDFaaVRhNkZJWUFTQi15MVNJWEVUYTNNbXYtcTJnbkJmcFVEYXFIOERRaGFRWnNUV0k?oc=5"
+      },
+      {
+       "name": "Fotomaç",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sQnN4b0pScjN0Sk1tQTNPQUJYLVFCU21PUENlTkF3dG9XcnMyZ2NhV29vcUtyLUhXOHN6NHNMbVJLMjZBZWVNX3JOWHpVSmVjb0VRUkhWZG9SNWZ1QVUzbHdKZXZEaGZGN1RpLXhkX2ViaWpqOXk3RNIBfkFVX3lxTE8teVdQeG1IVVd6Rkl5S1JVV21RSnk1dmoxUmowWktHYTdGNzNMckYyNFFoRjhEODdnTW83SXB0Si1YMC05b25rUFMzSkx1cWtXcXNabmZjazFFUjMtaHpHOVctT2ZGcjUwVF9JSEhPS2RxTF93MVZVQXBBcW5NZw?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXRhTEJfMzRGTUtmVnRSV0VaWjBnU21tSXN0WmpXSDJSQ1liaWVhRU0zYzZwVy1QTld0dG9ZWS1VTlk0NGtpQmtYeS1yVGtvOFkxNXZKSzVIUW02OXVRM2JhUHFPY3hick9uTExEdFBLend4eWxlTHU2LTk5elpZWnplRGhPMVdkWG4xVFFIUW85Y1hSWTJiQk1uaklGRDBDSHZqaXNlVVlhbWtPbGRDbUo5SjM0Tk5nRHfSAb8BQVVfeXFMUFp5LVYyOU5uU2MxVy1XdjVHOHdESE1EcGpVMkw0eTNYSUc5T3E3bkRxamYxdlpYYVR4NFIyYnNnVExhd052NTVhWTBfa19aVGdTbE4zd25GWVc0bkNpdFhubUp0NV9DX2FRcE16QWJMSnRyNE5yeTZrSU9lR3R6dnlQMDR6eXl5ZnRUZzV5bENSSHNIZDFUOWYtSVRIcjJVdmRBSHI0aHpLamFoWTZoa05BZlFHbUwyZXF5YXp1SUE?oc=5"
+      },
+      {
+       "name": "Türkiye Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMXlnX1UwZGl5X19VNlFSSUNWem8yN0dLRFdHTDVFbE10eFM5aGxDTGxHOHZlcG50T21KRVdIbTd4QnhrZFR2c3M4NVM2bG5mZ2lPc1QtV2dOU0ZST0s4WTk2X05TVFhyN2ZIaWgzMmVSODBUa2JGUlY5OC1OYmI2U01ULVpoZm1kUlFnT3FLVDJ6b2NORDBpOVhlc1RaSXVkUktYSW5LUmViZG84b3VrS2I0azNBRGRIa0pFSW0zYVZLSWs3aHBIMFZkdw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonsporlu Aral Şimşir dünyaevine girdi",
+     "orig": "Trabzonspor'un yıldızı Aral Şimşir sessiz sedasız evlendi: Danimarka'daki düğününden dikkat çeken görüntüler",
+     "key": "Trabzonspor'un genç oyuncusu Aral Şimşir, Danimarka'da düzenlenen törenle evlendi.",
+     "summary": "Trabzonspor'un genç yıldızı Aral Şimşir, hayatını birleştirerek dünyaevine girdi. Düğün töreni Danimarka'da gerçekleştirildi.",
+     "points": [
+      "Düğün töreni Danimarka'da yapıldı.",
+      "Aral Şimşir, Trabzonspor'un genç oyuncuları arasında yer alıyor."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "",
+     "time": "2026-12-27T14:46+03:00",
+     "sources": [
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWXIxYjdGMEZ1MTJPbHR2SndQc255VWpMWVlJOTBIcG9sc1h3b05aWk1CQUdoWjVpa1pBVjZLcFVYdzNNNDFFZ3hoeFlNSTJmZWczc0taQjdZUXk4M0NIdEo4eklPRHFOY3dkbVpKTElqckZ6QmVQQlhhMGtZcTQ4dDFVRUlPMGpSbU8tckgtRzFHdDhyd1hmRDZzeFpzRTlteHlqaHBKSXQ3NDhoU2k2TE4zSENDVm1LZnVCN2hnc0ZQS25HRVU5cg?oc=5"
+      },
+      {
+       "name": "Karadeniz Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON3hsYUpuRXA5VmxIUTBJU1pTYmZZSnE5M2VYaGdDMkxzZm1rUjRta1ZVQUFTV2NCZWEwU3NLZjFidTJqX1htZ2NrTFFsR1ZheUhpUG1EZFozWEU1a3hZcFN5bTFXLWUzSXFjdDZVYlh4MEw5M3YzblRLc3p4SGpqaGZyOHd2NjRoV0tPNmNfcm9ZYUxtMGRpaE1aYjhWZVNGVDhmbUVNQkk?oc=5"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ma2FFZFNXdTN4MTh3Rzl1OWQyNWNWSll0Q1dXajVTY0JvOE5CVDdwek1EQVl2MkliSWQ1emlaSGZ6VXlDR08yaG9XMkFNd3QwTk82S1Zubk9mMmVWTjhOZkFjUEhlcDNYZm9wTzFHcmtjYk42?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOVh0clpuOG5QNlJtNHhNeV90V3N6LVZ6Z25ud2lGQWxQNHdBNXZ5bDJGTWxLR0xUc21oc3oteXNKeGdiellRLWc4NjI4UmpLMGFjdTVsUl9fWFhyRnIzb2xZY2laTkg1MzYtdlVnb0FvSUNRM0lzV2t1SnVEUzZYSF9RRnRHOVEyMngxaFlQbVhJM3k0LXF5bzU1dVZGd1lRZXpwV2dvYlVKdw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor'da sezonun ilk yarısına damga vuran 5 futbolcu",
+     "orig": "Fırtına'dan ilk yarısına damga vuran performanslar!",
+     "key": "Trabzonspor'da sezonun ilk yarısında Mohamed Salah, Wagner Pina, Chibuike Nwaiwu, Fabinho ve Ernest Muçi sergiledikleri performansla öne çıktı.",
+     "summary": "Üç kulvarda mücadele eden Trabzonspor'da, sezonun ilk yarısında bireysel performanslarıyla fark yaratan isimler belirlendi. Özellikle Mohamed Salah'ın skor katkısı ve diğer oyuncuların istikrarlı oyunları dikkat çekti.",
+     "points": [
+      "Mohamed Salah 14 gol ve 7 asistle 21 gole doğrudan katkı sağladı.",
+      "Wagner Pina 1 gol ve 3 asistlik performans sergiledi.",
+      "Chibuike Nwaiwu 32 top çalma ve 21 top kapma istatistiğine ulaştı.",
+      "Fabinho 62 ikili mücadele kazanarak orta sahada etkili oldu.",
+      "Ernest Muçi 4 gol ve 7 asistle 11 gole katkı verdi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://im.haberturk.com/l/2026/12/27/ver1798368088/3938166/jpg/1920x1080",
+     "time": "2026-12-27T13:42+03:00",
+     "sources": [
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT2M0dldwWURSTDFxTVBQYUpseEFCbzk5aWg5cWZrYkF3OGhQLXpWaG9Va21SNUpEamNzZmlTbk9lN2VyejNuVnFKdFRzT2dQZllEOEtCQm5rYm9NOGtzdGtTcDVBcHhtNTY3Ql9jblNkVWJqVVVjamI5Q3lJVXNuV1VlaTVwVFk2LWhpMTl2NlREZWhRZXc?oc=5"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/27/trabzonsporun-ilk-yarisina-damga-vuran-performanslar"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOExrdHhmQ3d2blVYWmg0aE53c2hpNklzaWE3UEtlZFZGM2pVeTNOaFhILU9WRm11OGRxLWZ6cGVJMXNLVTZtWWctWlhfYjVpV1pOZURpN2RUOTJBUF9MN3lhSjdtZWxFUXdkbzdocjdnanlTREREdUxuWUFTenBiczFjRTc1QnV3UzBlSXlIanJJZjNwTWIxVmRyY0hJc2JHdTAwOFFxa3pJUQ?oc=5"
+      },
+      {
+       "name": "CNN Türk",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3FHa3pTMnJEN1VPNGdvX0dlRTdwV0dzYjNpc2h2UVd6VjYwNHg2a0ZnYTVyOURqQUVBMGl2d2JSY2tLWjB5YnJUQy12SXFhcEowWklBd2lmOURobm96VWpSMWZaaHM1Snc3VC1vai0wa00ydFFHNk9rTWV0aWtBbk1ObGtQa202dGJoTEtZbWp0a2U1VjZleGdqd1ZSbGZ1VjViZmxDbm1KOFE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor'dan Gemini yapay zeka uygulamasına manidar gönderme",
+     "orig": "Google Türk futboluna girdi, Trabzonspor kızdı",
+     "key": "Trabzonspor, Google'ın Gemini yapay zeka uygulamasına kulübün tarihine atıfta bulunarak tepki gösterdi.",
+     "summary": "Google'ın Gemini uygulaması ile ilgili gelişmelerin ardından Trabzonspor, yapay zekanın yanılabilirliğine vurgu yaparak kulüp tarihine dair bir paylaşım yaptı.",
+     "points": [
+      "Paylaşımda 1976 yılına atıfta bulunuldu.",
+      "Mesajda 'Yapay zeka yanılabilir, tarih yanılmaz' ifadesi kullanıldı."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "",
+     "time": "2026-12-27T09:23+03:00",
+     "sources": [
+      {
+       "name": "Odatv",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSVRmUnNFcVlxSTFHMUdENXlaU1pTOS0xZERnQThjcUJIcWR6YWdQVmVHeEJPdHZUVFNjWTFnVTBCaHA4eXZHQklVM2lTNW9LOUpPQ3FPeUFQS2dnOHJxMG5oSkhqOXcwaDh5Q05tOEhvSThhMVpLeXhTZ3RyOElSS3hRalhFT0lmNjN6Q0FKanF2SjA?oc=5"
+      },
+      {
+       "name": "Nefes Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjFWYmJCdnFIaFZ3MmdZakdyMm1NV0hLR2dheXpiMjd1Z3NYYVlxbXBYeTQxUDZ5LUNBQ2wzWUpETTlzaEpCNTJBdmoxbkhDS0xRUF95WnVqb0tFN0IzSkRxdGYtVElVTmJhbUxjeVVsU29neW9YVUVxbzBsU21wanQtVTE1MGtGNFVQel82OXJsT2ZYVF9IVGRIMlVjQklKNG9jUTBPMHFXTk1ucHc?oc=5"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGhGd0l5Vl9uSGxWVjRnYnpEQVhtUnAwRFkzWXZkQXJUbG0tVEhNWFNsRVM4VjJSZmFUd3dIRkNUeXFqcEgwLXpMN1NKN0hMcFZjNHltaWdtMmw0ajJESXR0ZU9tcWhET3B2cERtcUdjM3FEVEExQVFOT3Z1VFI0amFtMHhXX2ZodWpWdGpXMm9UU1JzOWs4?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDVVRFVySGd0WE00TDRhWm1yeFVONDFwRW1sem5EalRmX0hBRl82TnlNRTdlNmI5VThsc1VVN1JOcjg1ZGQ3X3VPb3VnWURkbkRsSjFqTnBoM284WnFmNXg4VFl0V0c0N05WbFNhMUFucThmRlduYjBORGhnRmlqSjFXQkhZNUNod3F4dXU2eEZHN0thQVpEU3Joa1c3YUR1RXVuaDNDTG53VXEwVExMV293ZjRUdzZvb1RubkVaSWVzdw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Süper Lig'de en çok para cezası alan takım Trabzonspor oldu",
+     "orig": "Trabzonspor yine zirvede! En cok para cezası alan takım oldu",
+     "key": "Trabzonspor, Süper Lig'de PFDK tarafından kesilen para cezaları sıralamasında zirvede yer aldı.",
+     "summary": "Süper Lig'in ceza bilançosu açıklandı ve Trabzonspor, sezon içerisinde en fazla para cezasına çarptırılan kulüp olarak kayıtlara geçti.",
+     "points": [
+      "Veriler PFDK kararları doğrultusunda açıklandı.",
+      "Trabzonspor ceza listesinde ilk sırada bulunuyor."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "",
+     "time": "2026-12-27T14:26+03:00",
+     "sources": [
+      {
+       "name": "Karadeniz Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHQ5VUh1eldNeDBpSkt4X0lyOUlFNmE0WjJiMGdZbms1Y2EyVlo0UUZ3dndWdHB6YjV4UGloQmx4T0dBTG5QTUZ3MnlEMG9TVTc3NDNXblR2NEREN2F2bUNWSGVXZG0ycnhMR3YxV1JSYVN2el9hSF9iXzFTLVgwaUdyVDFRUFJ2WVNYMVdiTHA1ZG9adU1DajBNZGdVSUp0T0pEbGtpZFl1M0FiSlE?oc=5"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUkdtNkJlRFp4LU9TYTcxRS05eUNzdEFUMEZxWmphQThELTAxMTFBTGxCTXNZM1U1N1VOaVlZTEYzYjFnenZaOW53Wldib0dBdnRXeVNvOUNQMzNDdFk0VTZNVENfQVBPaWZKdGRxYWloTkZLeDF6ZE1nWW1RMFZQQk1FZlBfd09ZU2c?oc=5"
+      },
+      {
+       "name": "Trabzonhaber24",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82M3d1OUZCLTZ4VWUydXNzeXk0dHg2dkRRSmtnSjFhVHZCUTlxelN6cGtNYW43bkQ3S2ZJelNlVUdBZHpRZ0ZJYUNVMDM0ZDRVS3IyVVRsck5yMkZHd2J2cV8tNFBsY25NckE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Ceyhun Eriş'ten Ersun Yanal ve Trabzonspor ayrılığı itirafı",
+     "orig": "Ceyhun Eriş'ten yıllar sonra gelen Trabzonspor itirafı",
+     "key": "Ceyhun Eriş, 2007-2008 sezonunda Trabzonspor'dan ayrılışının teknik direktör Ersun Yanal ile yaptığı iki dakikalık bir görüşme sonucu gerçekleştiğini açıkladı.",
+     "summary": "Eski Trabzonsporlu futbolcu Ceyhun Eriş, yıllar sonra bordo-mavili takımdan ayrılma sürecini anlattı. Eriş, Fenerbahçe maçındaki iyi performansına rağmen Sivas kampında Ersun Yanal tarafından kadro dışı bırakıldığını ve görüşmenin sadece iki dakika sürdüğünü belirtti.",
+     "points": [
+      "Olay 2007-2008 sezonunda Sivas kampında yaşandı.",
+      "Ceyhun Eriş o sezon 40 maçta 9 gol ve 12 asist yapmıştı.",
+      "Ersun Yanal, Eriş'e artık onu kadroda düşünmediğini söyledi.",
+      "Eriş, kararı sorgulamadan kabul edip odadan ayrıldığını ifade etti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ceyhnjpg-_anPVf1FYEyucMP-E1DDHw.jpg",
+     "time": "2026-12-27T13:45+03:00",
+     "sources": [
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMFFFb0drX0pUQkRUSkRlS1gxWURGRnZZa1J6Z29vSGpCand0RnNJckI4V3RjX01WckIwQ2ljSlpnUnliTEhCcDRlNnU0WXRTSE5OSnNUbkl6NHBzWlYxUE5LTlNDLUlTWUZuWW8wY2IyMXFNUEZ2YlpaVnBuVlc0STBlWUtBd3p6MDNFVnNBMW8?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/ceyhun-eris-ten-yillar-sonra-gelen-trabzonspor-itirafi-p394072"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHJFRUFjZFFtTGRLcTRfRVZQZEVVUU1JTDhIVU5uR3FMcTFBQXZwV2xFaG5Vb25DS2J3Nk1wam1DN2pwejk0c3YyckhRN1llME5aSTVZcTFzNUNWaW80Z0wwV1F5b3o2NEhrbFZIX0JYVHpydjdUZ0xMSnpNX2RtVWFTZlV5Y2JRUDlXb0ZLOUZNNXM4UnVwQ0hwV0lFbFQwWWlVcUNyRlpnS2pONUE?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "name": "Dünya Gündemi",
+   "color": "#e8743b",
+   "pulse": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    4,
+    0,
+    6,
+    6,
+    5,
+    3,
+    4,
+    2,
+    2,
+    7,
+    4,
+    11,
+    4,
+    10,
+    26,
+    15,
+    15,
+    11,
+    11
+   ],
+   "stories": [
+    {
+     "title": "ABD'den Küba'ya olası askeri operasyon sinyali ve bölgede artan gerilim",
+     "orig": "Pentagon’un Küba kumarı",
+     "key": "ABD Başkanı Donald Trump'ın 'Küba meselesini halletmek' isteğiyle askeri operasyon dahil seçenekleri değerlendirmesi ve bölgede artan askeri hareketlilik tansiyonu yükseltti.",
+     "summary": "ABD Başkanı Trump'ın Küba'ya yönelik olası müdahale ve işgal imaları Karayipler'de gerilimi tırmandırırken, ABD savaş gemisinin Küba açıklarında görülmesi ve uçuşların kısıtlanması savaş iddialarını artırdı. Küba yönetimi olası bir saldırıya karşı binden fazla tatbikat ve savunma hazırlığı yaparken, İran'dan Küba'ya destek mesajı geldi.",
+     "points": [
+      "USS Hershel Woody Williams savaş gemisi 24 Aralık'ta Küba'nın doğu açıklarında görüntülendi.",
+      "ABD Federal Havacılık İdaresi, 'özel operasyonlar' gerekçesiyle Güney Florida'ya giden bazı uçuşların rotasını değiştirdi.",
+      "Küba genelinde 1.000'den fazla askeri ve sivil savunma tatbikatı düzenlendi, hava saldırısı sirenleri devreye sokuldu.",
+      "İran Dışişleri Bakanı Abbas Arakçi, Kübalı mevkidaşı Bruno Rodriguez'e ABD'nin tehditlerine karşı olduklarını belirtti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/2026-12-13T115245Z_691368312_RC2O6PAGT6S0_RTRMADP_3_IRAN-CRISIS-LIBYA-919985.JPG",
+     "time": "2026-12-27T14:12+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/dunya/irandan-abdnin-tehditlerine-karsi-kubaya-destek-mesaji-1757491"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/dunya/kuba-lideri-diaz-canelden-abdnin-olasi-mudahalesine-iliskin-aciklama-tehditlerin-farkindayiz-7730658"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/irandan-abdnin-tehditlerine-karsi-kubaya-destek-mesaji/4172318"
+      },
+      {
+       "name": "Son Dakika",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGZOSHFjNU1qbEpvUjMyOUlDb3pEZnZ5LUo4QWdfalphNVRVdG94WDBfbklwelhiTkM2NEhzRmh0ZDE4d1BsWXlwdUtldmdMR3V3Y0VnQXJTZ0NBN1RqMmVxWV96amJaVXFDUENDREZLVXdiRFJQLUNyV21wQkJ1eVNhclRJb1lXeVludzZieUVhZjBLdkl2enhoWdIBmAFBVV95cUxNaXY3b3o2cW5uaHN6c082a2M5ODViN1pkWDhCSHdTbjEwMVJhQ3VjcnFkQjVCdXFIai1TcnM5VTJIWk9lTUp1ZjV4YklZc2R1dmRFVnMwZ1hodjhyUGVGdHZ2SGhQdk5BZndzanRLaHZ2N2VFUnZYZFhhMDhiNTROZ0ctWmZOQWJVRUNBRm82QzV4WlExeWFMag?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/kubaya-mudahale-kapida-trumptan-dikkat-ceken-hamle-43428435"
+      },
+      {
+       "name": "BBC Türkçe",
+       "url": "https://www.bbc.com/turkce/articles/cmqlldr2leqqo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-abdnin-olasi-mudahale-tehditlerinin-farkindayiz-968010.html"
+      }
+     ]
+    },
+    {
+     "title": "İsrail'de Netanyahu destekçilerinin protestolarında polisle çatışma",
+     "orig": "Netanyahu İsrail’de sokakları karıştırdı",
+     "key": "Eski İsrail Başbakanı Binyamin Netanyahu'nun çağrısıyla sokağa inen destekçilerinin düzenlediği protestolarda çıkan olaylarda 31'i polis olmak üzere toplam 123 kişi yaralandı, 29 kişi gözaltına alındı.",
+     "summary": "İsrail'de eski Başbakan Netanyahu'nun destekçilerinin yeni hükümete karşı düzenlediği sokak protestoları şiddet olaylarına sahne oldu. Tel Aviv'de polisle çatışan göstericiler nedeniyle güvenlik önlemleri artırılırken, yetkililer iç savaş ve kışkırtma uyarılarında bulundu.",
+     "points": [
+      "Tel Aviv'deki çatışmalarda 23'ü polis 74 kişi hastaneye sevk edildi, 14'ü polis 49 kişi ayakta tedavi edildi (toplam 123 yaralı).",
+      "İsrail polisi olaylarda 29 kişinin gözaltına alındığını açıkladı.",
+      "Protestolar nedeniyle Ayalon Otoyolu'nun büyük bölümü trafiğe kapatıldı.",
+      "Yeni Başbakan Gadi Eisenkot, siyasi liderlere 'kışkırtma' uyarısında bulunarak önlem çağrısı yaptı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b309673052c311acfb618e7.jpg",
+     "time": "2026-12-27T13:31+03:00",
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://tr.euronews.com/2026/12/27/israilde-hukumet-karsiti-protestolarda-en-az-31-polis-yaralandi-29-kisi-gozaltina-alindi"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOamVDX0lBSy00SHJla3NjT2xwSW5xcHdVUmRENF9rZjdpSGNfcm0xT3phcmVEcGs0U3ZFa1Z4dkVrSi1jTVFzTG12aGpQbVRpWEdSTGVqalBsRERYMjFzRE1RN3VGcTNnN3N5bG1WeVB1eVFOZEdsa1lJZkh6VERidkdsems5TkhuSFZKM1NURDlSa1dqajhvTnI5eExKbjlIOTRJNmJSeGFxY2h4QW1rTUVhcURuUTFhdDJQdllTbXVaTzRTd3VGOWFacEJjcGxvV0RLQ1RkTXFtMnlRR04w?oc=5"
+      },
+      {
+       "name": "DW Türkçe",
+       "url": "https://www.dw.com/tr/i̇srail-de-protestolarda-şiddet-i̇ç-savaş-uyarısı/a-80300177?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/netanyahu-israilde-sokaklari-karistirdi-43428320"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-yandaslari-israili-karistirdi-968007.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/eisenkot-hukumetini-protesto-eden-asiri-sagcilar-israil-polisiyle-catisti/4172094"
+      }
+     ]
+    },
+    {
+     "title": "İsrail'in Lübnan'a düzenlediği hava saldırısında komutan öldü",
+     "orig": "İsrail'den Hizbullah'a yeni saldırı! Üst düzey komutan hayatını kaybetti",
+     "key": "İsrail'in Lübnan'ın orta kesimindeki Cebel-i Lübnan bölgesine düzenlediği hava saldırısında Hizbullah'ın üst düzey askeri komutanı Muhammed Ali Şeref hayatını kaybetti.",
+     "summary": "İsrail savaş uçaklarının Lübnan'a düzenlediği hava saldırısında Hizbullah'ın en üst düzey askeri komutanı ve Hacı Ebu İsa olarak tanınan Muhammed Ali Şeref öldürüldü. Hizbullah ve İsrail ordusu ölüm haberini doğrularken, saldırı Gadi Eisenkot'un başbakan olmasından bu yana Hizbullah'a düzenlenen en önemli operasyon olarak değerlendirildi.",
+     "points": [
+      "Saldırı 26 Aralık'ta başkent Beyrut'un güneyindeki Cebel-i Lübnan vilayetine bağlı Davha el-Has bölgesinde bir daireyi hedef aldı.",
+      "Muhammed Ali Şeref (Bilal Ebu İsa), Kasım 2025'te genelkurmay başkanlığına getirilmişti.",
+      "İsrail ordusu, Ebu İsa'nın Hizbullah'ın askeri kapasitesini geliştirme süreçlerinde kilit rol oynadığını bildirdi.",
+      "Hizbullah, cenaze törenine katılım imkânı tanımak amacıyla Beyrut Havalimanı yolundaki oturma eylemini askıya aldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/AFP__20261226__E3FF9CR__v2__MidRes__LebanonIsraelConflictHezbollah-889332.jpg",
+     "time": "2026-12-27T12:40+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/dunya/hizbullahin-askeri-komutani-muhammed-ali-seref-israil-saldirisinda-oldu-1757431"
+      },
+      {
+       "name": "BBC Türkçe",
+       "url": "https://www.bbc.com/turkce/articles/cq700k8k0rxyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/israilden-hizbullaha-yeni-saldiri-ust-duzey-komutan-hayatini-kaybetti-43428478"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://tr.euronews.com/2026/12/27/israilin-lubnana-duzenledigi-saldirida-hizbullahin-ust-duzey-komutani-olduruldu"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/hizbullah-askeri-komutani-muhammed-ali-serefin-israil-saldirisinda-hayatini-kaybettigini-duyurdu/4172147"
+      },
+      {
+       "name": "Diken",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVTJkQ3RsLWVOT0Q2RXRwUnNSbk1zM1VjZUdYQmxLUjJPeGVUUVotWFBaTVNyUnBEQktzM25fNFRWTEc3VjJGNTVoTXlpMzRENGxCd1BuemRZUnI3aWNrcUMzakxoZU1wbVppaW9tN0UySngwSGNKNHlZYkNtQmZhMFhMTkhoMUstalIzaVR3NHU?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Husilerin Riyad'a füze saldırısı ve Yemen'deki çatışmalar",
+     "orig": "Husilerden Riyad’a füze saldırısı: 2 ölü",
+     "key": "Husilerin Suudi Arabistan'ın başkenti Riyad'a düzenlediği seyir füzesi saldırısında 2 kişi hayatını kaybederken, Suudi Arabistan güçlerinin de Yemen'deki Sana ve Taiz kentlerini hedef aldığı bildirildi.",
+     "summary": "Yemen'deki İran destekli Husilerin başkent Riyad'a attığı füzenin hava savunma sistemleriyle engellenmesi sonucu düşen şarapneller iki kadının ölümüne yol açtı. Bu gelişmenin ardından Suudi Arabistan'ın Yemen'in başkenti Sana'daki Cumhurbaşkanlığı Sarayı ve çevresine saldırı düzenlediği, olayda yaralılar olduğu belirtildi.",
+     "points": [
+      "Riyad'a düzenlenen füze saldırısında 1 Mısır ve 1 Suriye vatandaşı 2 kadın yaşamını yitirdi, 24 kişi yaralandı.",
+      "Suudi Arabistan güçlerinin Sana'daki Tahrir ilçesinde bulunan Cumhurbaşkanlığı Sarayı, bir elektrik santrali ve bir giyim deposunu hedef aldığı aktarıldı.",
+      "Sita Caddesi'ndeki giyim deposuna isabet eden saldırılarda 3'ü sivil savunma görevlisi olmak üzere 7 kişi yaralandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b306435640bbb504c8109a9.jpg",
+     "time": "2026-12-27T10:40+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-gucleri-yemenin-sana-ve-taiz-kentlerine-saldiri-duzenledi/4172224"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/dunya/husilerden-riyada-fuze-saldirisi-2-olu-7730491"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-7-yarali-43428343"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-968004.html"
+      },
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd05uMnNoMTFzM0FzNjRFSEpwTjNzUC1FV25zeDdDU2pKRi1CRGdxLTlUdjZxLUV2VkNxN29tLU1fRDZ6VE9qU25qLXAtMEt4eUVTMlp6MVJrRnEwR0ZESjUxbXNqSlV6bGlyMzVUcWpqb3FMTWVtamJSMUtkWVdZRW5iWE5LdW5meDIxMTNLR0hSdHFUclZqbjVjc212VzRZVVQxdlhUaw?oc=5"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/dunya/husilerden-riyada-fuze-saldirisi-2-olu-24-yarali-1757402"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teknoloji",
+   "name": "Teknoloji",
+   "color": "#22b8cf",
+   "pulse": [
+    4,
+    5,
+    9,
+    8,
+    7,
+    6,
+    6,
+    4,
+    2,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    5,
+    2,
+    6,
+    6,
+    9,
+    8,
+    5,
+    10
+   ],
+   "stories": [
+    {
+     "title": "Coinbase ve Paribu siber saldırıya uğradı",
+     "orig": "Paribu ön bulgu raporu: Saldırı nasıl yapıldı?",
+     "key": "Coinbase sistemlerindeki açık nedeniyle yaklaşık 86 milyon dolarlık varlık çalındı, Paribu'daki eksik varlıkların yarısından fazlası ise kendi kaynaklarıyla kapatıldı.",
+     "summary": "Kripto para borsaları Coinbase ve Paribu siber saldırıların hedefi oldu. Coinbase'de yaşanan açık yüzünden milyonlarca dolar çalınırken, Paribu'daki saldırı bir çalışanın GitHub çerezinin ele geçirilmesiyle gerçekleştirildi.",
+     "points": [
+      "Coinbase'de yaklaşık 86 milyon dolarlık varlık çalındı ve farklı cüzdanlara dağıtıldı.",
+      "Saldırgan bir çalışanın GitHub oturum çerezini ele geçirerek canlı ortama ulaştı.",
+      "Paribu, eksik varlıkların yarısından fazlasını kendi kaynaklarıyla yerine koydu."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214713/1200x675kripto-para-dunyasinda-yeni-saldiri.jpg",
+     "time": "2026-12-27T14:30+03:00",
+     "sources": [
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/kripto-para-dunyasinda-yeni-saldiri--214713"
+      },
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTEJPV0p1UXItRmdJc3N4RmFHb25sNmhNbG13a0hVcUJ0TEJTaTI4eFdBX1hDa01rV1BkeGNsTWVjMjhvMU5Ua1Z0RHA4NmU4dkRCZFA4ZGloS3F4bVBldUl3LTJneU16SFlOM2JNakRtSGtTNjFyZlpTWTBWNjB6TnpvY1ZhS3lHZ1dvY3FqYWhsUQ?oc=5"
+      },
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/paribu-on-bulgu-raporu-saldiri-nasil-yapildi"
+      }
+     ]
+    },
+    {
+     "title": "2027 elektrik serbest tüketici limiti 300 kWh oldu",
+     "orig": "Elektrikte serbest tüketici limiti 2027'de 300 kWh seviyesine düşürüldü",
+     "key": "EPDK kararıyla 2027 yılı elektrik serbest tüketici limiti 300 kilovatsaate (kWh) düşürüldü.",
+     "summary": "Enerji Piyasası Düzenleme Kurumu (EPDK) tarafından alınan yeni kararla elektrikte serbest tüketici limiti yeniden belirlendi. 1 Ocak 2027'de yürürlüğe girecek düzenlemeyle limit 500 kWh'den 300 kWh'ye indirildi.",
+     "points": [
+      "2027 yılı için serbest tüketici limiti 300 kWh olarak açıklandı.",
+      "2026 yılında bu limit 500 kWh olarak uygulanıyordu.",
+      "Karar 1 Ocak 2027 itibarıyla yürürlüğe girecek.",
+      "Devlet desteğiyle ilgili Son Kaynak Tedarik Tarifesi (SKTT) sınırı ise yıllık 3.000 kWh olarak belirlendi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/8802e8a388765f1899ba51da1506cf92529954b2.webp",
+     "time": "2026-12-27T15:01+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/serbest-tuketici-limiti-2027-300-kwh"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMjhWZzZlY0hrUEl0VG5ITVZESlhYQ2t6LUlkRFBtbWtmWmNLLV90MExONkozTTFMTWJJMVNJT3V0b2hDWGJHcW5GbEM3RXVNX2EtajZ6UVpxcEM1TS1Ka0VwN3psTldsdDQ2Z1FxeTlBWTdjMnNWNUpQLVRVcWNDQ1dralVEQ3Bvc1pJRlQxbDlFN19HTHJwZ2N3?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Netflix Ocak 2027 dizi ve film takvimi açıklandı",
+     "orig": "Netflix 2027'de yeni sezonlarıyla dönecek dizilerinin tanıtım videosunu yayınladı",
+     "key": "Netflix, 2027 yılında yeni sezonlarıyla dönecek dizileri ve Ocak ayında yayınlanacak yapımları duyurdu.",
+     "summary": "Netflix, 2027'de izleyiciyle buluşacak yapımların tanıtım videosunu yayınladı. Ocak ayı takviminde ise yeni sezonlar ve filmler yer alıyor.",
+     "points": [
+      "3 Cisim Problemi 2. sezon 14 Ocak'ta yayınlanacak.",
+      "Denzel Washington ve Robert Pattinson'ın rol aldığı Ganimet filmi 15 Ocak'ta geliyor.",
+      "Ginny & Georgia 4. sezon 21 Ocak'ta izleyiciyle buluşacak.",
+      "Bridgerton 5. sezon ise 13 Mayıs 2027'de ekrana dönecek."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/26-12/27/netflix-ocak-2027-blue-eye-samurai-kapak-2712.jpg",
+     "time": "2026-12-27T14:41+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/netflix-ocak-2027-dizileri-filmleri"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/netflix-2027-de-donecek-dizilerinin-tanitim-videosunu-yayinladi--214697"
+      }
+     ]
+    },
+    {
+     "title": "Avrupa'da kritik altyapıları hedef alan siber saldırılar",
+     "orig": "Avrupa'da siber saldırı alarmı: Enerji, telekomünikasyon ve kamu kurumları hedefte",
+     "key": "Avrupa genelinde enerji, telekomünikasyon ve bankacılık sektörlerini hedef alan peş peşe siber saldırılar düzenlendi.",
+     "summary": "Aralık ayında Avrupa'nın farklı ülkelerinde kritik kurumlar siber saldırıların hedefi oldu. Belçika'da telekomünikasyon ve maliye kurumları veri sızıntıları yaşarken, Yunanistan'da bankalar arası ödeme sistemi saldırıya uğradı.",
+     "points": [
+      "Belçika'nın en büyük telekomünikasyon şirketi Proximus'un sistemlerinde müşteri bilgilerine yetkisiz erişim sağlandı.",
+      "Belçika Federal Maliye İdaresi'nde yaklaşık 600 kişinin verileri çalındı.",
+      "Yunanistan'ın bankalar arası ödeme sistemini işleten DIAS yapay zeka destekli saldırıya uğradı.",
+      "Fransız enerji şirketi TotalEnergies'in Belçika iştirakinin müşteri portalına izinsiz erişim tespit edildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214687/1200x675avrupa-da-siber-saldiri-alarmi-kritik-altyapilar-hedefte.jpg",
+     "time": "2026-12-27T12:54+03:00",
+     "sources": [
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeENZWktiNmU3cC1iRl9LTVZia2JNWnNTdjBnMHpHYzlxSEk0cHppd1EzbU1HUHF4VUZMN2FzbEcyeWxKNFNzOUpWaDdzaDJfNEJib0VZejlfdlk2dllnZVd0RG9wVEJCempJRlQ1TjlQeHNIOTA4N1hWbE15TVpYY2hXSlF0R2ZOOG5vV1NMTkJSVHhwb3lHajc1LUZWdUJUU2ktQWRSU01EZTZVZHZjWlpjcjdpWlRNSDhSb0dn?oc=5"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/avrupa-da-siber-saldiri-alarmi-kritik-altyapilar-hedefte--214687"
+      }
+     ]
+    },
+    {
+     "title": "Yutulabilen spagetti batarya geliştirildi",
+     "orig": "Spagetti şeklinde yenebilir batarya üretildi: Tıbbi cihazları çalıştıracaklar",
+     "key": "Araştırmacılar tıbbi implantları çalıştırmak için yutulabilen B-noodle adlı batarya geliştirdi.",
+     "summary": "Bilim insanları tarafından geliştirilen ve spagettiye benzetilen yutulabilir batarya, tıbbi cihazlara enerji sağlamak amacıyla tasarlandı. Geliştirilen bu yeni teknoloji hayvan deneylerinde de başarı gösterdi.",
+     "points": [
+      "Bataryanın adı B-noodle olarak belirlendi.",
+      "Tıbbi implantları çalıştırmak amacıyla geliştirildi.",
+      "Hayvan deneylerinde kalp pilini çalıştırmayı başardı."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214686/1200x675yenebilir-batarya-uretildi-tibbi-cihazlari-calistiracaklar.jpg",
+     "time": "2026-12-27T09:33+03:00",
+     "sources": [
+      {
+       "name": "Mynet",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMkNta21zWGlZU1FPS25tMkJlU3ZjZGkyOUZmbUJhQjVyaWNUakpJeFZSUUdEbUJwaExtSWxjMElwcjkxWXc1ZWlkMUQydFFPbHltWFRrTElpRkZBSy1TcHNBTlI2d2pONGVJZUNQSkdDc05nTW5kSV9jM2xjZGNxS1puLXctTTk5RDhkcDhzUjl5bzcwcFFkLVlYRHJ6a3hISzBJc1VoNGE4clNCd3NJdnRDeXQ3LW1PUmdPNGc3UHNpLU0zdFVmSWtqeHMwOFVOTndGVWNB0gHbAUFVX3lxTE82My1CNndIZHdIcy10dDNsdklLSWs4dW5STmtlZXk3Ql9POEFjM29XRklkN29sX0tZVnFCbTNONzdtUXFYOEFmNXdnTU00ZDIybXhRQVFncncycVA5WlNtTUU5RG04UjdSTm1nZmdXeDVKb1gzaUN2LW9SNXZ2VWtIT1lGNjBiTHJrV1ZCemJxOHlqc1RWNDdMVDUtMDk5bkljc0d5V09ER1h0X1duUVN5T212cXpWd1V1OEw0UG04M3MwQ2hBTTZtbzZvOXdyd3h0MXhsQTVBT2N1VQ?oc=5"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/yenebilir-batarya-uretildi-tibbi-cihazlari-calistiracaklar--214686"
+      }
+     ]
+    },
+    {
+     "title": "Siber saldırılar iş dünyasını kağıt belgelere yöneltti",
+     "orig": "Dünya kağıt belgelere geri dönüyor: Xerox hisseleri fırladı",
+     "key": "Yapay zeka destekli siber saldırıların artması şirketleri yeniden fiziksel ve kağıt arşivlemeye yönlendirdi.",
+     "summary": "Yapay zekanın siber güvenlik açıklarını hızla tespit etmesi, iş dünyasında dijital belgelerden kağıt arşive dönüşü tetikledi. Bu yönelim, baskı ve teknoloji şirketlerinin hisselerinde büyük artışlar yaşanmasına neden oldu.",
+     "points": [
+      "Xerox hisseleri yalnızca beş işlem gününde yüzde 110 değer kazandı.",
+      "Eastman Kodak, 8 Aralık'ta mikrofilm üretimini yeniden başlatacağını açıkladı ve hisseleri yüzde 20 arttı.",
+      "HP hisseleri aynı dönemde yaklaşık yüzde 13 değer kazandı.",
+      "Cloudflare, 1 Aralık'tan bu yana siber güvenlik müdahale taleplerinin yüzde 3.000 arttığını bildirdi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214681/1200x675dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi.jpg",
+     "time": "2026-12-26T14:10+03:00",
+     "sources": [
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV21wamp3X3lvRzMweXNNaS15U3VOTjlyX25BQ3A2NDlfYk9FUjR6V09lSEhpbG9sZ0w2enRLTDRvTmVMNm5BRVEyLTdkWkV0YjJXeDBiNnBWTFAxVlhsOUdDZ2l0azhPcDFYa2JtdDFtZmFLRnQ5OGNWTEtqVGYtWg?oc=5"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681"
+      }
+     ]
+    },
+    {
+     "title": "Honor Tablet X10 Note'un özellikleri ve fiyatı açıklandı",
+     "orig": "Honor Tablet X10 Note fiyatı belli oldu",
+     "key": "Telefon gibi arama yapabilen 7,5 inç ekranlı Honor Tablet X10 Note tanıtıldı.",
+     "summary": "Honor, telefon özelliklerine sahip yeni tableti Tablet X10 Note modelini duyurdu. Cihaz güçlü bataryası ve işlemcisiyle dikkat çekiyor.",
+     "points": [
+      "Ekran boyutu 7,5 inç olarak belirlendi.",
+      "Gücünü Snapdragon 4 Gen 4 işlemciden alıyor.",
+      "9.000 mAh kapasiteli batarya ile geliyor.",
+      "Çin'deki ilk satış tarihi 30 Aralık olarak açıklandı."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/honor-tablet-x10-note-fiyati-kapak-2612.jpg",
+     "time": "2026-12-26T13:54+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/honor-tablet-x10-note-fiyati-belli-oldu"
+      },
+      {
+       "name": "LOG",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVc1SWR1THB2dkdBSV9IVkNzUVRKazd3eXZQNUpTSmZhNGVCYWtfQ1VHSUs2bHJKUW5VQXR5cHlCYi1QcVpsNXAxZUFic0NFMDhLR3I2WENxLVdfNnp6aVZqSmlSTjFKSXRHQ2JKS28wLTY5M1VTQm5ybU8tcnJSNw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Lenovo yeni oyuncu faresi Legion Y5 Pro'yu tanıttı",
+     "orig": "Lenovo yeni oyuncu faresi Legion Y5 Pro'yu tanıttı",
+     "key": "Lenovo, Çin'de 53 gram ağırlığındaki yeni oyuncu faresi Legion Y5 Pro'yu tanıttı.",
+     "summary": "Teknoloji devi Lenovo oyuncu ekipmanlarına yeni bir model ekledi. Çin pazarında tanıtılan Legion Y5 Pro yüksek teknik özellikleriyle öne çıkıyor.",
+     "points": [
+      "Ağırlığı yalnızca 53 gram.",
+      "42.000 DPI sensör özelliğine sahip.",
+      "8.000 Hz raporlama hızı sunuyor.",
+      "Üçlü bağlantı desteğiyle geliyor."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214698/1200x675lenovo-yeni-oyuncu-faresi-legion-y5-pro-yu-tanitti.jpg",
+     "time": "2026-12-27T15:00+03:00",
+     "sources": [
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/lenovo-yeni-oyuncu-faresi-legion-y5-pro-yu-tanitti--214698"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "name": "Ekonomi",
+   "color": "#d9a21b",
+   "pulse": [
+    1,
+    3,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    5,
+    16,
+    4,
+    1,
+    2
+   ],
+   "stories": [
+    {
+     "title": "Türkiye tarımı 2026 yilinda rekor ihracat ve üretimle öne çikti",
+     "orig": "Türkiye'de 2026 yılının tarım karnesi belli oldu: İhracatta 27,1 milyar dolarla rekor kırıldı",
+     "key": "Türkiye tarım sektörü 2026'nın ocak-eylül döneminde 27,1 milyar dolar ihracata ulaştı.",
+     "summary": "Yağışların son 66 yılın en yüksek seviyesine ulaştığı 2026 yılında Türkiye tarımı, üretim ve ihracattaki yükselişle öne çıktı. Su kaynaklarının korunması, dijitalleşme ve hayvancılık alanındaki destekler artırılırken, sektörün ocak-eylül dönemi ihracatı 27,1 milyar dolar olarak gerçekleşti.",
+     "points": [
+      "2026 su yılı yağışları uzun yıllar ortalamasına göre yüzde 30 arttı.",
+      "Tarım sektörünün ocak-eylül dönemi ihracatı 27,1 milyar dolara ulaştı.",
+      "Kırsalda Bereket Küçükbaş Destek Projesi ile ilk etapta 1600 üreticiye 160 bin küçükbaş hayvan teslim edildi.",
+      "Çiftçi Kayıt Sistemi'ne kayıtlı çiftçi sayısı 2 milyon 380 bine yükseldi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/9f4c81/1200/675/0/0/864/486?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/turkiyede-tarim-alaninda-2026-boyle-gecti-1798362011844.jpg",
+     "time": "2026-12-27T12:03+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/turkiyede-2026-yilinin-tarim-karnesi-belli-oldu-ihracatta-271-milyar-dolarla-rekor-kirildi-7730613"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/turkiye-tarimi-2026da-uretim-ve-rekor-ihracatla-one-cikti-968025.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/turkiyede-tarim-alaninda-2026-boyle-gecti/4172257"
+      }
+     ]
+    },
+    {
+     "title": "Rekabet Kurulundan yiyecek ve içecek sektöründeki 27 teşebbüse soruşturma",
+     "orig": "Yiyecek içecek sektöründen 27 teşebbüse rekabet soruşturması",
+     "key": "Rekabet Kurulu, franchise sistemleriyle faaliyet gösteren 27 teşebbüs hakkında soruşturma başlattı.",
+     "summary": "Rekabet Kurulu, yiyecek ve içecek sektöründe franchise sistemiyle faaliyet gösteren 27 teşebbüs hakkında ön araştırmanın karara bağlanmasının ardından kapsamlı soruşturma başlattı. Soruşturma, yeniden satış fiyatlarının belirlenmesi, tek elden alım yükümlülükleri ve pasif satışların kısıtlanması iddialarını kapsıyor.",
+     "points": [
+      "Soruşturma yiyecek ve içecek sektöründeki 27 teşebbüsü kapsıyor.",
+      "Franchise alanların satış fiyatlarını bağımsız belirleme serbestisinin sınırlandırılması inceleniyor.",
+      "Bazı rakip teşebbüslerin rekabete hassas bilgileri paylaştığı tespit edildi.",
+      "Aces Grup Gıda, Baydöner, HD Holding ve Pidem gibi ekonomik bütünlükler listede yer alıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2256000/rekabet-kurumu-aa-2257496.jpg",
+     "time": "2026-12-26T13:26+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi-967975.html"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/yiyecek-ve-icecek-sektorune-rekabet-sorusturmasi-3798984"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/rekabet-kurulu-yiyecek-ve-icecek-sektorunde-faaliyet-gosteren-27-tesebbus-hakkinda-sorusturma-baslatti/4171612"
+      }
+     ]
+    },
+    {
+     "title": "Ekonomi Koordinasyon Kurulu Cevdet Yilmaz baskanliginda toplanacak",
+     "orig": "Ekonomi Koordinasyon Kurulu yarın toplanıyor: Made in EU masaya gelecek",
+     "key": "Ekonomi Koordinasyon Kurulu yarın saat 09.30'da toplanacak.",
+     "summary": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında yarın basına kapalı olarak toplanacak. Toplantının ana gündem maddelerini küresel ticaret görünümü, Avrupa Birliği'nin 'Made in EU' teklifi ve devlet yardımlarının etki analizi oluşturuyor.",
+     "points": [
+      "Toplantı Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında yapılacak.",
+      "Görüşmeler saat 09.30'da başlayacak.",
+      "Toplantı basına kapalı gerçekleştirilecek.",
+      "AB'nin 'Made in EU' teklifi ve küresel ticaret görünümü masaya yatırılacak."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2406000/ekonomi-koordinasyon-kurulu-2406295.jpg",
+     "time": "2026-12-27T14:12+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-968037.html"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplaniyor-made-in-eu-masaya-gelecek-7730666"
+      }
+     ]
+    },
+    {
+     "title": "Küresel birlesme ve satin almalar 2026'da 5,61 trilyon dolara ulasti",
+     "orig": "Küresel birleşme ve satın almalar tarihi zirvesine yaklaştı",
+     "key": "Dünya genelinde birleşme ve satın alma işlemlerinin toplam değeri geçen yıla göre yüzde 9 artarak 5,61 trilyon dolar oldu.",
+     "summary": "Artan finansman maliyetlerine rağmen şirketlerin stratejik hamleleriyle küresel birleşme ve satın alma işlemleri 2021'den bu yana en yüksek seviyesine ulaştı. Yapay zeka yatırımları ve büyük ölçekli işlemler piyasadaki büyümede belirleyici rol oynadı.",
+     "points": [
+      "Küresel birleşme ve satın almaların toplam değeri 5,61 trilyon dolar oldu.",
+      "Teknoloji sektöründeki işlemler yüzde 24 artarak 1,44 trilyon dolara ulaştı.",
+      "Kuzey Amerika, küresel işlemlerin yüzde 55'ini oluşturarak ilk sırada yer aldı.",
+      "En yüksek değerli 10 işlemin tamamı ABD merkezli şirketlere yönelik gerçekleşti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/12a255/1200/675/0/81/2048/1233?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/kuresel-birlesme-ve-satin-almalar-tarihi-zirvesine-yaklasti-1798363082434.jpg",
+     "time": "2026-12-27T12:18+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/kuresel-birlesme-ve-satin-almalar-tarihi-zirvesine-yaklasti-7730624"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-birlesme-ve-satin-almalar-5-61-trilyon-dolarla-tarihi-zirvesine-yaklasti/4172247"
+      }
+     ]
+    },
+    {
+     "title": "2B arazilerinde tapu engeli kalkan kisi sayisi 5 milyona ulasti",
+     "orig": "5 milyon kişinin tapu engeli kalktı! 102 bin çiftçiye arazi kiralandı",
+     "key": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı bugüne kadar 5 milyon kişinin 2B arazilerinde tapu almasını sağladı.",
+     "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, 2B arazileri kapsamındaki mülkiyet sorunlarını çözmek amacıyla yürüttüğü çalışmalarla 2026 yılında 57 bin 798 hak sahibini daha tapusuna kavuşturdu. Ayrıca toprağı olmayan çiftçilere yönelik arazi kiralama faaliyetleri de sürdürülüyor.",
+     "points": [
+      "2026 yılında 57 bin 798 hak sahibi tapularını aldı.",
+      "Toplamda 5 milyon kişinin 2B arazilerindeki tapu engeli kalktı.",
+      "Ankara, Aydın, İzmir, Manisa, Antalya, Samsun, Adana ve Mersin yoğun çalışılan iller oldu.",
+      "Hazineye ait tarım arazilerinden 102 bin çiftçiye kiralama yapıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/84706f/1200/675/0/0/631/355?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/5-milyon-kisinin-tapu-engeli-kalkti-102-bin-ciftciye-arazi-kiralandi-1798361089502.jpg",
+     "time": "2026-12-27T12:00+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti/4172306"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/5-milyon-kisinin-tapu-engeli-kalkti-102-bin-ciftciye-arazi-kiralandi-7730604"
+      }
+     ]
+    },
+    {
+     "title": "Türkiye'nin altin üretiminin 2027'de 40 tona yaklaşmasi bekleniyor",
+     "orig": "Türkiye altın üretiminde yeni yılda 40 tona yaklaşabilir",
+     "key": "Türkiye'nin altın üretiminin mevcut projelerin ilerlemesiyle 2027'de 35-40 ton seviyelerine yaklaşabileceği öngörülüyor.",
+     "summary": "Küresel altın piyasasındaki sert fiyat dalgalanmalarının ardından, Türkiye'nin yıllık 100 tonluk üretim hedefi doğrultusunda yerli kapasitenin artırılması önem kazandı. Sektör temsilcileri, uygun operasyonel koşullarda 2027 yılında üretimin 40 tona yaklaşabileceğini belirtiyor.",
+     "points": [
+      "Altının ons fiyatı ocak sonunda 5 bin 500 doları aşarak zirve yaparken kasım sonunda 3 bin 500 doların altına geriledi.",
+      "Türkiye'nin yıllık 100 tonluk altın üretimi orta ve uzun vadeli hedef olarak korunuyor.",
+      "2027 yılında üretimin 35 ton ila 40 ton seviyelerine yaklaşması öngörülüyor.",
+      "Türkiye'de üretilecek her ilave ton altın yaklaşık 129 milyon dolar brüt üretim değeri yaratıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2188000/ceyrek-altin-a-2188788.jpg",
+     "time": "2026-12-27T11:55+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/turkiye-altin-uretiminde-yeni-yilda-40-tona-yaklasabilir-968028.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-altin-uretimi-2027de-40-tona-yaklasabilir/4172252"
+      }
+     ]
+    },
+    {
+     "title": "Emtia piyasasinda faiz ve arz endiseleriyle karisik bir seyir izlendi",
+     "orig": "Faiz endişeleri ile değerli metaller geriledi: Kahve fiyatları ayın en yüksek seviyesini gördü",
+     "key": "Emtia piyasasında FED'in faiz artırımı endişeleri, jeopolitik riskler ve arz sorunları fiyatları farklı yönlerde etkiledi.",
+     "summary": "Fed'in faiz artırımlarına devam edebileceği beklentileri ve küresel arz riskleri emtia piyasasında karışık bir seyre yol açtı. Değerli metaller baskı altında kalırken, bazı baz metaller ve kahve fiyatlarında artışlar görüldü.",
+     "points": [
+      "Altın fiyatları ons bazında yüzde 0,4, gümüş yüzde 0,8 azaldı.",
+      "Şili'deki maden faaliyetlerinin durmasıyla bakır fiyatları yüzde 1 arttı.",
+      "Şubat vadeli Brent petrolün varil fiyatı yüzde 0,9 değer kazandı.",
+      "Kahvenin libresi yüzde 2,5 artarak 2 ayın en yüksek seviyesi olan 2,7965 dolara çıktı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/a5b854/1200/675/0/0/864/486?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/faiz-endiseleri-ile-degerli-metaller-geriledi-kahve-fiyatlari-ayin-en-yuksek-seviyesini-gordu-1798360040736.jpg",
+     "time": "2026-12-27T11:28+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/faiz-endiseleri-ile-degerli-metaller-geriledi-kahve-fiyatlari-ayin-en-yuksek-seviyesini-gordu-7730594"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/emtia-piyasasinda-bu-hafta-faiz-endiseleri-jeopolitik-gelismeler-ve-kuresel-arz-riskleri-belirleyici-oldu/4172264"
+      }
+     ]
+    },
+    {
+     "title": "Coinbase'de yazilim hatasi nedeniyle küçük bir miktar nakit ele geçirildi",
+     "orig": "Coinbase'de yazılım hatası nedeniyle şirketin nakit varlıklarının bir bölümü ele geçirildi",
+     "key": "Coinbase platformundaki bir yazılım hatası nedeniyle şirketin nakit varlıklarının küçük bir bölümü ele geçirildi.",
+     "summary": "ABD merkezli kripto para borsası Coinbase, sistemlerinde yaşanan bir yazılım hatası sebebiyle şirkete ait küçük miktarda nakit varlığın yetkisiz kişilerce ele geçirildiğini açıkladı. Şirket, olayda müşteri fonlarının ve kurumsal faaliyetlerin etkilenmediğini duyurdu.",
+     "points": [
+      "Yazılım hatası Noel gününde tespit edildi ve giderildi.",
+      "Şirket, müşteri fonlarının ve hesaplarının olaydan etkilenmediğini bildirdi.",
+      "Analist raporlarına göre saldırı sırasında 43 cüzdan üzerinden varlık çekildiği öne sürüldü.",
+      "Sorumluların tespiti ve kaybedilen fonların geri alınması için çalışmalar sürüyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://geoim.bloomberght.com/l/2026/12/27/ver1798356524/3798994/jpg/1280x720",
+     "time": "2026-12-27T10:27+03:00",
+     "sources": [
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/coinbase-siber-saldirisinda-hasar-belli-oldu-3798994"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "futbol",
+   "name": "Futbol",
+   "color": "#3cae7a",
+   "pulse": [
+    2,
+    1,
+    0,
+    1,
+    0,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    3,
+    3,
+    0,
+    6,
+    7,
+    1,
+    2
+   ],
+   "stories": [
+    {
+     "title": "Fenerbahçe'de Ligin İlk Bölümünün En Hırçın Oyuncusu Archie Brown Oldu",
+     "orig": "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown",
+     "key": "Süper Lig'in 16 haftalık ilk bölümünde Fenerbahçe'nin en hırçın oyuncusu, gördüğü 1 kırmızı ve 1 sarı kartla Archie Brown oldu.",
+     "summary": "Süper Lig'in 2026-2027 sezonunun ilk 16 haftalık bölümü tamamlanırken Fenerbahçe'de futbolcuların kart raporu açıklandı. Galatasaray derbisinde kırmızı kart gören Archie Brown en hırçın isim olurken, 4 sarı kart gören Mason Greenwood ise en fazla sarı kart alan oyuncu olarak kayıtlara geçti.",
+     "points": [
+      "Archie Brown Galatasaray derbisinde kırmızı kart gördü ve PFDK tarafından 3 maçla cezalandırıldı.",
+      "Mason Greenwood ligin ilk bölümünde 4 sarı kart görerek cezalı duruma düştü.",
+      "Teknik direktör Emre Belözoğlu, Kasımpaşa ve Fenerbahçe dönemlerinde toplam 4 sarı kartla cezalı duruma düşen tek teknik adam oldu.",
+      "Milan Skriniar ve Nelson Semedo 3'er sarı kart gördü."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/a288d3/1200/675/0/61/2048/1213?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown-1798362433031.jpg",
+     "time": "2026-12-27T12:07+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/27/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown/4172294"
+      }
+     ]
+    },
+    {
+     "title": "Beşiktaş'ta Ligin İlk Bölümünün En Hırçını Orkun Kökçü Oldu",
+     "orig": "Ligin ilk bölümünde Beşiktaş'ın en hırçını Orkun Kökçü oldu",
+     "key": "Süper Lig'in ilk 16 haftalık bölümünde Beşiktaş'ın en hırçın ismi, 12 maçta gördüğü 6 sarı kartla kaptan Orkun Kökçü oldu.",
+     "summary": "Süper Lig'in 2026-2027 sezonunun ilk 16 haftasında Beşiktaşlı futbolcular toplam 35 sarı kart görürken hiç kırmızı kart görmedi. Siyah-beyazlı takımda kaptan Orkun Kökçü en çok sarı kart gören oyuncu olarak öne çıktı.",
+     "points": [
+      "Orkun Kökçü 12 maçta 6 sarı kart görerek 1 maç cezalı duruma düştü.",
+      "Leandro Trossard 4 sarı kartla Orkun'u takip etti.",
+      "Emirhan Topçu, Amir Murillo ve Salih Özcan 3'er sarı kart gördü.",
+      "Beşiktaş ligin ilk bölümünü hiç kırmızı kart görmeden tamamladı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/462bd1/1200/675/0/0/2048/1153?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu-1798361956649.jpg",
+     "time": "2026-12-27T11:59+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/27/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu/4172244"
+      }
+     ]
+    },
+    {
+     "title": "Kasımpaşa Son 11 Sezonun En İyi 16 Maçlık Performansına İmza Attı",
+     "orig": "Kasımpaşa'nın Süper Lig performansı",
+     "key": "Kasımpaşa, Süper Lig'in ilk 16 haftasında topladığı 28 puanla son 11 sezonun en iyi performansını yakaladı.",
+     "summary": "Trendyol Süper Lig'in ilk bölümünü 28 puanla 7. sırada tamamlayan Kasımpaşa, son 11 sezonun en iyi 16 maçlık performansını sergiledi. İstanbul temsilcisi dış sahada topladığı 16 puanla dikkat çekti.",
+     "points": [
+      "Kasımpaşa ilk 16 maçta 7 galibiyet, 7 beraberlik ve 2 yenilgi aldı.",
+      "Adrian Benedyczak attığı 9 golle takımın en skorer ismi oldu.",
+      "Matei Ilie ve Adrian Benedyczak 16 maçın tamamında görev aldı.",
+      "Takım sezonun ilk bölümünü kırmızı kart görmeden 42 sarı kartla tamamladı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/239ba3/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/kasimpasanin-super-lig-performansi-1798361666283.jpg",
+     "time": "2026-12-27T11:58+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/kasimpasa-son-11-sezonun-en-iyi-16-maclik-performansina-imza-atti/4172301"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/27/kasimpasanin-super-lig-performansi"
+      }
+     ]
+    },
+    {
+     "title": "Fenerbahçe'de Kerem Aktürkoğlu ve Dorgeles Nene İkinci Yarıya Hazırlanıyor",
+     "orig": "Fenerbahçe transferi 'içeriden' yapıyor! Kerem Aktürkoğlu sürprizi",
+     "key": "Fenerbahçe teknik heyeti, ikinci yarıda Kerem Aktürkoğlu'na daha fazla sorumluluk vermeyi ve Dorgeles Nene'yi planlamaya dahil etmeyi hedefliyor.",
+     "summary": "Süper Lig'in ilk yarısında beklentilerin altında kalan Kerem Aktürkoğlu için yeni bir döneme girilirken, performansıyla dikkat çeken Dorgeles Nene takımın gizli silahı konumuna geldi. Teknik direktör Emre Belözoğlu'nun planlamasında iki oyuncunun da ikinci yarıda kritik roller üstlenmesi bekleniyor.",
+     "points": [
+      "Kerem Aktürkoğlu'nun kanatlarda daha fazla sorumluluk alması bekleniyor.",
+      "Dorgeles Nene sürati ve hücumdaki enerjisiyle teknik heyetin elini güçlendirdi.",
+      "Ocak ayından itibaren her iki futbolcunun da takımın en büyük güvencelerinden biri olması hedefleniyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30f716640bbb504c810c19.jpg",
+     "time": "2026-12-27T14:32+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-transferi-iceriden-yapiyor-kerem-akturkoglu-surprizi-43428697"
+      }
+     ]
+    },
+    {
+     "title": "Gaziantep FK'nin Eski Futbolcusu Stephen Bitok Hayatını Kaybetti",
+     "orig": "Gaziantep FK'nin eski futbolcusu hayatını kaybetti",
+     "key": "Gaziantep FK'nin eski futbolcusu Godfrey Stephen Bitok, Nijerya'da antrenmanda fenalaşarak 26 yaşında hayatını kaybetti.",
+     "summary": "Süper Lig ekiplerinden Gaziantep FK'nin eski oyuncusu Godfrey Stephen Bitok, antrenman sırasında fenalaşarak hastaneye kaldırıldı ancak tüm müdahalelere rağmen kurtarılamadı. Vefat haberinin ardından TFF ve Gaziantep FK taziye mesajları yayımladı.",
+     "points": [
+      "Stephen Bitok 26 yaşında vefat etti.",
+      "Futbolcu, 2024-2025 sezonunda Gaziantep FK forması giymişti.",
+      "Ölüm nedeni antrenman sırasında fenalaşması olarak açıklandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/a0dda8/1200/675/0/0/995/560?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/gaziantep-fk-ve-tffden-stephen-bitok-icin-bassagligi-mesaji-1798370742293.jpg",
+     "time": "2026-12-27T14:30+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/27/gaziantep-fknin-eski-futbolcusu-hayatini-kaybetti"
+      }
+     ]
+    },
+    {
+     "title": "Çaykur Rizesporlu Mithat Pala Büyük Takımlara Transfer Hedefini Açıkladı",
+     "orig": "Mithat Pala'dan transfer açıklaması: 'Görüşme gerçekleşecek!'",
+     "key": "Çaykur Rizesporlu futbolcu Mithat Pala, büyük takımlarda oynamak ve A Milli Takım forması giymek istediğini belirtti.",
+     "summary": "Çaykur Rizespor'un başarılı sağ bek oyuncusu Mithat Pala, kariyer hedefi ve transfer iddiaları hakkında açıklamalarda bulundu. Rizespor'un evî olduğunu belirten 26 yaşındaki futbolcu, kulübün menfaatleri doğrultusunda transfer görüşmelerinin gerçekleşebileceğini ifade etti.",
+     "points": [
+      "Mithat Pala'nın en büyük hayallerinden biri A Milli Takım'da oynamak.",
+      "Oyuncu, Rizespor'un razı geleceği bir teklif gelmesi halinde büyük takımlara gitme hedefi olduğunu söyledi.",
+      "Sağ bek pozisyonunda görev yapan Pala, 2026-2027 sezonunda 17 maçta 4 asist üretti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30e7429a08a601f67d6f00.jpg",
+     "time": "2026-12-27T13:27+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/mithat-paladan-transfer-aciklamasi-gorusme-gerceklesecek-43428635"
+      }
+     ]
+    },
+    {
+     "title": "Galatasaray'da İlk Yarıda En Çok Kart Gören Oyuncular Davinson Sanchez ile Roland Sallai Oldu",
+     "orig": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular belli oldu",
+     "key": "Galatasaray'da Süper Lig'in ilk 16 maçlık bölümünde en çok kart gören oyuncular dörder sarı kartla Davinson Sanchez ve Roland Sallai oldu.",
+     "summary": "Süper Lig'in 2026-2027 sezonunun ilk yarısını tamamlayan Galatasaray'da futbolcuların kart istatistikleri belli oldu. Sarı-kırmızılı ekipte 17 futbolcu toplam 3 kırmızı ve 27 sarı kart gördü.",
+     "points": [
+      "Davinson Sanchez ve Roland Sallai dörder sarı kartla cezalı duruma düştü.",
+      "Barış Alper Yılmaz ve Rafael Leao 3'er sarı kart gördü.",
+      "Lesley Ugochukwu, Lucas Torreira ve Abdülkerim Bardakcı kırmızı kart gören isimler oldu.",
+      "Galatasaraylı oyuncular toplam 3 kırmızı ve 27 sarı kart gördü."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/809d3f/1200/675/0/86/2048/1236?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu-1798362537399.jpg",
+     "time": "2026-12-27T12:09+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu"
+      }
+     ]
+    },
+    {
+     "title": "Hull City Sahibi Acun Ilıcalı'dan Fenerbahçe ve Transfer Açıklamaları",
+     "orig": "Acun Ilıcalı'dan Fenerbahçe itirafı: Elimden ne geliyorsa yaparım",
+     "key": "Acun Ilıcalı, Fenerbahçe'ye olan sevgisi için \"Elimden ne geliyorsa yaparım\" derken Hull City'de devre arasında 2-3 transfer yapacaklarını açıkladı.",
+     "summary": "İngiltere Premier Lig ekiplerinden Hull City'nin sahibi Acun Ilıcalı, takımının performansından memnun olduklarını ve hedeflerinin ligde kalıcı olmak olduğunu belirtti. Fenerbahçe'ye olan bağlılığına da değinen Ilıcalı, sarı-lacivertli kulüp için her zaman elinden geleni yapmaya hazır olduğunu ifade etti.",
+     "points": [
+      "Hull City sezon başında yaptığı transferleri sıfır hatayla geçti.",
+      "Devre arasında kadro derinliği için orta saha ağırlıklı 2-3 transfer planlanıyor.",
+      "Acun Ilıcalı takımın Premier Lig'de beklentilerin 10 puan üzerinde performans gösterdiğini söyledi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30d491640bbb504c810ba8.jpg",
+     "time": "2026-12-27T12:06+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/acun-ilicalidan-fenerbahce-itirafi-elimden-ne-geliyorsa-yaparim-43428543"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siyaset",
+   "name": "Siyaset",
+   "color": "#5b8def",
+   "pulse": [
+    2,
+    0,
+    2,
+    2,
+    2,
+    0,
+    2,
+    2,
+    1,
+    1,
+    0,
+    0,
+    0,
+    5,
+    0,
+    1,
+    5,
+    3,
+    3,
+    7,
+    8,
+    10,
+    4,
+    5
+   ],
+   "stories": [
+    {
+     "title": "KKTC Basbakanı Ünal Üstel, 2 milyon dolarlık rüşvet iddiasını yalanladı",
+     "orig": "KKTC’de 2 milyon dolarlık rüşvet iddiasına Başbakan Üstel’den Yanıt! Hem yalanladı hem 16 aylık gecikmeyi açıkladı",
+     "key": "Başbakan Ünal Üstel, Ercan Havalimanı işletmecisi Emrullah Turanlı'nın 2 milyon dolarlık rüşvet talebi iddialarını tamamen iftira olarak nitelendirip yalanladı.",
+     "summary": "KKTC Başbakanı Ünal Üstel, Ercan Havalimanı işletmecisi Emrullah Turanlı'nın kendisine yönelik 2 milyon dolarlık rüşvet talebi iddialarına yanıt verdi. İddiaların iftira olduğunu belirten Üstel, elinde belge veya ses kaydı bulunanları adli mercilere başvurmaya çağırırken, havalimanı taksit ödemelerinin 16 ay gecikmeli başladığını tespit ettiklerini açıkladı.",
+     "points": [
+      "Emrullah Turanlı'nın iddiaları Başbakan Ünal Üstel tarafından yalanlandı.",
+      "Ercan Havalimanı denetimlerinde taksit ödemelerine 16 ay gecikmeli başlandığı tespit edildi.",
+      "Sayıştay incelemeleri 2023 yılında başladı.",
+      "2025 yılında devlet kurumlarının denetimleri sonucunda tahakkuk ve tebligat işlemleri yapıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/84470aac-63d6-4bcf-8748-67c12a11c5a5.jpg",
+     "time": "2026-12-27T14:54+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/dunya/kktc-de-2-milyon-dolarlik-rusvet-iddiasina-basbakan-ustel-den-yanit-hem-yalanladi-hem-16-aylik-gecikmeyi-acikladi-2568442"
+      }
+     ]
+    },
+    {
+     "title": "Bakan Yumaklı, Van'da depremzedeleri ve hasar gören ahırları ziyaret etti",
+     "orig": "Bakan Yumaklı, Van'da depremden etkilenen aileleri ziyaret etti",
+     "key": "Tarım ve Orman Bakanı İbrahim Yumaklı, Van'ın Muradiye ilçesinde depremden etkilenen aileleri ziyaret ederek çalışmaların süreceğini belirtti.",
+     "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Van'ın Muradiye ilçesinde 20-21 Aralık tarihlerinde meydana gelen depremlerden etkilenen Köşk Mahallesi'nde vatandaşları ziyaret etti. Konteynerlerde kalan ailelerin taleplerini dinleyen Yumaklı, hayvan çadırları ve konteynerlerin en geç salı gününe kadar tamamlanacağını bildirdi.",
+     "points": [
+      "Van'da 20 ve 21 Aralık tarihlerinde 5,7 ve 5,4 büyüklüğünde depremler meydana geldi.",
+      "Depremzedeler için hayvan çadırları ve konteyner kurulumlarının en geç salı gününe kadar tamamlanacağı açıklandı.",
+      "Ahırlarla ilgili AFAD çalışmalarının eylül sonuna kadar bitirilmesi planlanıyor.",
+      "Ziyarette Bakan Yumaklı'ya Aile ve Sosyal Hizmetler Bakan Yardımcısı Adil Çalışkan ve AFAD Başkanı Önder Bozkurt eşlik etti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/bakan-yumakli-deprem-bolgesi-aa-2513382.jpg",
+     "time": "2026-12-27T14:51+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/bakan-yumakli-vanda-depremden-etkilenen-aileleri-ziyaret-etti-968041.html"
+      }
+     ]
+    },
+    {
+     "title": "Ekrem İmamoğlu'ndan Bakanlar Işıkhan ve Gürlek'e 'organik kabine' tepkisi",
+     "orig": "İmamoğlu'ndan Vedat Işıkhan ve Akın Gürlek'e 'organik kabine' göndermesi: 'Biri bilgisayar ekranına, diğeri elindeki kâğıda bakıyor...'",
+     "key": "Ekrem İmamoğlu, Vedat Işıkhan ve Akın Gürlek'in açıklamaları sırasında metinlere bakmalarını eleştirerek iktidarın ekonomi ve adalet politikalarına tepki gösterdi.",
+     "summary": "Silivri'de tutuklu bulunan İBB Başkanı Ekrem İmamoğlu, Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan ile Adalet Bakanı Akın Gürlek'in açıklamalarını eleştirdi. Bakanların temel açıklamaları okurken ekran veya kağıda bakmasını sorgulayan İmamoğlu, milyonlarca çalışanın açlık sınırının altında yaşadığını belirterek ekonomik ve hukuki güvence vurgusu yaptı.",
+     "points": [
+      "İmamoğlu, Vedat Işıkhan'ın asgari ücreti açıklarken bilgisayar ekranına bakmasını eleştirdi.",
+      "Adalet Bakanı Akın Gürlek'in masumiyet karinesini söylerken elindeki kağıda bakması tepki çekti.",
+      "Türkiye'de asgari ücret ve hemen üzerinde ücret alan yaklaşık 10 milyon çalışan bulunduğu ifade edildi.",
+      "İmamoğlu, 'Hukukun üstünlüğü bereket demektir, adaletsizlik ise sefalet' dedi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/12c107a9-d52f-4f56-8b81-6df00cbf1b22.png",
+     "time": "2026-12-27T14:43+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/imamoglu-ndan-vedat-isikhan-ve-akin-gurlek-e-organik-kabine-gondermesi-biri-bilgisayar-ekranina-digeri-elindeki-kagida-bakiyor-2568441"
+      }
+     ]
+    },
+    {
+     "title": "İzmir Barometresi anket sonuçları açıklandı: YENİ Parti birinci parti oldu",
+     "orig": "İzmir'de son seçim anketi açıklandı: Zirvedeki parti fark attı!",
+     "key": "Bayetav'ın İzmir anketine göre YENİ Parti, kararsızlar dağıtıldığında yüzde 38,6 oy oranıyla birinci parti oldu.",
+     "summary": "Batı Anadolu Eğitim ve Araştırma Vakfı'nın hazırladığı İzmir Barometresi'nin dokuzuncu sayısı yayımlandı. Kasım ayında 30 ilçede bin 44 kişiyle yapılan araştırmada YENİ Parti, AKP'nin 11,6 puan önünde yer alarak birinci parti konumunu korudu.",
+     "points": [
+      "Anket kasım ayının ilk iki haftasında 30 ilçede bin 44 kişiyle yapıldı.",
+      "Kararsızlar dağıtılmadan önce YENİ Parti yüzde 31,2, AKP yüzde 21,8, kararsızlar ise yüzde 19,1 oranında ölçüldü.",
+      "Kararsızlar dağıtıldığında YENİ Parti yüzde 38,6, AKP ise yüzde 27 oy aldı.",
+      "YENİ Parti'nin yaz aylarındaki yüzde 47'lik oy oranına göre 8,4 puan gerilediği görüldü."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/2330fdc7-8a86-42ec-96a8-854f8e077880.png",
+     "time": "2026-12-27T14:15+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/izmir-de-son-secim-anketi-aciklandi-zirvedeki-parti-fark-atti-2568437"
+      }
+     ]
+    },
+    {
+     "title": "AK Parti MYK toplantısında emekliye zam ve terörsüz Türkiye süreci görüşülecek",
+     "orig": "AK Parti'de kritik MYK toplantısı: Emekliye refah payı, Terörsüz Türkiye, Made in EU, S-400…",
+     "key": "Başkan Erdoğan'ın başkanlığında toplanacak AK Parti MYK'da emekliye kademeli seyyanen zam ve iç-dış politika başlıkları ele alınacak.",
+     "summary": "Başkan Recep Tayyip Erdoğan, partisinin 2026 yılındaki son Merkez Yürütme Kurulu toplantısına başkanlık edecek. Toplantının ana gündem maddeleri arasında emekli maaşlarına yönelik kademeli seyyanen zam düzenlemesi, terörsüz Türkiye süreci, AB'nin Made in EU düzenlemesi ve S-400'lerin satış süreci yer alıyor.",
+     "points": [
+      "Emekli maaşlarına enflasyon farkına ek olarak prim gün sayılarına göre kademeli seyyanen zam yapılması seçeneği değerlendirilecek.",
+      "PKK'nın silah bırakma adımları ve Terörsüz Türkiye süreci masaya yatırılacak.",
+      "AB'nin Made in EU düzenlemesine karşı otomotiv sektörü ve ihracatı için alınacak önlemler görüşülecek.",
+      "S-400 hava savunma sistemlerinin üçüncü bir ülkeye satışına ilişkin temaslar ve F-35 süreci ele alınacak."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/80dfad/1200/675/0/0/864/486?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/ak-partide-kritik-myk-toplantisi-emekliye-refah-payi-terorsuz-turkiye-made-in-eu-s-400-1798369236956.jpg",
+     "time": "2026-12-27T14:00+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2026/12/27/ak-partide-kritik-myk-toplantisi-emekliye-refah-payi-terorsuz-turkiye-made-in-eu-s-400"
+      }
+     ]
+    },
+    {
+     "title": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı başvuruları ne zaman bitiyor",
+     "orig": "Sağlık Bakanlığı işçi alımı sonuçları ne zaman açıklanacak? Asıl ve yedek liste ne zaman yayımlanacak?",
+     "key": "Sağlık Bakanlığının 8 bin 939 sürekli işçi alımı başvuruları 28 Aralık 2026 Pazartesi günü sona eriyor.",
+     "summary": "Sağlık Bakanlığının taşra teşkilatında görevlendirmek üzere alacağı 8 bin 939 sürekli işçi için başvuru süreci tamamlanıyor. İŞKUR üzerinden yapılan başvuruların ardından noter kurasının 2 Şubat 2027 tarihinde Ankara'da yapılması planlanıyor.",
+     "points": [
+      "Başvurular 22 Aralık 2026 tarihinde başladı ve 28 Aralık 2026 Pazartesi günü sona eriyor.",
+      "Noter kurasının 2 Şubat 2027 tarihinde 09.00-18.00 saatleri arasında Ankara'da yapılması öngörülüyor.",
+      "Alımlar temizlik görevlisi (7.209 kişi), silahsız güvenlik görevlisi (874 kişi) ve klinik destek elemanı (856 kişi) kadrolarında yapılacak.",
+      "İşçi alımlarında KPSS şartı aranmıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/30228cde-937d-4993-b8a7-732ea3dc29e9.jpg",
+     "time": "2026-12-27T13:35+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/saglik-bakanligi-isci-alimi-sonuclari-ne-zaman-aciklanacak-asil-ve-yedek-liste-ne-zaman-yayimlanacak-2568431"
+      }
+     ]
+    },
+    {
+     "title": "İYİ Parti'den Çin'in Uygur Türkçesi kararına tepki ve Dışişleri'ne çağrı",
+     "orig": "Buğra Kavuncu'dan, Çin'e 'Uygur Türkçesi' tepkisi: Dışişleri Bakanlığı'na çağrı yaptı",
+     "key": "Buğra Kavuncu, Çin'in Uygur Türkçesinin kullanımını sınırlayan yeni dil düzenlemesine tepki göstererek Dışişleri Bakanlığı'nı göreve çağırdı.",
+     "summary": "İYİ Parti Sözcüsü Buğra Kavuncu, Çin yönetiminin Doğu Türkistan'da 1 Ocak 2027 itibarıyla yürürlüğe koyacağı yeni dil düzenlemesinin Uygur Türkçesinin hukuki statüsünü ortadan kaldırmayı amaçladığını belirtti. Kavuncu, Dışişleri Bakanlığı'nın muhataplarına gerekli soruları sormasını umduğunu ifade etti.",
+     "points": [
+      "Çin yönetimi Doğu Türkistan'da 1 Ocak 2027 itibarıyla yeni bir dil düzenlemesini yürürlüğe koyacak.",
+      "Düzenlemenin eğitimden kamuya Uygur Türkçesinin kullanımını sınırlandırması öngörülüyor.",
+      "Buğra Kavuncu, Çin'deki durumu iddia edilenin aksine savunan yaklaşımları eleştirdi.",
+      "İYİ Parti'nin konunun takipçisi olacağı belirtildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/798ee309-429b-4527-a9e6-8733fa2bcb88.jpg",
+     "time": "2026-12-27T13:35+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/bugra-kavuncu-dan-cin-e-uygur-turkcesi-tepkisi-disisleri-bakanligi-na-cagri-yapti-2568432"
+      }
+     ]
+    },
+    {
+     "title": "YENİ Partili Özgür Karabat'tan AKP iktidarının 24 yıllık ekonomi bilançosu eleştirisi",
+     "orig": "AKP'nin 24 yıllık bilançosu... YENİ Partili Karabat, 15 maddede anlattı: Halk borçlanıyor, cezaevleri doluyor!",
+     "key": "Özgrü Karabat, AKP iktidarının milli gelir artışı söylemlerini eleştirerek halkın borçlandığını ve gelir adaletsizliğinin arttığını belirtti.",
+     "summary": "YENİ Parti Genel Başkan Yardımcısı Özgür Karabat, AKP iktidarının ekonomi politikalarını 15 maddede değerlendirdi. Milli gelir ve kişi başı gelir artışıyla övülen tabloda halkın yoksullaştığını, işçi ve emeklilerin gelirlerinin milli gelirin çok gerisinde kaldığını savundu.",
+     "points": [
+      "2026 yılında milli gelirin 1,8 trilyon doları, kişi başına milli gelirin ise 20 bin doları aşacağı açıklamaları eleştirildi.",
+      "2026'nın ilk 11 ayında enflasyon yüzde 28,94, dolar kurundaki artış ise yüzde 18,38 olarak gerçekleşti.",
+      "Yıllık net gelirler kişi başına milli gelire göre hesaplandığında asgari ücretli 336 bin 906 TL, en düşük emekli ise 261 bin 312 TL gelir elde etti.",
+      "Karabat, yüksek gelirli ülke olmakla gelişmiş ülke olmanın aynı şey olmadığını vurguladı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/0f9e9558-6620-4592-84b6-32f5567c44eb.png",
+     "time": "2026-12-27T13:26+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/akp-nin-24-yillik-bilancosu-yeni-partili-karabat-15-maddede-anlatti-halk-borclaniyor-cezaevleri-doluyor-2568429"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim",
+   "name": "Bilim",
+   "color": "#9b6bdc",
+   "pulse": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    3,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    2,
+    1,
+    0
+   ],
+   "stories": [
+    {
+     "title": "Hayvanlarda sinir sistemi omurgasızlar ve omurgalılarda nasıl farklılaşır",
+     "orig": "Hayvanlarda Sinir Sistemi Nasıl Farklılaşır? Omurgasız ve Omurgalılarda Yapı Nasıldır?",
+     "key": "Hayvanlarda sinir sistemi, nöronların ve glia hücrelerinin organizmanın vücut planına göre farklı biçimlerde örgütlenmesiyle çeşitlenen bir iletişim ağıdır.",
+     "summary": "Hayvanlardaki sinir sistemi çeşitliliği, nöronların ve glia hücrelerinin yapısal ayrışmalarına dayanmaktadır. Nöronu bulunmayan deniz süngerlerinden omurgalıların merkezi sinir mimarisine kadar farklı gruplarda sinir ve uyartı mekanizmaları karşılaştırmalı olarak incelenmektedir.",
+     "points": [
+      "Santiago Ramón y Cajal, 12 Aralık 1906 tarihindeki Nobel konuşmasında sinir hücrelerinin morfolojik birimler olduğunu savunmuştur.",
+      "Bir nöron diğer hücrelerle sinaps adı verilen özelleşmiş bağlantı noktaları aracılığıyla iletişim kurar.",
+      "Nöronda aksiyon potansiyeli olarak ortaya çıkan elektriksel akım uyartı (impuls) adını alır.",
+      "Uyaranın şiddeti, nöronun belirli bir süre içinde ardı ardına ürettiği aksiyon potansiyellerinin sıklığında kodlanır."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/f16b1ff0-a427-40a4-8ed9-b017b4a384b9.jpeg",
+     "time": "2026-12-27T13:00+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/hayvanlarda-sinir-sistemi-nasil-farklilasir-omurgasiz-ve-omurgalilarda-yapi-nasildir-24484"
+      }
+     ]
+    },
+    {
+     "title": "Türkiye de üniversitelerde yapay zeka temalı proje sayısı 4 bine yaklaştı",
+     "orig": "Üniversitelerde yapay zeka temalı proje sayısı 4 bine yaklaştı",
+     "key": "Türkiye'deki üniversitelerde 2025 yılında yürütülen yapay zeka temalı proje sayısı 3 bin 985'e ulaştı.",
+     "summary": "YÖK'ün 2026 Üniversite İzleme ve Değerlendirme Genel Raporu'na göre, geçen yıl 171 üniversitede binlerce yapay zeka projesi hayata geçirildi. En çok yapay zeka projesi yürüten üniversite Selçuk Üniversitesi oldu.",
+     "points": [
+      "2025'te 171 üniversitede toplam 3 bin 985 yapay zeka projesi yürütüldü.",
+      "Yapay zeka proje sayısında sırasıyla Selçuk Üniversitesi, İTÜ, Erciyes Üniversitesi, Kocaeli Üniversitesi ve Fırat Üniversitesi öne çıktı.",
+      "94 üniversitede uluslararası destekli 1627, 111 üniversitede ulusal destekli 2 bin 235 AR-GE projesi yürütüldü.",
+      "Doktoralı araştırmacı sayısı 75 üniversitede 640'a yükseldi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/27/thumbs_b_c_d19663870512388d2a549a8d1626f5c8.jpg",
+     "time": "2026-12-27T12:01+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti/4172309"
+      }
+     ]
+    },
+    {
+     "title": "Girişim ekosisteminde 2027 yılının yatırım rotası yapay zeka olacak",
+     "orig": "Girişim ekosisteminde 2027'nin yatırım rotası yapay zeka olacak",
+     "key": "Girişim ekosisteminde 2027 yılında yapay zeka, robotik ve derin teknoloji alanlarının yatırımcıların ilgisini çekmesi bekleniyor.",
+     "summary": "2027 yılında yatırımcıların güçlü teknoloji altyapısına, sürdürülebilir gelir modeline ve küresel büyüme potansiyeline sahip girişimlere odaklanacağı öngörülüyor. Uzmanlar, yapay zeka ve robotik teknolojilerin yanı sıra finans, sağlık ve siber güvenlik gibi alanların öne çıkacağını belirtiyor.",
+     "points": [
+      "2026'nın üçüncü çeyreğinde startup ekosisteminde 115,1 milyon dolar yatırım gerçekleşti.",
+      "Yabancı yatırımcılar işlem hacminin yüzde 79'unu oluşturdu.",
+      "Ocak-eylül döneminde yapay zeka ve oyun sektörü yatırımcıların ilgisinin yoğunlaştığı iki alan oldu.",
+      "2027'de endüstriyel yapay zeka, robotik, derin teknoloji, finans, sağlık ve lojistik alanları öne çıkacak."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/27/thumbs_b_c_e19afeb8df909e5609a2b99a934b223b.jpg",
+     "time": "2026-12-27T11:57+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/girisim-ekosisteminde-2027nin-yatirim-rotasi-yapay-zeka-olacak/4172300"
+      }
+     ]
+    },
+    {
+     "title": "Taykonot Cu Yangcu Çin in uzayda en uzun süre kalma rekorunu kırdı",
+     "orig": "Taykonot Cu Yangcu, Çin'in \"uzayda en uzun süre kalma\" rekorunu kırdı",
+     "key": "Taykonot Cu Yangcu, Tiengong Uzay İstasyonu'nda 217 günü tamamlayarak Çin'in uzayda en uzun süre kalma rekorunu kırdı.",
+     "summary": "Şıncou-23 göreviyle uzaya giden 40 yaşındaki taykonot Cu Yangcu, istasyondaki süresini uzatarak önceki rekoru geride bıraktı. Cu, uzayda uzun kalmanın insan bedenine etkilerini inceleyen araştırma kapsamında istasyonda bir yılı tamamlayacak.",
+     "points": [
+      "Cu Yangcu, Tiengong Uzay İstasyonu'nda 217 günü tamamladı.",
+      "Önceki rekor 31 Ekim 2025 ile 29 Mayıs 2026 arasında 210 gün kalan Cang Lu, Vu Fey ve Cang Hongcang'a aitti.",
+      "Cu Yangcu seferin uçuş mühendisliği ve komutanlığı görevlerini üstlendi.",
+      "Uzayda en uzun kalış rekoru 437 gün ile Rus kozmonot Valeri Polyakov'a ait."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/27/thumbs_b_c_96e94edbcc72d2e335daa0c90c8efee0.jpg",
+     "time": "2026-12-27T10:38+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/taykonot-cu-yangcu-cinin-uzayda-en-uzun-sure-kalma-rekorunu-kirdi/4172222"
+      }
+     ]
+    },
+    {
+     "title": "Çin de yapay zeka talebi elektronik ve yüksek teknoloji imalatında karları artırdı",
+     "orig": "Çin'de yapay zeka talebi elektronik ve yüksek teknoloji imalatında karlılığı artırdı",
+     "key": "Çin'de yapay zeka donanım talebindeki artış, elektronik ve yüksek teknoloji imalatı yapan sanayi şirketlerinin karlarını hızlı şekilde artırdı.",
+     "summary": "Çin Ulusal İstatistik Bürosu verilerine göre, ocak-kasım döneminde sanayi işletmelerinin toplam karı geçen yıla göre yüzde 14,8 arttı. Artışa en büyük katkıyı bilgisayar, iletişim ve elektronik donanım imalatı sektörleri sağladı.",
+     "points": [
+      "Yıllık cirosu 20 milyon yuanın üzerindeki sanayi işletmelerinin toplam karı ocak-kasım döneminde yüzde 14,8 arttı.",
+      "Madencilikte karlar yüzde 38,3, imalat sanayisinde yüzde 16,4 yükseldi.",
+      "Elektronik imalatında karlılık yıllık bazda yüzde 100 artış gösterdi.",
+      "Demir dışı metal madenciliği ve işleme sanayisinde karlılık yüzde 62,4 arttı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/27/thumbs_b_c_f0a5d28a6263ec10d9a1e35ba4900e0a.jpg",
+     "time": "2026-12-27T10:10+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/cinde-yapay-zeka-talebi-elektronik-ve-yuksek-teknoloji-imalatinda-karliligi-artirdi/4172196"
+      }
+     ]
+    },
+    {
+     "title": "Gazların özellikleri nelerdir ve kinetik moleküler teori gaz davranışını nasıl açıklar",
+     "orig": "Gazların Özellikleri Nelerdir? Kinetik Moleküler Teori Gaz Davranışını Nasıl Açıklar?",
+     "key": "Gazların davranışı taneciklerin boyut değiştirmesiyle değil, kelvin sıcaklığıyla orantılı kinetik enerjileri ve çarpışmaları ile belirlenir.",
+     "summary": "Gazlar kütleye sahiptir, sabit şekilleri yoktur, konuldukları kabı tamamen doldurur ve kolayca sıkıştırılabilir. Kinetik moleküler teori, gazların bu makroskobik davranışlarını görünmeyen taneciklerin hareketleri ve aralarındaki boşluklar üzerinden açıklar.",
+     "points": [
+      "Standart açık hava basıncı 1 atm = 101.325 Pa = 760 torr olarak ifade edilir.",
+      "Açık hava basıncı barometre, kapalı kaplardaki gaz basıncı manometre ile ölçülür.",
+      "James Clerk Maxwell 1860 tarihli çalışmasında gazların dinamik teorisini esnek kürelerin hareketleri üzerinden ele almıştır.",
+      "Gazların sıkıştırılabilirliği, tanecikler arasında bulunan geniş boşluklarla açıklanır."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/3c0d0235-2cb7-47b2-a6c5-ebf7cccabab5.jpeg",
+     "time": "2026-12-27T10:00+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/gazlarin-ozellikleri-nelerdir-kinetik-molekuler-teori-gaz-davranisini-nasil-aciklar-24450"
+      }
+     ]
+    },
+    {
+     "title": "Düzlem aynada görüntü nasıl oluşur ve görüntü özellikleri nelerdir",
+     "orig": "Düzlem Aynada Görüntü Nasıl Oluşur? Düzlem Aynada Görüntünün Özellikleri Nelerdir?",
+     "key": "Düzlem aynada görüntü, cisimden gelip yansıyan ışınların geri uzantılarının kesişmesiyle sanal ve düz olarak oluşur.",
+     "summary": "Işığın yansıma prensibi yalnızca aynalarda değil, kitap sayfası veya yaprak gibi cisimlerde de gerçekleşir. Yansıma türleri, yüzeyin mikroskobik ölçekteki düzgünlüğüne bağlı olarak düzgün yansıma ve dağınık yansıma şeklinde ayrılır.",
+     "points": [
+      "Düzlem ayna, düz bir cam yüzeyin ince bir metal filmle kaplanmasıyla üretilir.",
+      "Durgun su yüzeyleri ve alüminyum folyo düzgün yansımanın net örnekleridir.",
+      "Işığın çarptığı yüzeyden farklı yönlere rastgele dağılmasına dağınık yansıma denir.",
+      "Cisimlerin görünmesini sağlayan temel mekanizma dağınık yansımadır."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/f85f7a0e-e317-43bd-857c-141ffd5bb033.jpeg",
+     "time": "2026-12-27T04:59+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/duzlem-aynada-goruntu-nasil-olusur-duzlem-aynada-goruntunun-ozellikleri-nelerdir-24551"
+      }
+     ]
+    },
+    {
+     "title": "Işığın yayılma özellikleri nelerdir ve ışık neden doğrusal yayılır",
+     "orig": "Işığın Yayılma Özellikleri Nelerdir? Işık Neden Doğrusal Yayılır?",
+     "key": "Işık, homojen ve saydam bir ortamda elektromanyetik ışıma olarak doğrusal yollar boyunca ilerler.",
+     "summary": "Elektromanyetik dalgalar olan ışık, maddesel bir taşıyıcıya ihtiyaç duymadan uzay boşluğunda yayılabilir. James Clerk Maxwell'in kuramsal temellerini attığı elektromanyetik dalga teorisi Heinrich Hertz'in deneyleriyle doğrulanmıştır.",
+     "points": [
+      "Işık ilerlemek için havaya veya suya ihtiyaç duymaz, elektrik ve manyetik alanların salınımıyla yayılır.",
+      "Boşluktaki ışık hızı saniyede tam 299.792.458 metredir.",
+      "Dalganın yayılma hızı dalga boyu ve frekansa bağlıdır.",
+      "Işık hem sürekli dalga hem de foton adı verilen ayrık enerji paketleri özelliği gösterir."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/fb998df9-b279-4d88-bf47-ca74f01a83fa.jpeg",
+     "time": "2026-12-27T03:19+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/isigin-yayilma-ozellikleri-nelerdir-isik-neden-dogrusal-yayilir-24550"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
