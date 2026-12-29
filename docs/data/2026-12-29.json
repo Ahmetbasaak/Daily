@@ -1,0 +1,1861 @@
+{
+ "date": "2026-12-29",
+ "generated": "2026-12-29T06:40+03:00",
+ "diag": {
+  "ai": "ok",
+  "notes": [],
+  "texts": "50/52",
+  "google": "0/12"
+ },
+ "topics": [
+  {
+   "id": "trabzonspor",
+   "name": "Trabzonspor",
+   "color": "#c4284f",
+   "pulse": [
+    3,
+    2,
+    1,
+    1,
+    2,
+    4,
+    9,
+    9,
+    16,
+    5,
+    9,
+    4,
+    5,
+    8,
+    5,
+    32,
+    7,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "stories": [
+    {
+     "title": "Metehan Mimaroğlu Trabzonspor'a Veda Etti",
+     "orig": "Trabzonspor'da Metehan Mimaroğlu ayrılığı resmileşti",
+     "key": "Trabzonspor'da forma şansı bulmakta zorlanan Metehan Mimaroğlu takımdan ayrıldığını duyurdu.",
+     "summary": "Sezon başında Gençlerbirliği'nden Trabzonspor'a transfer olan Metehan Mimaroğlu, sosyal medya hesabından bir veda mesajı yayımlayarak takımdan ayrıldığını açıkladı. 32 yaşındaki kanat oyuncusu, bordo-mavili formayla bu sezon ligde yalnızca 5 maçta görev alabilmişti. Mimaroğlu paylaştığı mesajda camiaya ve Trabzon halkına teşekkür etti.",
+     "points": [
+      "32 yaşındaki sol kanat oyuncusu sezon başında Gençlerbirliği'nden bedelsiz transfer edilmişti.",
+      "Trendyol Süper Lig'de bordo-mavili formayla 5 maçta görev aldı ve 1 asist yaptı.",
+      "Ayrılık kararını kişisel sosyal medya hesabından yaptığı veda paylaşımıyla duyurdu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iaaspr.tmgrup.com.tr/562924/1200/1200/0/0/900/900?u=https://iaspr.tmgrup.com.tr/2026/12/28/trabzonsporda-metehan-mimaroglu-ayriligi-resmilesti-1798486174951.jpeg",
+     "time": "2026-12-28T23:58+03:00",
+     "sources": [
+      {
+       "name": "Olay Gazetesi Bursa",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGY3Jzd2Y1ejJKUFlJYWl0M093bHNxRlRIQnlqcnlIdk8wM1RXbU9qaHF4RHRzQmlpWEI0c1ZuYzdBUVRGNXBWbVJhRXpsSkM3Z3dzNDNQZjVVLUpOR1FFQW5fUy1NZVFFY05Bczh1MNIBd0FVX3lxTE1RbVRqSGthWVBtelNla2djb0NiWXlSTVU2RDZiMkxNQ0pTVzcyNEQ5YU1DdUtSRUo4LTFFNER6RUMzY0tDbV93aTZnTHQzeEFCNGpwUE9KVVd2VWRJUElBanRBVTVvYzRwSFBjQUNkMzBQZ0daSldZ?oc=5"
+      },
+      {
+       "name": "Ege'de Sonsöz",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdXJla1FZVGhOMk9UakkxY01uQ0ZFTWREM0NfVW0yNkFzTlVHc1h3ODdtWEhNc25kcUowYjVYSHRrMm5udEk3b2cwb19UeVZhSHZuUEN0cy04VlFlV2NPdnY4NEJxZVB2SmwxYkMySWY0S1BI?oc=5"
+      },
+      {
+       "name": "Haber Global",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUW1HNTk3d3p3OWtGcU14NFB6RGJfcEIyZlEyZDJlZmcxeGVYMUVrVEEyc2U5elFKOVl4b2xzRVV6blNIWHZVeUNqajNTMElKOHdvQWxJbDAtOHhyWDJ3X2RWbjVhZ3JXSDNmdG5fX2NQaU4xUlBxa1BCNkw5cTdKZkdLVFNFQ080X2c3TWZMd1doNy1VYk9sckZYdjI1SlRM?oc=5"
+      },
+      {
+       "name": "Fotospor",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa3Z3bDRwRlE1MFZrdGt1Tm8yY09ObUtxZjRKd0F6RDlaSnB0dlprZTAtX0MzeTNzN05RcHNQeXRwWkVPTDBLcUlNN1d5Y3pLS0JLb09KcGtFYjVGaVdrUjJxZzBYdllrWkZLQ2c2VHJhNTJOOGUyNWtaV0w2YnVRYkMwd2JGS1p3WHhJcy1LTVBWWXVLYW5vaml3?oc=5"
+      },
+      {
+       "name": "Türkiye Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFZYUEE4dW9SaWlEVWhOdlFUcVBPZG55XzlaVzZJYzdNN2VpdVBQS3lTSVc3c1BkX0JTcnFQdk1hdVB1QzFZQnI4LUs0N3haSkRSQWlWejZtaC1Sc3ZFelQ2bXl0TlpZa09vZ0NTcGJFTWVUX0NaWERGSUtWS3ozcE1Qdmhzd2hJX1drdUtOdU1Db1dVODJrdXp6bXl0ODROc1E?oc=5"
+      },
+      {
+       "name": "CNN Türk",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTBzczNxMFIzX1lnM0l2QnI0b2x4YkZpRTZIVDg3U2dSMGsxeDNDVjRmMjN0MTdnOERXZXdOamJxQjN5d0JfMzBoTnVKOENMTkJqV0cwVHVBc0g2dFBQeWdmaThIWG8xdk5Hb0hlb2ZRVHZ4N1FJRnp1dUJ1SmxPSFZ2bTVVY0h3cHFSMQ?oc=5"
+      },
+      {
+       "name": "Haberler",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWlJMnhUd3dxOTd3VkNsMVc5cFNCdVdWdDhWcDBtc0xxYjlqZ2ZPM09nWDFmcmNkVDBNUGdTcnBBeVpBWUFfdHBTT3FiR21mYlZUWjk2ZndlbVVvOC15dVFrdmFUTjhQRjFuSkFGclA1MTA2SjJmenhFMVV5ZzA4Ni0xbXo5ZUFQS1BXSlVWTdIBjgFBVV95cUxNMDV1aE03RlNLQ0dXZFBVazZfUE9sOVhsakFIQ3BHQzZ4WnBLM0xRZFVxaElwLTVtcl9SMHdWeDBIdE9OTEdzaXFBYy10bjFValJqdXJxWS1PNmxheDZzdkJmY0ZMT1VWQ0RhSmRvZU40dXFKb0plVC1rUVVIUk5Oa1FUb05ORi1wQlN2ZkJB?oc=5"
+      },
+      {
+       "name": "Nefes Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1kxM0ZVeWZpR0UtT2hwTU44N3M4RkZiVHFGVVltQ1ZwTWlMWmhVam5NeEp2d2xrcFM0RDgxT2FQdzJRU19KVzlpR3JsdHBDRloyR194dGNCaDlSamhsanBlc25hUVhUcTRPTjFYdmxmZU0xUXpUNVdOR29MQ3p2d3dCRlRsb3d0TktBcQ?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYkdJTm1oVzM3di1EN3hwVl9ydmp0ZzRIWjh3d2g5ZkVmenIwd05YOUVTSTBjcjdJSTJJWHJQNnI0UXBIRU5YZ2J4M1RZZTFDME4wamxHdk5YdHVJRkRZRXltZEpLVnpXaXB4WWFrNU9iYjhGLVhyRUtMLXBrcVVPR252bW9xMWJnOWJ3UDFUdzRGYXltUVkwSkFFakZpT3ow0gGmAUFVX3lxTE85bWcxSkFlRndEYWg0NXBkQVQ3Wm9yTTdUOWRaa0J2TnZEcmNQUjgwMXVKYlp3TzVCWUZ1cDZiVUNsOFYtNHRnVEdUbVlaNFlNT0J2Vlh4WlR4VGRvdGtZaXIwcmEtcTZFLWRTOFlyUnp2ZzhCd205SGVuZGVnVm1pbEcyVmhDbGdvY0JKaHRLeTZKTmNKT1gxenRadTB6Zk1sUGpfbWc?oc=5"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnFWd20wSEVuWlJfck1rVDRUR0Zwa1RSM083cGNkQ0FyLUdmUUd0eWFmcGs1eG1qSkZ2T2JfZE9kam5sSFo1OFNrbkNudnZYeUlFc0lCOTNjVXduMjRjT2hXVno2Ymt2YmM3MnBaMmRZbWFSNDM0bWxIRGRsaXNVaEd0RFJWNFRiMU53WG51YnEyRDR1S2tmMXRscVd2bXM3ZHZXQkt0RmF3aGFib3YwbGVUQQ?oc=5"
+      },
+      {
+       "name": "Fotomaç",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEE0SE9DLUZoMDRac0g3LTlTQ21GbnpwdUtuTUpySWpuT19SWHhQSWRrd3BTRkJGeG1nQnJYN3RrNXFmUWlrcmtaQm4tdnJIUDRUeVp0cmNBTF9qNWJJS0VvcXpCanVIZmEzVlpJUVVHeXVCYjdtMmtGX0Y0TmxiLTktQ0JNX0VuYWdjR0RyMUpPVVho0gGaAUFVX3lxTFAtbmU4ZHdWcTZyaVNyQ1BmT3VjaXk4VDdvejJwQ2pfWTlCYXpCd0M0QTN4TGI4YlpUVEZOUTVtbXJjbWwxenlwajhIMzFSalRkVEMtVFFDdXZvUXd5Q25GQzl1RnBjUDZkdVJMbTJWdjJSU2gweTZoa3E4X2pGcTNULVdIeEx3SXNHcVM3eVR3QjN5WHNaSzFPb1E?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/metehan-mimaroglu-trabzonspordan-ayrildi-43430067"
+      },
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcG9BWVZXS2FveVUyUXRQT0lkSGsyVjVybVF2a3F5SlUtcDB3ZU1fSWRMQ2xLTlVWUk42RW5oeDBDSlNKX1hYSTExNkREVVhXU3lvRTR3ZkNwWkZjRmM4Um5nYUtGc28ybVA0cmR2a0VZSVhDZUhrakRmeldzYVpQM0RUQmxCdkFDZmliRFFZUGVYSE9RWnc5LTBRVlYwZTJiN1FaR0l4RGJ2LVVKVnhzQkhB?oc=5"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/28/metehan-mimaroglu-trabzonspordan-ayrildi"
+      },
+      {
+       "name": "Canlı Gaste",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQjBTa3pXRXYxOTZ1cW9ZcllnZUJtR09HYWhGbDNWNV9heU5wT1dmQnpGMDJlaVVxTlYzSEVuaHg1LW9DdnV6eHdUQngtcjQtSUJmbkU0bDJySFoyRjloeGZKeWpVVUlINW1obEJaTXVMNktOSEpWQm01bXNfeVg3T0djb1hjZllHWHZiY1pfWWREaEU?oc=5"
+      },
+      {
+       "name": "Haber 7",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNanhPTmVJVEFvbE9wRXBCckRtUVU1ZFZFUnhTMXpvMC11eWdjZVpEY1BiRDdkcThTbTZNU3duYVVkUnBhUjk4VUd1Vlh4cnZaeEdLVGVvZ2Z4cGo4bEZSd3pGVjZDSHVBS2hkLVZMSTAyakRNVHR0LUdhS0R6OFIyMHEwbWloNXZJUnJBZVpneVp3UjEzbjJoOXBvZS0zamZsYjRlc9IBpAFBVV95cUxNanhPTmVJVEFvbE9wRXBCckRtUVU1ZFZFUnhTMXpvMC11eWdjZVpEY1BiRDdkcThTbTZNU3duYVVkUnBhUjk4VUd1Vlh4cnZaeEdLVGVvZ2Z4cGo4bEZSd3pGVjZDSHVBS2hkLVZMSTAyakRNVHR0LUdhS0R6OFIyMHEwbWloNXZJUnJBZVpneVp3UjEzbjJoOXBvZS0zamZsYjRlcw?oc=5"
+      },
+      {
+       "name": "beinsports.com.tr",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjhtSUNXS2dqUWNzNWw5REIySzdfOGxNd3pudFI0b0tza0tIOWZrWF84UnItLU45djBBMzVzaDhvRV90aFRCR0xERUsyTEdNekRkdzFSYXczdmktX1NjMHBrWTFWVHhGMkVKMVg4ZG1LY0EwaDczcmtXTDdIOG54LUJGX2Y1TnpV0gGQAUFVX3lxTE1nNmIyYVdnYlpMTENHdnpnX3N0ajFfOXJadW1xZ2dBQzYwc3hlUFVLb0lJcWROZ2VmU2lrS2ZYbWFEUXZVcmJrbHJOSDFPMl9vNjRRb3g1TVpjR1FWazRLN1d2U2V6OTRxTzVEcFloUUo3OXhTM3VVMnJfRmdkZV9ydUtCb3pPb0dqVjdsS05jUQ?oc=5"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcWRFaG9jQXZ2TUJ5TC1tRFVaZDJ1dDdhMzhBREhPTGdTNnNQaHZ6bGY1d2R2blExNUtveWZleUJsZnUzRy02ZE5WY1NTT014eGtRTENFMWJYaG5nRlpGR2VyX08yZlVfSy1hVVItcGtLMWUzeHpaWGZ1bThXd3NidlgxZmpLS0RWYmIwVXdoYkthUll5Mkx4S01uaDgtb053Yldj?oc=5"
+      },
+      {
+       "name": "Sporx.com",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYlNtNUVLUHBsQnFvSF90SVJhdkl6QlEteS1JTnd3ZXRybERKTUctMTdubXY5d1ZvbWNTRTlMcmZyT0VvbmNpb2UxdnNoQVZ2QURiZVFISmJrQW9MaGJ0LTRBcGNCOXo4SGlieGFodjgyN2VfWEVsTlBSbFNKNlBOMFplU3hBQdIBiAFBVV95cUxORU9jWU40dVZ5TXRDYnRFNzZZSlFocGJRNkdUaDd4UzB4aGRzejNFRTkySUFXZ183MU0xMmt0R3p3TjJFVUgwc3ljN2R5SHZuVXFtOGhxS3hfRVF1WUNDLVVhNEdGWXlqOUdENEVNZ3pjNWstWnlGQUhEMHJnNHc2cHB2UTNkai1i?oc=5"
+      },
+      {
+       "name": "Mackolik.com",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcVViOUhRcEd1c2l0T2NmZmMycHdBN1U2RnZXUmdKU0xvZXFPcjZON1FQRXYybFgzREZtQjI3QUVaQ1JuMjZNUWlGN2NDWGtlbk41cktqMjN0WHc2TkNEWS1MRjUwUUJlS2VuNG5SVHZHem1ic0JzRWFpTXhyQXdRdFRKVURrSmNHNG5FUjdDUUo2LXloUVZSWFcyZHVidExmMkY1TzBxQzV6X3M4TUEteldEM2wzZw?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnFBc2ZNUGRhaGRKMHkzQmttVi1sUDN4SnNDbnFxV0ZPdEUyc2FWeGxQbDZVd1RieFM3ZTFVLXhhOFFVRVZ4clNEcFlTanZtZGtZOVdpRXhHV3JydzBuSDQxMk9vcmpjb3cwdV9hR256Q3JIYWRtZzlZTDRsT1lZTGhMT0xjdGg3SlIySGdCWWhFSWhoRmQ1LW5UWW51bTBBSEpQQ0NQOXlBWFlZdE4wY0RFUWw4Z2Z0c0tEYkdB?oc=5"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oUGZ2STg3U3RGYXdZdTRXeUNfWnN4ZXVsTXFydkd1S2JKZWxsZDgxRFhpQTBySkpfbFg2OWhyaUVibGVUZV9OZENKOW5mWjZkUS1Ici05dlRBMWRuYUZKQ0ZFN3lHLVc5bjZLWHN1Y3A?oc=5"
+      },
+      {
+       "name": "CNN TÜRK",
+       "url": "https://www.cnnturk.com/spor/futbol/metehan-mimaroglu-trabzonspora-veda-etti-3514971"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonsporlu Fabinho ve Onana'dan UEFA'ya Özel Açıklamalar",
+     "orig": "\"Trabzonspor için tarih yazmak istiyoruz\"",
+     "key": "Fabinho ve Andre Onana, Trabzonspor formasıyla başarılar kazanarak kulüp tarihine geçmek istediklerini belirttiler.",
+     "summary": "Trabzonspor'un tecrübeli isimleri Fabinho ve kaleci Andre Onana, kulübün YouTube kanalında yayımlanan röportajda UEFA'ya açıklamalarda bulundu. Şehirdeki taraftar tutkusundan ve kupa kazanma arzularından bahseden ikili, bordo-mavili ekipte tarih yazmayı hedeflediklerini dile getirdi. Fabinho transfer sürecinde Muhammed Salah ile görüştüğünü belirtirken, Onana ise takımdaki birliktelik ve Avrupa hedeflerine vurgu yaptı.",
+     "points": [
+      "Fabinho, transfer kararını verirken Muhammed Salah ile konuşmasının önemli rol oynadığını söyledi.",
+      "Fabinho, kulübün Liverpool'daki gibi kupa kazanma hırsına sahip olduğunu vurguladı.",
+      "Kaleci Onana, geçmişte rakip olduğu Salah ile artık çok yakın arkadaş olduklarını aktardı.",
+      "Onana, geçtiğimiz sezon kazanılan Ziraat Türkiye Kupası'nın kendilerine Avrupa kapılarını açtığını ve başarılarını sürdürmek istediklerini ifade etti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/depophotos19270449jpg-NZ2OvfdFjEqJ-6-mLoTMlQ.jpg",
+     "time": "2026-12-29T00:47+03:00",
+     "sources": [
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/trabzonspor-un-yildizlarindan-sampiyonluk-sozleri-bu-kulup-icin-tarih-yazmak-istiyoruz-p394471"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHZOXy1YaGpxVFZqSkpZRjNkSlk2Y0RUajZUbk4xUVRGRzlJaUtMOWtVSnMtUUktUFN6d3lHNVNjUHZHeGtNcWowZWgxMVZyOU1YREhUS09YQ2ZuR28wYVJ4LWRaQjB1Z0ZrM2Iwbkl3eHB5X1BGQkU0SFdfcmRrR2RqY1JFT3pEeEJMUDZjdWtKUGZpVE1VSVJJTWEwYVBmN3FLQmJUQnVtaVM2M1p6VjVaRU9kV3JROU12cHdFVQ?oc=5"
+      },
+      {
+       "name": "Sporx.com",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkwwWkFPdmE3VUxacDkxTHBBWFdGUzAycndkUHJoSVhHMHBfSm96SlhpRGh4cks2aXltZURKTV80UkNuSlhRal9QdzgteWFPM3JjNmZUWXNjQV9OLWRfbVU2c0I1QW5HZ0VLd01pMkdYamJ4T2dHNVpzMXpvQ1VlQnpuczJCdHROTmMtTdIBjwFBVV95cUxOLXpROC1paDk3aXVubTEzbVVHNlgzb1RSeERNYnZzYllaekxDVW1nTkdjWEE2QzRia0pvS25MVkt1czlYYVNvcXhWaWZzNWtNX1lScXkweUlERExYQXd6bEJxdnBEN2k2YzlkWDZmZWI5R0h1STdZZmFzWmtXeDl5OXNLMlk1TmFLbWEyb181Yw?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaDZHNnltdzBJa1lKVmxDNTU4eURrWjNzY1c5blFqalFzSUh5dWVnUDRtNVFJd0FZSU51TTFOQ0liQ3Bfa1ZWWDFHNDhmWTgzR04waFRSbDZuTVdRbFY2THQ2RDBLYVZEUHUyTkhfMTNRaldxQjZHT2xveWFtMUQ0dHZRNzZhd052MXNEUVViSQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Torino ve Frosinone Tim Jabol-Folcarelli'yi Takip Ediyor",
+     "orig": "Tim Jabol-Folcarelli kimdir, kaç yaşında, hangi mevkide oynuyor? Trabzonspor'dan ayrılacak mı, Torino ve Frosinone talip mi?",
+     "key": "İtalyan ekipleri Torino ve Frosinone, Trabzonsporlu Tim Jabol-Folcarelli ile ilgileniyor ancak henüz resmi teklif bulunmuyor.",
+     "summary": "İtalyan basınında yer alan haberlere göre Serie A ekipleri Torino ve Frosinone, Trabzonspor'un Fransız orta sahası Tim Jabol-Folcarelli'yi gündemine aldı. Haberde teknik direktör Ignazio Abate'nin oyuncuyu istediği öne sürülse de Trabzonspor'a iletilmiş resmi bir teklif ya da anlaşma bulunmuyor. 27 yaşındaki futbolcunun kulübüyle 2029 yılına kadar sözleşmesi devam ediyor.",
+     "points": [
+      "Folcarelli, Şubat 2025'te Fransa'nın AC Ajaccio takımından yaklaşık 1 milyon euro bonservisle transfer edilmişti.",
+      "27 yaşındaki Fransız orta saha oyuncusunun Trabzonspor ile 2029'a kadar sözleşmesi bulunuyor.",
+      "Torino Sportif Direktörü Gianluca Petrachi'nin oyuncuyu alternatifler arasında değerlendirdiği aktarıldı.",
+      "Her iki İtalyan kulübünden de bordo-mavili ekibe resmi bir transfer teklifi ulaşmadı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b325c0e972beacfe6f508f4.jpg",
+     "time": "2026-12-28T15:58+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2hZZHJtLVdhOGtnMWFMTUlsZjdsaUQyMTVLRDJPbmhUcVRDTFlnM2VUaDNoemI3OXRUUGg1b2RQM2JaaGFMWUVXRUVDZXpqU2FNYTUyejlTd1pRQWpNUEsxZ0lLNFdSaWZTSzVSdU1PbHlMWGpPT1JIbkN5dlJ2NnBVRzA2X2R1ZHJ6NC05MHdvNDJOQnktMA?oc=5"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdW9neWJRckJSZXZLMFB0Snc3QTF0Zmd0eUdaM3pXSEZqZFVJNjU2Z0Vmd0hGVldnVjlHNUlkQnNhTFVHeHdUcVc2SUZzSDRrOEdiTVNDNVN0TFBWTHBuNVZydlh0U0VkeUVPdWplaVRCZXdPcjl0ZmVTVUc3RXRMRU9DakpPZlYtQ0ZJcWwwTVdpR1VP?oc=5"
+      },
+      {
+       "name": "Milli Gazete",
+       "url": "https://www.milligazete.com.tr/tim-jabol-folcarelli-kimdir-kac-yasinda-hangi-mevkide-oynuyor-trabzonspordan-ayrilacak-mi-torino-ve-frosinone-talip-mi"
+      },
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1ZnOHlueXNleGt6eS1Ddnp4NkMxc3JQOHJOdHIwSU9KNDA3bHdFX25ZZE9obnA2aV9GeWRvcXpCV0lTWU8tLWowbjV6TnByYmtxZHpSRDM2MW1kcDFQUm1aaUhoVGs1UWdLZGtXZGVseUJMZVZ5NHJ4cVlIcS11RzJxYVAySGdYbU1jOFAzVHlBQ21UcUY5aTZSakItVE9BLWlmMm5OVXQ1dTdDUHFOZnZsTGxVQQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Fabinho ve Onana'dan Trabzonspor ve Salah İtirafları",
+     "orig": "Andre Onana'dan Muhammed Salah itirafı: Çoğu zaman düşmandık",
+     "key": "Fabinho ve Onana UEFA'ya konuşarak Trabzon'daki futbol sevgisini ve Muhammed Salah ile olan ilişkilerini paylaştı.",
+     "summary": "Trabzonsporlu Fabinho ve Andre Onana, UEFA'ya verdikleri röportajda taraftarların ilgisini ve hedeflerini değerlendirdi. Fabinho, her yerde bordo-mavili taraftarlarla karşılaştığını ve kulüple tarih yazmak istediğini söylerken, kaleci Onana ise geçmişte rakip olduğu Muhammed Salah ile şimdi en yakın arkadaş olduklarını ifade etti.",
+     "points": [
+      "Fabinho, günlük hayatında ve seyahatlerinde sürekli Trabzonspor taraftarlarıyla bir araya geldiğini belirtti.",
+      "Fabinho, bordo-mavili formayla kupalar kazanarak tarih yazmak istediklerini ifade etti.",
+      "Onana, Manchester United döneminde Salah ile çok kez düşman olduklarını fakat Trabzonspor'da en yakın arkadaş haline geldiklerini dile getirdi.",
+      "Kamerunlu kaleci, Trabzon'daki taraftar sevgisinin ve tutkusunun sadece bu kulübe özel olduğunu söyledi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iaaspr.tmgrup.com.tr/aa917a/1200/1200/0/9/600/609?u=https://iaspr.tmgrup.com.tr/2026/12/28/andre-onanadan-muhammed-salah-itirafi-cogu-zaman-dusmandik-1798485065233.jpeg",
+     "time": "2026-12-29T00:50+03:00",
+     "sources": [
+      {
+       "name": "Haberci TV",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFROOEp1V2FyNktVWFlGQUhFZEFIX0lpR1k1eWwwdW4yNjNFU1VDNlZYTVUzbkhBeXE3VEl2c1FKYWtFSHZCOHhwZjlSZjdQS1RpNmVfMHVORXhPbHFlYnJFQkhlUHprZDJUc2lUeDhjYXJmUlc2VWM3TFVkb3p6WUZCX3ZBd0hncnBJNzFB?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVh1ay1GVkJqcHFqczZRa1FaMWNycnZEbldPR0pTbzZ1UWoxcnNjclJidVlJTGNLcHN3cFpkaDlLUDZiMW80WlloUXkyQUhsMUR6WWVMNEd4cWJKQ0hTWWRZSVVsakRZNG5jcEJYa1I1YlhIdWRFQ0l4YjYyMFFyaWRJamNFQnppNVZKdGZELVVNSWFCUzBfMVF0S2I4QW12b2s3ZF9hTFhtd9IBrwFBVV95cUxOdFNUc292Ynl5Sk9oSU5wdElINU52cHdVMzZ4Ql92NmJoMWpSVkpGazRSaDlhcVUtY3VpQ09FaF9PdlV5OFJxTnRvdEoxaUs2Vk9IT3o4dHBydi1TVmlfb01aV08tbkFpWENBMHJTQU5LNGYzUV9ab2RWMDVRSlVOQ0haQVBkYmtzLUt2YTFLOXhkVUpjUF8xdk5TUG9PT2REYnNaM2RyUTF6WXNSeE4w?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV2UyY3FkdHM1aTk3NUkyV1JuWnF4SEJQQ0ExWWtzbmd2Zk1fSnRVMDF5cDVRUWR1N21DaDV0aW9rWFJTVDltTG04MlpzWFp5WF9FdDBpYWo0Wk5ySWZUVFVGbVVmSzV5RVY5RG50cGxBck5hMXppbmtiNGJWek1ZY3lNMlBzNXpFWkhJcDBMSnMxU2NkZklOWG9aNW9CODBPNEZIUGpDQVNxMjZVc3Rn?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor'dan Taraftarlarına Bir Alana İkinci Forma Hediye Kampanyası",
+     "orig": "Trabzonspor'dan taraftara \"ikinci forma hediyeli\" kampanya",
+     "key": "Trabzonspor, taraftarları için bir forma alana ikincisinin hediye edildiği özel bir kampanya başlattı.",
+     "summary": "Trabzonspor kulübü, taraftarlarına yönelik yeni bir forma kampanyası düzenledi. Kampanya kapsamında bordo-mavili taraftarlar, aldıkları bir formanın yanında ikinci formaya hediye olarak sahip olabilecek.",
+     "points": [
+      "Kampanya bir forma alana ikincisinin hediye edilmesi esasına dayanıyor.",
+      "Trabzonspor tarafından taraftarlara özel olarak hazırlandı."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "",
+     "time": "2026-12-28T22:29+03:00",
+     "sources": [
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZEhQMDJKcXQ4ZnBseVBqaTA0RVdTMjBOMDh2ZmJncTN4R0cyVlJXcXRKR2tPdWpzOTlkak1tQnZubU5IZUZlTGowNUZ3SW5tSnNpVHVCUEI4dWlHTjRXbU90S1lidGVZT0JmTGxUZFdkVVNjQXpsNGlRM01jeTFtM0xlc0xhTk41eWNERVdxY1Z3UHBRd3ByUWFBaGc5OGd1T3djYXl6eE4xMzFFTi1hR3ZmRThnR3hLU3R6dg?oc=5"
+      },
+      {
+       "name": "61SAAT",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oZndVWlYxVTY5YWlnSjl0SEZvMmVfaTJUZlZicHdfczZqaTN3UzVsVFdIVXoza2s3LTJyUGtaYXlkYXdNcmlMOUZOZkdPbEdDSGNNQnlYTFY1ZXJEeHpaT1dvdU1ZajM1Nk9ScGJUa0haRUtScElBdG5sVEFFSVk?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSTNUeUZPalF6NWR2VS1RQXVXTnBxN2RFMU1NaWR1M1hlVF8wZ3RSWVpQdS14SlRMaU56MWphdG9pNkNSb09KenRDVThsTk9ZNnRMTWlWSmhPLXRNTVlnYV9uSFQwdTJnUl8zVFE4alM4Q0swV0poS0VsOVIyY1VsU3ZYUGJtLV9WVGwwQW1WNDFkTnpJRjBlTVB0RGlkc2wxRFVHR3JJZnZNUTduMVo1YnVTc1p1QQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor'da Metehan Mimaroğlu Takımdan Ayrıldı",
+     "orig": "Trabzonspor'da ilk ayrılık gerçekleşti! Resmi açıklama geldi",
+     "key": "Metehan Mimaroğlu, Trabzonspor'dan ayrıldığını yayımladığı veda mesajıyla resmen duyurdu.",
+     "summary": "Trabzonspor forması giyen Metehan Mimaroğlu, sosyal medya hesabından açıklama yaparak takıma veda ettiğini duyurdu. Bordo-mavili kulüpte geçirdiği sürenin ardından ayrılık kararı alan tecrübeli futbolcu, kulüp camiasına ve Trabzon halkına teşekkürlerini sundu.",
+     "points": [
+      "Metehan Mimaroğlu ayrılık kararını sosyal medya hesabından açıkladı.",
+      "Paylaşımında Trabzonspor forması giymenin değerli olduğunu belirterek camiaya ve Trabzon halkına teşekkür etti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-resmi-20271228-221646png-h1GGfVBIM0qI14eeiVGXfQ.png",
+     "time": "2026-12-28T22:17+03:00",
+     "sources": [
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcXEwVU1fRzl4NDZxaGJSQWRlejZHdm4yZ3lBeUltM0VUZDh4THBxcjRHOFVKSU1aNTZZQnBRVkx5cWtJVHpWWWM0bFYtenhxVWx4SE9oVlYtd3o3ejJyMnI2aUZMcURSb1d0QjJwX1VXRW1oS0JNRnpFdlBabnJhSXZodDd5QzEwdUxLZUxZQkhLTmo4OFRPY3Vlc0J1cnJUMFhSbWRfVXMxanRlbDlJR3lLZVlka3dlUEtYTkp3QlNNa0x0ckJxQTU0RjljcW1BV0VFV1Zaa0lvdFlRNmtia1JZNkdka3loOW9qNw?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/trabzonspor-da-ilk-ayrilik-gerceklesti-resmi-aciklama-geldi-p394450"
+      },
+      {
+       "name": "NTVSpor",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORlh5SHhsWDZBTVh1WTQ3UWM5dkZQRTUzV2ZMa0xuOEdOd24xcHBsb0pPV3l6MjhuemRLRlNHV1VfbFd5djBZemZYbHNxTUgtalhBWE1FRjBfLVhlc2U2a3ExeTloeGcyaWZ0a1ZYYzlMRVY3TmFhQUpvNUhlWkRDWUhPMTBiZFpWWWdCQnNCVXpMSDRuZWllRzNJcVBQSlhRRFBtWXR1RVZKLThqaFpHcWNKUzfSAboBQVVfeXFMUE5CT3FHWGpzbUk3bGYxbHJLUGFTN2g2LURIRTFMcEtFbWd3cGh6R21CcUhEbXZsQkw5U3NIQTBGcmJvUlNmakZsZUVFNmNkN29OS2RwSEdBNkZHbnU3SHhkNURjUS04Si1tbVlyZHM1eUZxdjEzYVhzU0NyYmc5UUhVM3dvM0d1X3NZVkhsTmxnbGZLVzd5WEJ1OFJtSWwzbnE3WEduSEZtZm1iNHczZDVpS2cyTkhPNmt3?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Fabinho ve Onana Trabzonspor'un Başarısına Odaklandı",
+     "orig": "Fabinho ve Onana, Trabzonspor'da başarıya odaklandı",
+     "key": "Trabzonspor'un yıldızları Fabinho ve Andre Onana, bordo-mavili kulüpte hedeflerine ve başarılara odaklandıklarını belirtti.",
+     "summary": "Trabzonspor YouTube kanalında yayımlanan UEFA röportajında Fabinho ve kaleci Andre Onana açıklamalarda bulundu. Şehirde futbola olan tutkuya ve taraftarların ilgisine değinen oyuncular, kulüpte kupa kazanma hedefiyle mücadele ettiklerini söyledi. Fabinho Liverpool'daki kazanma hırsını Trabzonspor'da da gördüğünü ifade ederken, Onana ise takım olarak UEFA Konferans Ligi'nde yer almaktan mutlu olduklarını kaydetti.",
+     "points": [
+      "Fabinho, transfer sürecinde Liverpool'dan eski takım arkadaşı Muhammed Salah ile görüştüğünü belirtti.",
+      "Fabinho, Trabzonspor ile kupalar kazanıp tarih yazmak istediklerini yineledi.",
+      "Onana, Manchester United'da geçirdiği dönemin kendisini olgunlaştıran bir süreç olduğunu söyledi.",
+      "Onana, geçen sezon kazanılan Ziraat Türkiye Kupası'nın kendilerine Avrupa arenasını açtığını hatırlattı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.bing.com/th?id=ONUT.TLzER5LMhREsmZ_P7vbzJA&pid=News",
+     "time": "2026-12-28T22:07+03:00",
+     "sources": [
+      {
+       "name": "Anadolu Ajansı",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSkZYZGdYUlhtUmpUeG9yU1RRTU9xRGZxQ2pqZktYalZLbE05Ym0xVlZvOHdIM21ZOXdJR1gyOVNYcFpVMVJFbmRWNWlxSHBkUlZBbC0wWl81VlhVb05WMElhWE5mZ1BOemdhVDM4eEdiZkphelpUYnlBZURyaENlU1llQjJvVEg4U2RB?oc=5"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/fabinho-ve-onana-trabzonsporda-basariya-odaklandi/4173971"
+      },
+      {
+       "name": "AA on MSN",
+       "url": "https://www.msn.com/tr-tr/spor/other/fabinho-ve-onana-trabzonsporda-başarıya-odaklandı/ar-AA2kuIkF"
+      }
+     ]
+    },
+    {
+     "title": "Fabinho ve Onana'dan UEFA Aracılığıyla Kupa Mesajı",
+     "orig": "Trabzonsporlu yıldızlardan kupa mesajı!",
+     "key": "Trabzonsporlu Fabinho ve Onana, UEFA'ya yaptıkları açıklamalarda kupalar kazanarak kulüp tarihine geçmek istediklerini söyledi.",
+     "summary": "Trabzonsporlu futbolcular Fabinho ve Andre Onana, UEFA röportajında taraftar sevgisini ve takım hedeflerini paylaştı. Fabinho, kulübün kupa kazanma arzusuna dikkat çekerek tarih yazmak istediklerini belirtirken; kaleci Onana, Trabzon'daki yoğun ilgiden duyduğu mutluluğu ve kupa kazanmanın Avrupa hedefleri açısından önemini vurguladı.",
+     "points": [
+      "Fabinho, Liverpool'daki kupa kazanma açlığının Trabzonspor'da da bulunduğunu ifade etti.",
+      "Fabinho, transfer kararında eski takım arkadaşı Muhammed Salah ile görüşmesinin belirleyici olduğunu aktardı.",
+      "Onana, Salah ile önceden rakip olduklarını ancak şu anda çok yakın arkadaşlık kurduklarını dile getirdi.",
+      "Kamerunlu kaleci Onana, kazanılan kupaların takıma Avrupa kapılarını açtığını ve başarıları sürdürmek istediğini söyledi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3299159a7be0d9c9faee8a.jpg",
+     "time": "2026-12-28T21:44+03:00",
+     "sources": [
+      {
+       "name": "NTV Haber",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHVzbDVuUjNKdUtVaWkxT2lrYjZGQU5Kc3pwbFhISjdvSmJBa1BnVVBVWUFjaXVwOFFWVmwwTkdSYUQ1Q3hDLVZfQnFwTWozaW8zaUhjVXQtQ3U1c1hzR1VVdkNJNTJramdlR25TWFdFdWtKb1JqUnBRVkFiUFMzbl93VmlOU2hoWDdKLUphc1Ryamd2b3N0VHNRY1BOeGNFelAxblFsdjQ0elk?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/trabzonsporlu-yildizlardan-kupa-mesaji-43430015"
+      },
+      {
+       "name": "Hürriyet on MSN",
+       "url": "https://www.msn.com/tr-tr/spor/other/trabzonsporlu-yıldızlardan-kupa-mesajı/ar-AA2kubmP"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "name": "Dünya Gündemi",
+   "color": "#e8743b",
+   "pulse": [
+    0,
+    0,
+    0,
+    0,
+    11,
+    14,
+    14,
+    7,
+    5,
+    14,
+    9,
+    10,
+    9,
+    8,
+    5,
+    6,
+    11,
+    7,
+    3,
+    2,
+    1,
+    4,
+    2,
+    8
+   ],
+   "stories": [
+    {
+     "title": "ABD Küba'ya Önleyici Askeri Harekat Başlattı",
+     "orig": "Küba'nın elindeki en büyük koz: Guantanamo! Saldırmaya yeltenirlerse sonuçları öngörülemez...",
+     "key": "ABD Başkanı Donald Trump, Havana Limanı'ndaki bir askeri tesisi ve donanma tersanesini hedef alan önleyici bir askeri harekat başlattıklarını duyurdu.",
+     "summary": "ABD Başkanı Donald Trump, Küba'da Havana Limanı'ndaki askeri tesis ve tersanenin imha edildiğini açıklayarak önleyici askeri harekat başlattıklarını bildirdi. Operasyonun ardından Havana'da patlamalar yaşanırken, Latin Amerika ülkelerinde protestolar düzenlendi ve Brezilya BMGK'yi acil toplantıya çağırdı. Kolombiya'nın mevcut ve eski liderleri saldırı nedeniyle tartışırken, gözler bölgedeki Guantanamo Körfezi Deniz Üssü'ne çevrildi.",
+     "points": [
+      "Trump, Havana Limanı'ndaki askeri tesis ve donanma tersanesinin imha edildiğini, misilleme gelirse daha ağır saldırı yapılacağını duyurdu.",
+      "Saldırı sonrası Havana'da altı ayrı patlama kaydedildi.",
+      "Brezilya Devlet Başkanı Lula da Silva, saldırı sebebiyle BM Güvenlik Konseyi'ni acil toplantıya çağırdı.",
+      "Kolombiya Cumhurbaşkanı Abelardo de la Espriella ile eski Cumhurbaşkanı Gustavo Petro sosyal medyada tartıştı.",
+      "Operasyonun başladığı 28 Aralık tarihi, Küba Devrimi'ndeki tarihi Santa Clara saldırısının 68. yıl dönümüne denk geliyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/abelardo-de-la-espriella-gustavo-petro-ai-foto-2513579.jpg",
+     "time": "2026-12-29T06:39+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/kolombiyanin-yeni-lideri-ile-eski-lideri-abdnin-kuba-saldirisi-nedeniyle-tartisti-968189.html"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/dunya/abdnin-kuba-saldirisi-sonrasi-bmgkya-acil-toplanti-cagrisi-7731768"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/kubada-abdnin-saldirisi-protesto-edildi-43430148"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi/4174098"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/dunya/kuba-devlet-baskani-diaz-canelden-abdnin-iddialarina-yanit-tamamen-asilsiz-1757694"
+      },
+      {
+       "name": "BBC Türkçe",
+       "url": "https://www.bbc.com/turkce/articles/ck300dg748qzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVzdXNTZBa25jUkJ2Ykp4a2xld2JZNGhrSDhKSE9kYmRkQ3pSZHJtSjU1NGhhWUhaeHFMZ1g0b2pnT21SR2lySkNwblF1ZFlTQ1E1RWFKa0hiSDh6ZEJsYldkVm9XOW9ucDNQNTRPQ1BXZ3d4MmpYZEw1MkV4RFNNMTl4NmNiUk9yQ0RrQTZIRWdlRkhmQVF3S0M5ZUFtX21HTU5qUXNWa2tJVUVmeGlaTlZ6SXBEZXpSWTM0U3loYmY?oc=5"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://tr.euronews.com/2026/12/28/havana-saldirisinin-ardindan-trump-kubayi-yabanci-guclerin-ussu-ilan-etti"
+      },
+      {
+       "name": "DW Türkçe",
+       "url": "https://www.dw.com/tr/trump-tan-küba-ya-yeni-saldırı-tehdidi-küba-özgür-olacak/a-80309271?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+       "name": "Haber 7",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81LWRFb3NoQWJWbTdTcVZqOFV1RlVGYmlKTFpvS0Jpc3BwSi0yTW5kQVB1WGFCd01DY3o1bThrNk15ZlFJU1cxeldkWkoyemFUSmRIUzVxV3Q0aGhMM3lGWEp4NlpndW8tcG1UaFBKNzNNMksyNmtHei1sSC3SAYcBQVVfeXFMUHdveFV0bGp2SUV0V0EzS0pvVHAwN2d4N1FwTHdReDdNalRyRENKUGUtd3laSkN0SlJJNFBLMjZuRWZrVkZEMEtLNkFVR1k1bzRSRXFzUWtBMjRNZWYtNVk4ekFFbWZpYXp3b25vS3A4YURKT2hsM1NmM3BRT1FoS1B3Z1l3MXBB?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Yunanistan'da Grip ve Kovid-19 Salgını Nedeniyle Hastanelerde Maske Zorunluluğu Başladı",
+     "orig": "Yunanistan'da grip ve Covid-19 salgını. Hastanelerde maske zorunluluğu başladı",
+     "key": "Yunanistan Sağlık Bakanlığı, grip ve Kovid-19 vakalarındaki artış nedeniyle hastanelerde personel, hasta ve ziyaretçilere maske takma zorunluluğu getirdi.",
+     "summary": "Yunanistan'da grip ve Kovid-19 salgınının şiddetlenmesi üzerine hastanelerde maske takma zorunluluğu başlatıldı. Son bir haftada 1340 yeni hasta yatışı kaydedilirken, uzmanlar ülkede son 8 yılın en büyük grip salgınının yaşandığını belirtiyor. Eczanelerde test kitlerinin tükendiği ülkede can kayıpları da artış gösterdi.",
+     "points": [
+      "Hastanelerde personel, hasta ve ziyaretçiler için maske takma zorunluluğu getirildi.",
+      "Bir haftada Kovid-19 ve grip sebebiyle 1340 yeni hasta yatışı gerçekleşti.",
+      "Grip ve Kovid-19 virüsünü aynı anda taşıyan hasta sayısında geçen yıla göre yüzde 40 artış yaşandı.",
+      "14-20 Aralık haftasında 23 kişi Kovid-19, 10 kişi ise grip sebebiyle yaşamını yitirdi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/maske-250302.jpg",
+     "time": "2026-12-29T06:17+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/dunya/yunanistanda-grip-ve-covid-19-salgini-hastanelerde-maske-zorunlulugu-basladi-1757701"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/yunanistanda-kovid-19-alarmi-maske-zorunlulugu-basladi-43430117"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi/4174043"
+      }
+     ]
+    },
+    {
+     "title": "Gazze'de İsrail Saldırılarında Can Kaybı 75 Bine Ulaştı",
+     "orig": "Gazze Sağlık Bakanlığı Genel Müdürü Burş: Ey dünya, 75 bin şehide ulaştık",
+     "key": "Gazze Sağlık Bakanlığı Genel Müdürü Münir el-Burş, İsrail'in Ekim 2023'ten bu yana sürdürdüğü saldırılarda can kaybının 75 bine ulaştığını açıkladı.",
+     "summary": "Gazze'deki Sağlık Bakanlığı Genel Müdürü Münir el-Burş, İsrail saldırılarında hayatını kaybedenlerin sayısının 75 bine yükseldiğini duyurarak uluslararası topluma harekete geçme çağrısında bulundu. Filistinli doktor Enver Ebu Riyale'nin ölümüyle birlikte tespit edilen can kaybı bu sınıra ulaştı. Ekim 2023'ten bu yana süren saldırılarda 176 binden fazla kişinin yaralandığı ve altyapının yüzde 90'ının tahrip olduğu belirtildi.",
+     "points": [
+      "Gazze Sağlık Bakanlığı, saldırılarda hayatını kaybeden Filistinlilerin sayısının 75 bine ulaştığını duyurdu.",
+      "Doktor Enver Ebu Riyale'nin yaşamını yitirmesiyle can kaybı 75 bin sınırını aştı.",
+      "Saldırılarda 176 binden fazla kişi yaralandı ve Gazze'deki altyapının yaklaşık yüzde 90'ı tahrip edildi.",
+      "Bakanlık verilerine göre 2023'ten bu yana Gazze'de günlük ortalama 64 Filistinli hayatını kaybetti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/siyam-ikizleri-gazze-aa-2511325.jpg",
+     "time": "2026-12-29T00:37+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik-968180.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063"
+      },
+      {
+       "name": "BirGün Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTJFVjd0OXBsRGpEYlBWVHdTNnNvUmNDVkhXSFY1WjF4WDhzRnZTMVJPLXB0cUJua3FaQVF6eHhTTHlmUlRObXE2VkxyUEhhd3BUZVgxUlNXSHNWS0JfeXNTQXJwWGZwNjVFMDc4c19QWnFHaVlva0FDUW5TU2JUNDgwVjEycXc?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Putin Rus Füzesi ve Uçağının Finlandiya Hava Sahasını İhlal Ettiğini Doğruladı",
+     "orig": "Putin, Rus uçağının Finlandiya’nın hava sahasını ihlal ettiğini doğruladı!",
+     "key": "Rusya Devlet Başkanı Putin, bir Rus seyir füzesi ile An-124 tipi bir uçağın teknik arıza nedeniyle Finlandiya hava sahasını ihlal ettiğini doğruladı ve sorumluluğu kabul etti.",
+     "summary": "Rusya Devlet Başkanı Vladimir Putin, Finlandiya Cumhurbaşkanı Alexander Stubb ile görüşerek 23 Aralık'ta Rus Kh-101 seyir füzesinin Finlandiya hava sahasına girmesinin teknik arızadan kaynaklandığını belirtti. Finlandiya tarafı Putin'in olay nedeniyle özür dilediğini ifade ederken, Rus lider bir An-124 kargo uçağının da 3 dakika boyunca sınırı ihlal ettiğini kabul etti. Putin, Polonya'nın Rus İHA'sı tarafından hava sahasının ihlal edildiği yönündeki iddiasını ise reddetti.",
+     "points": [
+      "Putin, havadan fırlatılan Kh-101 tipi seyir füzesinin teknik arıza sonucu rotasından saptığını ve konvansiyonel başlık taşıdığını açıkladı.",
+      "Finlandiya F/A-18 savaş uçakları füzeyi Havukkamäki kırsalında düşürdü; bu olay 2. Dünya Savaşı'ndan bu yana hava sahasında düşürülen ilk cisim oldu.",
+      "Finlandiya Cumhurbaşkanı Stubb, Putin'in telefon görüşmesinde yaşananlardan dolayı özür dilediğini aktardı.",
+      "Rusya'ya ait 'An-124' tipi uçağın da Finlandiya Körfezi üzerinde 3 dakika hava sahası ihlali yaptığı doğrulandı.",
+      "Putin, Polonya'nın 26 Aralık'taki Rus İHA'sı ihlali iddiasının gerçeği yansıtmadığını savundu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
+     "time": "2026-12-28T23:59+03:00",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NV0QyQ1ZPVWR0YnNZaDFNV3E3d3RSRFJ4TnNuWld4LWo4a3JGQjdXWjhFOU5UT1VHa0M1dGJzODVuTm9vaXZtTHBKWEdRNGVHamR0VVFSQ25jUnNFV0HSAWNBVV95cUxQd2o1blQxRWVzeEVWUVBkT0JwZ1pYMjREVVAxcTFwajFiMmR2VE04SlRvZmZxTGtzemhSN0FybXNOUlZFNmh1M2c1WkVDSmRSdnZqd0pyYXBEUDQwQUYxYTI3Wkk?oc=5"
+      },
+      {
+       "name": "BBC Türkçe",
+       "url": "https://www.bbc.com/turkce/articles/ck3rrnd8z820o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/dunya/putin-rus-ucaginin-finlandiyanin-hava-sahasini-ihlal-ettigini-dogruladi-7731557"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teknoloji",
+   "name": "Teknoloji",
+   "color": "#22b8cf",
+   "pulse": [
+    0,
+    0,
+    0,
+    2,
+    17,
+    14,
+    12,
+    9,
+    9,
+    15,
+    10,
+    10,
+    9,
+    8,
+    8,
+    8,
+    10,
+    5,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2
+   ],
+   "stories": [
+    {
+     "title": "Claude Masaüstü Uygulamasında Gizli Veri Toplama Modülü Ortaya Çıktı",
+     "orig": "Anthropic'in Claude Desktop’a eklediği gizli modül ortaya çıktı: Kullanıcı verilerini topladı",
+     "key": "Anthropic, Claude Desktop uygulamasında donanım ve ağ bilgilerini toplayan modülün sahte hesapları tespit amacıyla yapılan sınırlı bir test olduğunu doğrulayarak sistemi kapattı.",
+     "summary": "Anthropic'in yapay zeka uygulaması Claude'un masaüstü sürümünde, kullanıcı bilgisayarlarından kapsamlı donanım, IP ve klavye/fare hareket verileri toplayan 'Umber Finch' adlı gizli bir modül tespit edildi. Geliştiricilerin ortaya çıkardığı durumun ardından şirket çalışanı Addy Osmani, modülün sahte hesapları ve hesap satışlarını tespit etmek için test edildiğini açıkladı. Şirket, kullanıcı sohbetlerinin okunmadığını belirterek tepki çeken testi sonlandırdığını duyurdu.",
+     "points": [
+      "Umber Finch modülü, çevrim dışı test sırasında 153 farklı sistem sorgusu yaparak 136 veri alanını raporladı.",
+      "Modülün işlemci, ekran kartı, RAM, yerel IP, antivirüs ayarları ile klavye ve fare hareketlerini incelediği belirlendi.",
+      "Anthropic çalışanı Addy Osmani, modülün kullanıcı sohbetlerini okumadığını ve testin kapatıldığını açıkladı.",
+      "Teknik inceleme LiteLoaderCC isimli açık kaynaklı projenin geliştiricileri tarafından ortaya çıkarıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/2026-07-20T075308Z_962959894_RC2JHMAW4B4A_RTRMADP_3_ANTHROPIC-AI-928403.JPG",
+     "time": "2026-12-28T23:35+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/teknoloji/yapay-zeka-uygulamasinda-supheli-modul-sirket-varligini-dogruladi-1757686"
+      },
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/claude-desktop-gizli-modul-umber-finch"
+      },
+      {
+       "name": "Ensonhaber",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa3JxTkNlOW9rV1dLeUdlRXNHZVlhOG1zUGJDZllnTi13Y056dldQRS1lRkdNTGpGcDVUeU1fZ0ZVMFMxbUpRbkZqeG53d3B1OHNJVzRPSDFXbXN3enJkSnFtYVlrbHVDQ25fYmNYeWExVVI2SVFyNjRldWllblVlSDR5ZWxsSFpESlFPazZ3aVBUVWZTOVA4STdhRVJxSjB0ZmVFTEFyeWJib1Ffa04ySkZ6eW1nZkliMmR6NWJ1Qm9DLUIt?oc=5"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/anthropic-in-claude-desktop-a-ekledigi-gizli-modul-ortaya-cikti--214743"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/anthropic-gizli-modulu-ortaya-cikti-h231263.html"
+      }
+     ]
+    },
+    {
+     "title": "Yerli Elektrikli Araç Markası Karea Sakarya'da İkinci Fabrikasını Açıyor",
+     "orig": "Yerli elektrikli mobilite markası Karea’dan Sakarya’ya ikinci fabrika yatırımı",
+     "key": "Karel Kalıp bünyesindeki Karea markası, Sakarya'da açacağı ikinci fabrikayla üretim kapasitesini 3 katına ve istihdamını 2 katına çıkaracak.",
+     "summary": "Karel Kalıp'ın elektrikli mobilite markası Karea, Karea Fit modelinin ilk 9 ayda 500 satış adedini aşmasının ardından Sakarya'da ikinci fabrika yatırımını gerçekleştirdi. Satın alma işlemleri tamamlanan yeni tesiste Şubat ayında üretime başlanması planlanıyor. Marka, bu adımla 2027 yılında satışlarını en az dört katına çıkarmayı hedefliyor.",
+     "points": [
+      "Karea Fit modeli pazara çıktığı ilk 9 ayda 500 adedin üzerinde satış gerçekleştirdi.",
+      "Satın alma işlemleri tamamlanan Sakarya fabrikasında şubat ayında üretime başlanması planlanıyor.",
+      "Yeni yatırımla birlikte üretim kapasitesinin 3 katına, istihdamın ise 2 katına çıkması hedefleniyor.",
+      "Marka, 2026 yılını 10 ilde 16 deneyim ve teslimat noktasına ulaşarak kapatmaya hazırlanıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214735/1200x675yerli-mobilite-markasi-karea-dan-ikinci-fabrika-yatirimi.jpg",
+     "time": "2026-12-28T21:21+03:00",
+     "sources": [
+      {
+       "name": "Yeniçağ Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWZWMUVMUmR5S1JVeGd4aUJVSkxHVEdDN3A3NnlYM0RVenhYMHVieFllQlNCcHVoR2tKRDdtaUE0NGN1X0hvVnZLenFHWV80X1JpbkxsRU81LWZ3WTVEQVJPMTZMWDFldEdCbGN2NzE5WmJiZ3hRR2tvT21ndkhNc0puS3QzWlItZXhqdWh2STBWLVpQQzVaRWNCaG9XU0RUME5BRnJiaGhjMW5GMnRWVlZDY1Z2RUk?oc=5"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/yerli-mobilite-markasi-karea-dan-ikinci-fabrika-yatirimi--214735"
+      },
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/karea-sakarya-fabrika-karea-fit"
+      }
+     ]
+    },
+    {
+     "title": "İkinci El Otomobilde Değer Kazanan ve Kaybeden Modeller Belli Oldu",
+     "orig": "İkinci elde fiyatı en çok artan ve düşen otomobiller açıklandı",
+     "key": "2026 raporuna göre ikinci elde en çok değer kazanan araç yüzde 16,3 ile 2025 model Tesla Model Y olurken, en çok değer kaybeden araç yüzde 7,7 ile 2023 model Skoda Superb oldu.",
+     "summary": "Carvalyo tarafından yayımlanan 2026 İkinci El Otomobil Raporu'na göre Türkiye pazarında medyan satış fiyatı yüzde 5 artarak 1 milyon 499 bin TL'ye ulaştı. 2025 model Tesla Model Y fiyat artışında zirvede yer alırken, sıfır kilometre kampanyalarından etkilenen 2023 model Skoda Superb en çok fiyatı düşen araç oldu. İkinci el araçların medyan satış süresi ise 9 gün olarak ölçüldü.",
+     "points": [
+      "2025 model Tesla Model Y'nin medyan satış fiyatı 460 bin TL (%16,3) artarak 3 milyon 290 bin TL'ye çıktı.",
+      "2023 model Skoda Superb'in fiyatı %7,7 gerileyerek 2 milyon 276 bin 500 TL'ye düştü.",
+      "İkinci el otomobillerin medyan satış süresi 9 gün olurken araçların %42'si ilk hafta içinde satıldı.",
+      "Fiat Egea %9,5'lik pazar payıyla satış liderliğini korudu.",
+      "Üç yaş ve altındaki otomobillerin satışlardaki payı %40,6'dan %47,1'e yükseldi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/26-12/28/tesla-model-y-ikinci-el-temsili-kapak-2812.jpg",
+     "time": "2026-12-28T20:07+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/2026-en-cok-deger-kazanan-ikinci-el-araclar"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/ikinci-elde-fiyati-en-cok-artan-ve-dusen-otomobiller-h231322.html"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/ikinci-elde-fiyati-en-cok-artan-ve-dusen-otomobiller-aciklandi--214758"
+      }
+     ]
+    },
+    {
+     "title": "WhatsApp Gönderilen Medyaları Tek Ekranda Toplayan Özelliği Test Ediyor",
+     "orig": "WhatsApp’a İstediğiniz Fotoğraf ya da Videoyu Şıp Diye Bulmanızı Sağlayacak Özellik Geliyor",
+     "key": "WhatsApp, sohbetlerde kaybolan görsel, video ve bağlantıları tek bir panelde bir araya getiren 'Sizinle paylaşılan medyalar' özelliğini Android betada kullanıma açtı.",
+     "summary": "WhatsApp, Android için yayımlanan 2.27.2.1 beta güncellemesinde sohbetleri tek tek gezmeden paylaşılan tüm görsel ve bağlantıları gösteren yeni bir medya merkezi geliştirmeye başladı. Yeni panel sayesinde kullanıcılar hangi medyayı kimin gönderdiğini sohbet adı ve zaman bilgisiyle tek bir listede görebilecek. Özellik doğrudan ilgili mesaja gitme, tepki verme veya dosyayı moderasyona bildirme imkanı sunuyor.",
+     "points": [
+      "Özellik, WhatsApp Android 2.27.2.1 beta sürümünde sınırlı kullanıcıyla test ediliyor.",
+      "Kullanıcılar yeni panele Sohbetler sekmesindeki açılır menüde bulunan 'Sizinle paylaşılan medyalar' seçeneğinden ulaşıyor.",
+      "Panel; bireysel sohbetler, gruplar ve topluluklardan gelen tüm fotoğraf, video ve bağlantıları listeliyor.",
+      "İstenmeyen veya şüpheli görülen dosyalar doğrudan bu merkezden moderasyon ekibine şikayet edilebiliyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://imgrosetta.webtekno.com/file/704770/704770-640xauto.jpg",
+     "time": "2026-12-28T17:59+03:00",
+     "sources": [
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/whatsapp-istediginiz-fotograf-video-bulmanizi-saglayacak-ozellik-h231292.html"
+      },
+      {
+       "name": "Mynet",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRVQtOWpPMGZGZUdzZEhxaEFRVVBuU1NTVEdVcTlpVi14LTdaaXBqaXZhNHBjUldLYm9KM0NodzB0QlpZMGg1V05fSWtOYnM1Mll6blRLSmN0bVN5OFBBT3VacGZOWXI2cXpEalQ5TklaX2g0alBYM1F1bXJVdEczS2dBTWt6NnNpOGJJWkJsV0hXNkVlWkcwZXNabGdMTGxmMnNrT096aFJoS3FicVEzd2xCNkNLMU51WmgxQURzN2ZRV25PWVAzTmxFS0JBeHFE0gHWAUFVX3lxTE1zTDV5S2ZZaURHMkdEdVF3ZXJ1ZGRFZ0ctejZPcE05OHdwNnRfRHczalF1TFFLcHp5VlVnd3lIMzZFTG9mYmk1aVQ2YlIxTkVZV3FaREphQngzX2FlS0tweHRZZmU3X0ZFQVdMR3NMU1ptaWdjQUFlZzJ0Z1h3dmNtOHR5U2lMUk4yU3dQNjVTcEJOMTZRUUJDSDFLcl9URGlVZmMzd2RwRGV1ems2bjRDdlRXQl9HcFBJWjY5dXFzQnltVDg3WWVtRWdoWUktOVFmalhYanc?oc=5"
+      },
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/whatsapp-medya-merkezi-android-beta"
+      }
+     ]
+    },
+    {
+     "title": "Apple iPhone 18 Serisi İçin Lansman İddiası",
+     "orig": "iPhone 18, 18e ve Air 2 için tanıtım tarihi ortaya çıktı",
+     "key": "Sızıntılara göre Apple'ın iPhone 18, bütçe dostu iPhone 18e ve iPhone Air 2 modellerini 10 Mart 2027 tarihinde tanıtabileceği öne sürüldü.",
+     "summary": "Apple'ın henüz resmi olarak duyurmadığı iPhone 18 serisi için yeni bir çıkış tarihi iddiası ortaya atıldı. Sızıntılara ve sektör analistlerinin öngörülerine göre şirket; standart iPhone 18, uygun fiyatlı iPhone 18e ve ince tasarımlı iPhone Air 2 modellerini 2027 yılının ilk aylarında, özellikle 10 Mart tarihinde tanıtabilir. Ancak bu tarihin lansman mı yoksa satış günü mü olduğu henüz kesinlik kazanmadı.",
+     "points": [
+      "İddiaya göre lansmanda iPhone 18, bütçe odaklı iPhone 18e ve ince tasarımlı iPhone Air 2 yer alacak.",
+      "X platformundaki @earlyappleleaks hesabı cihazlar için 10 Mart 2027 tarihine işaret etti.",
+      "Bloomberg muhabiri Mark Gurman, iPhone 18 ve 18e modellerinin Şubat veya Mart 2027'de çıkabileceğini bildirdi.",
+      "Tarihin kesinleşmiş bir etkinlik mi yoksa satış başlangıcı mı olduğu henüz netleşmedi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214737/1200x675iphone-18-18e-ve-air-2-icin-tanitim-tarihi-ortaya-cikti.jpg",
+     "time": "2026-12-28T12:42+03:00",
+     "sources": [
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/iphone-18-18e-ve-air-2-icin-tanitim-tarihi-ortaya-cikti--214737"
+      },
+      {
+       "name": "Mynet",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWllqdWppaHVNRnFRdU9CYi1WbUhZaEI1dEc2UmlzcGxOZXlTNTVsRWJneFRUQWFwYmcyMGl3dDlVUWhRRk1ya292c0ZXcnkzTmk0cTBjcHhQSHlPY19QV3dWRzJHLVd0RGpFSV9KdU1mM0ZER0luX3c5T2dWVDI2TU11M0lUa2tyOEgwV2tDdHpoTmlzMUtNX0tYblBmYmhNcTdmNWxVZFp1ME5uN1RjZ19WeC1PamxhTVHSAb8BQVVfeXFMTl9NV2QzcGVlemRheGNSNFlKVVA5c1lxRGhBZ1pVSmg2TWdsdlpwY3pjemMzYTdFcmVQS1RrMHYtejQ0ZTd4ZkdpXzM0Q3NkSVZMLWl2Ty1XQ2M2bEI4aXZIRjZTTmtjb1h3dTIwMkhBM3Vzc1U2QkZRODlVZU1HNGg0ZGpGU1VMbkEyLTlOd3FRNk1ZN0IxbDYwLUZ2NmYxcFVtVFdJN0xOdkk4VHpnaGtrWERKaXA4WkVhd2g3ems?oc=5"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/iphone-18-18e-air-2-tanitilacagi-tarih-belli-oldu-h231256.html"
+      }
+     ]
+    },
+    {
+     "title": "Gmail Web Sürümünde İki E-posta Yönetim Özelliği Kaldırılıyor",
+     "orig": "Gmail'de çoklu hesap kullananlar dikkat! Sistem değişiyor",
+     "key": "Google, Ocak 2027 itibarıyla Gmail web sürümünde diğer e-posta hesaplarındaki postaları kontrol etme ve Gmailify özelliklerine son verecek.",
+     "summary": "Google, farklı e-posta servislerindeki hesapların Gmail üzerinden yönetilmesini sağlayan iki işlevi Ocak 2027 itibarıyla kullanımdan kaldırıyor. Bu kararla birlikte Yahoo Mail veya Outlook gibi harici platformlardaki e-postaların Gmail gelen kutusuna otomatik çekilmesi ve Gmailify koruması son bulacak. Kullanıcılardan gelen tepkilerin ardından ise başka bir e-posta adresi üzerinden ileti gönderme özelliği korundu.",
+     "points": [
+      "Kaldırılacak özellikler 'Diğer hesaplardaki postaları kontrol et' ve 'Gmailify' olarak açıklandı.",
+      "Değişiklik, Ocak 2027 itibarıyla Gmail'in web sürümünde geçerli olacak.",
+      "Gelen tepkiler üzerine Gmail üzerinden farklı bir adresle ileti gönderme desteğinin sürdürülmesine karar verildi.",
+      "Apple Mail gibi üçüncü taraf uygulamaların Gmail erişimi bu düzenlemeden etkilenmeyecek."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214734/1200x675gmail-de-coklu-hesap-kullananlar-dikkat-sistem-degisiyor.jpg",
+     "time": "2026-12-28T11:32+03:00",
+     "sources": [
+      {
+       "name": "Mynet",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUVVHNFlaYWhYOGp0UGExOVM3M18tSzV4bVRTWWNOSUM5eEllTFVoRVJ0b011U2wzV3BLWnVrZUhHcGVYeTA2LUd2RHV2dFM2NVRSdlBzLXM1VngwSkZsbTZ6OUxTeEpkamZFTlBCcXNTd3lPN1J5bnFsanA2VGowUVVUOGFjQVpIVzlBQmptbndSbGt6Q3k3OXEzekhFd0JfbU01QlhrYkhPRTJsbWtyWlhJNFJydU9DVnFIZE1mRFNHd9IBxwFBVV95cUxPT3VXTXkxdlR0aXdxVnUxYWt1UnFZSlc3eS1YUXFhdGFDSVM2WVhFYV82bEJNSVQwU3F3cmhLYlNPTGRib1g2RHo0bW0yM04tWDNOVUpLcXA2UHpIdi1Ga2xIN2p1QXhwaUd0alF1cEk5NGhiVXAydWFlUjNaZjNuaWxhN3BaU2FWSURrSmhkTWxVeVBBeGV1d1BUN2xKVE5kQmdWbXZFV1BzN0syWm43a25QZDRQV1dfeWt3YWNXdzFjVUtpWXdV?oc=5"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/gmail-de-coklu-hesap-kullananlar-dikkat-sistem-degisiyor--214734"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/google-gmail-iki-ozellik-fisini-cekiyor-h231259.html"
+      }
+     ]
+    },
+    {
+     "title": "Tesla FSD Sistemi Orta Doğu'da İlk Olarak Suudi Arabistan'da Açılıyor",
+     "orig": "Tesla FSD, Orta Doğu'ya geliyor: İlk ülke Suudi Arabistan olacak",
+     "key": "Tesla, FSD tam otonom sürüş destek sistemini Orta Doğu pazarında ilk kez Suudi Arabistan'da kullanıma sunmaya hazırlanıyor.",
+     "summary": "Tesla, gelişmiş sürüş destek sistemi FSD'yi (Supervised) Orta Doğu'da ilk defa Suudi Arabistan'da devreye alacak. Başkent Riyad'da test denemelerine başlayan sistemle birlikte Suudi Arabistan, Tesla FSD'nin onaylandığı 42. ülke ve bölge olacak.",
+     "points": [
+      "Orta Doğu bölgesinde Tesla FSD'nin kullanıma açılacağı ilk ülke Suudi Arabistan olacak.",
+      "Sistemin denemelerine başkent Riyad'da başlandı.",
+      "Suudi Arabistan ile birlikte Tesla FSD, dünya genelinde 42 ülke ve bölgede onaylanmış hale geldi."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/tesla-fsd-suudi-arabistan-riyad-kapak-2912.jpg",
+     "time": "2026-12-29T06:54+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/tesla-fsd-suudi-arabistan-orta-dogu"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/tesla-fsd-orta-dogu-da-ilk-kez-kullanima-sunuluyor--214776"
+      }
+     ]
+    },
+    {
+     "title": "Samsung Galaxy Z Fold 9 ile S Pen Desteği Geri Dönebilir",
+     "orig": "Samsung, Galaxy Z Fold 9 serisinde S Pen desteğini geri getirebilir",
+     "key": "Samsung Notes uygulamasının kodlarında rastlanan model kayıtları, son iki modelde kaldırılan S Pen desteğinin Galaxy Z Fold 9 serisinde geri gelebileceğini gösterdi.",
+     "summary": "Samsung Notes uygulamasında yapılan incelemelerde, gecikmeyi azaltan ve kalem hareketini tahmin eden sistem listelerine Galaxy Z Fold 9 serisine ait olduğu düşünülen 'F98' kodu eklendi. Z Fold 7 ve Z Fold 8 modellerinde kasa kalınlığını azaltmak için digitizer katmanı ve kalem desteği kaldırılmıştı. Yeni kod izleri, Temmuz 2027'de tanıtılması beklenen seride S Pen desteğinin yeniden yer alabileceğine işaret ediyor.",
+     "points": [
+      "Samsung Notes 4.4.51.9 sürümündeki çizgi tahmini ve gecikme azaltma listelerine F98 kod adı eklendi.",
+      "F98 kodunun Galaxy Z Fold 9 (SM-F981B) ve Fold 9 Ultra (SM-F986B) modelleriyle ilişkili olduğu belirtiliyor.",
+      "S Pen desteği en son Galaxy Z Fold 6'da yer almış, Fold 7 ve Fold 8 modellerinde kaldırılmıştı.",
+      "Galaxy Z Fold 9 serisinin Temmuz 2027'de tanıtılması ve 4.900-5.050 mAh arası pil kapasitesine sahip olması bekleniyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214761/1200x675samsung-galaxy-z-fold-9-da-s-pen-destegini-geri-getirebilir.jpg",
+     "time": "2026-12-28T21:59+03:00",
+     "sources": [
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/samsung-galaxy-z-fold-9-da-s-pen-destegini-geri-getirebilir--214761"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/galaxy-z-fold-9-samsung-notes-kodlarinda-onemli-ipucu-h231298.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "name": "Ekonomi",
+   "color": "#d9a21b",
+   "pulse": [
+    0,
+    3,
+    6,
+    13,
+    20,
+    10,
+    6,
+    5,
+    6,
+    4,
+    7,
+    3,
+    3,
+    2,
+    1,
+    0,
+    2,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "stories": [
+    {
+     "title": "Ekonomi Koordinasyon Kurulu Toplandı ve Yeni Tedbirler Görüşüldü",
+     "orig": "EKK'dan Made in EU mesajı",
+     "key": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında yılın son toplantısını gerçekleştirdi.",
+     "summary": "Cumhurbaşkanlığı Külliyesi'nde yapılan toplantıda küresel ekonomik koşullar, AB'nin ticaret politikaları ve devlet yardımlarının etkinliği masaya yatırıldı. Toplantının ardından Türkiye ekonomisinin zorlu koşullara karşı dayanıklılığını koruduğu ve dezenflasyon sürecinin sürdüğü vurgulandı.",
+     "points": [
+      "Toplantı, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında gerçekleştirildi.",
+      "AB'nin sanayi ve ticaret politikalarındaki değişimlerin Türkiye'nin dış ticaretine olası etkileri değerlendirildi.",
+      "Devlet yardımlarının etki analizlerine dayalı, sade ve hedef odaklı bir yapıya kavuşturulması ele alındı.",
+      "Toplantıya ilgili bakanlar, kurum başkanları ve üst düzey yetkililer katıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/8a1eb3/1200/675/0/0/0/0?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/ekonomi-yonetiminden-yilin-son-toplantisi-masada-made-in-eu-var-1798443308254.png",
+     "time": "2026-12-28T10:37+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/ekonomi-yonetiminden-yilin-son-toplantisi-masada-made-in-eu-var-7731225"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/ekonomi-koordinasyon-kurulu-ekk-toplandi-43429282"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/ekk-toplandi-3799024"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-toplandi-968091.html"
+      }
+     ]
+    },
+    {
+     "title": "Akkuyu NGS'de Fiziksel Başlatma Aşamasına Geçildi",
+     "orig": "Akkuyu NGS'de ilk elektrik Mart'ta",
+     "key": "Akkuyu Nükleer Güç Santrali'nin 1. güç ünitesinde nükleer yakıt işlemleri başlatıldı.",
+     "summary": "Mersin'in Gülnar ilçesinde yapımı süren Akkuyu NGS'de Yıl Sonu Değerlendirme Toplantısı düzenlendi. Rosatom Genel Müdürü Aleksey Likhachev, santralde üretilecek ilk elektriğin Mart sonu ile Nisan başı gibi şebekeye verilmesini ümit ettiklerini açıkladı.",
+     "points": [
+      "Birinci güç ünitesinde gerçek nükleer yakıtla çalışmaya geçilerek fiziksel başlatma aşaması başlatıldı.",
+      "İlk elektriğin 2027 yılının Mart sonu ile Nisan başında şebekeye verilmesi planlanıyor.",
+      "Santral personelinin yönetimi için her biri 6 uzmandan oluşan 5 vardiya ekibi kuruldu.",
+      "Sinop NGS için dört güç ünitesinden oluşacak kavramsal bir genel yerleşim planı önerildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/6f1c59/1200/675/0/0/864/486?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/akkuyu-ngsde-yeni-gelisme-fiziksel-baslatma-asamasina-gecildi-1798456547051.jpg",
+     "time": "2026-12-28T14:17+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/akkuyu-ngsde-yeni-gelisme-fiziksel-baslatma-asamasina-gecildi-7731334"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/akkuyu-ngs-de-ilk-elektrik-mart-ta-3799051"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-ilk-elektrigin-4-ay-icinde-sebekeye-verilmesi-planlaniyor/4173241"
+      }
+     ]
+    },
+    {
+     "title": "TCMB'den Yapay Zeka İhracatı Analizi",
+     "orig": "TCMB'den dikkat çeken analiz: İhracatta yapay zeka etkisi",
+     "key": "TCMB'nin analizine göre yapay zeka yatırımları Türkiye'nin küresel ihracattaki payını olumsuz etkiledi.",
+     "summary": "Merkez Bankası araştırmacıları tarafından yayımlanan çalışmada, yapay zeka ile ilişkili ürünlerin küresel ticaretteki payının hızla arttığı ancak Türkiye'nin bu alanda geride kaldığı belirtildi. Türkiye'nin dünya mal ihracatındaki payının Haziran 2026 itibarıyla yüzde 1,004'e gerilediği ifade edildi.",
+     "points": [
+      "Temmuz 2025-Haziran 2026 döneminde küresel yapay zeka ürünleri ihracatı yüzde 47,2 arttı.",
+      "Yapay zeka ürünlerinin dünya mal ihracatı içindeki payı yüzde 13,7'ye ulaştı.",
+      "Türkiye'nin bu ürünlerin dünya ihracatından aldığı pay yüzde 0,03 seviyesinde kaldı.",
+      "Türkiye'nin toplam ihracat payındaki 0,092 puanlık düşüşün yarısından fazlası yapay zeka ürünlerinden kaynaklandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/439e96/1200/675/0/0/1280/720?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/tcmbden-yapay-zeka-yatirimlari-turkiyenin-kuresel-ihracattaki-payini-nasil-etkiliyor-analizi-1798452120671.jpg",
+     "time": "2026-12-28T13:02+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/tcmbden-dikkat-ceken-analiz-ihracatta-yapay-zeka-etkisi-7731299"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/yapay-zeka/tcmbden-yapay-zeka-yatirimlari-turkiyenin-kuresel-ihracattaki-payini-nasil-etkiliyor-analizi/4172955"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/tcmb-arastirmacilarindan-yapay-zeka-ihracati-uyarisi-3799005"
+      }
+     ]
+    },
+    {
+     "title": "SPK'dan Tasfiye Edilen Yatırım Fonları İçin Ödeme Açıklaması",
+     "orig": "SPK: Tasfiye edilen yatırım fonlarında 199,5 milyar TL ödeme yapıldı",
+     "key": "SPK, tasfiye edilen 131 fondan 123'ünde 444 bin 995 yatırımcıya toplam 199,5 milyar lira ödeme yapıldığını açıkladı.",
+     "summary": "Sermaye Piyasası Kurulu, tasfiye sürecindeki yatırım fonlarında 25 Aralık 2026 itibarıyla güncel verileri paylaştı. Açıklamada, olağan tasfiye kapsamındaki 97 fonun tamamlandığı, bazı fonlar için ise yıl sonuna kadar yeni ödeme ve tasfiye adımlarının belirlendiği bildirildi.",
+     "points": [
+      "Olağan tasfiye kapsamındaki 97 fonda 78,4 milyar lira ödeme yapılarak süreç tamamlandı.",
+      "Olağanüstü tasfiye kapsamındaki 26 fonda 121,1 milyar lira ödeme gerçekleştirildi.",
+      "Yatırım tutarının veya portföy değerinin tamamı ödenen tekil yatırımcı sayısı 401 bin 747 oldu.",
+      "Belirli fonlarda kalan tutarı 250 bin lira ve altında olanlara en geç 31 Aralık 2026'ya kadar ödeme yapılması kararlaştırıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/993adf/1200/675/0/0/1672/941?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/son-dakika-spk-acikladi-445-bin-yatirimciya-1995-milyar-lira-odeme-yapildi-1798446068037.jpg",
+     "time": "2026-12-28T11:01+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/son-dakika-spk-acikladi-444-bin-yatirimciya-1995-milyar-lira-odeme-yapildi-7731234"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/spk-yatirimcilara-toplam-1995-milyar-tl-odeme-yapildi-968098.html"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/spk-tasfiye-edilen-yatirim-fonlarinda-199-5-milyar-tl-odeme-yapildi-3799033"
+      }
+     ]
+    },
+    {
+     "title": "İŞKUR Program Ödemelerine Yüzde 30 Zam Yapıldı",
+     "orig": "İŞKUR ödemelerine yüzde 30 zam! Günlük tutar 1.790 liraya yükseliyor",
+     "key": "İşgücü Uyum ve İŞKUR Gençlik programlarında günlük ödeme tutarı 1.790 liraya yükseltildi.",
+     "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 2027 yılı itibarıyla İŞKUR program katılımcılarına yapılan günlük ödemelerin yüzde 30 oranında artırılacağını duyurdu. Yeni düzenlemeyle ayda 14 gün katılım sağlayan vatandaşlar ve öğrenciler 25 bin 60 liraya kadar ödeme alabilecek.",
+     "points": [
+      "Mevcut 1.375 liralık günlük ödeme tutarı 1.790 liraya çıkarıldı.",
+      "Günlük ödeme tutarında 415 liralık artış sağlandı.",
+      "Ayda 14 güne kadar katılım sağlayanlar toplam 25.060 TL alabilecek.",
+      "Düzenleme hem İşgücü Uyum Programı'nı hem de İŞKUR Gençlik Programı'nı kapsıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/e9a688/1200/675/0/0/1120/630?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/bakan-isikhan-isgucu-uyum-programimiz-ve-iskur-genclik-programimiz-kapsaminda-katilimcilarimiza-yapilan-odemey-1798466821404.jpeg",
+     "time": "2026-12-28T17:07+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/iskur-odemelerine-yuzde-30-zam-gunluk-tutar-1790-liraya-yukseliyor-7731407"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/kapalicarsi-esnafi-kira-getirisini-degerlendiriyor-3799059"
+      }
+     ]
+    },
+    {
+     "title": "Bakan Kacır'dan Kadın Girişimcilere 23,5 Milyar Lira Destek Açıklaması",
+     "orig": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk",
+     "key": "Sanayi ve Teknoloji Bakanı Kacır, KOSGEB destekleriyle 78 binden fazla kadın girişimciye 23,5 milyar lira sağlandığını açıkladı.",
+     "summary": "Kadının Güçlenmesi Koordinasyon Kurulu II. Toplantısı'nda konuşan Bakan Fatih Kacır, kadınların istihdamda ve girişimcilikte önünün açılmasına yönelik yürütülen çalışmaları paylaştı. Kacır, kadın girişimcilere KOSGEB kapsamında pozitif ayrımcılık uygulandığını belirtti.",
+     "points": [
+      "KOSGEB iş geliştirme desteğinde kadın girişimcilere 2,5 milyon liraya kadar geri ödemeli destek veriliyor.",
+      "2026 yılında sahibi kadın olan 4 bin 513 işletmeye 2,4 milyar lira KOSGEB desteği sağlandı.",
+      "Uluslararası patent başvurularındaki kadın buluşçu oranında Türkiye yüzde 25,3 ile dünyada ikinci sırada yer alıyor.",
+      "Milyar dolar değerlemeyi aşan 8 teknoloji girişiminden 5'i kadın girişimciler tarafından kuruldu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/fatih-kacir-aa-2513565.jpg",
+     "time": "2026-12-28T16:55+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661"
+      }
+     ]
+    },
+    {
+     "title": "Türk Müteahhitlerinin Yurt Dışı Projelerinde Ulaştırma Yatırımları Öne Çıktı",
+     "orig": "TMB Başkanı Eren: Uluslararası projelerde ulaştırma öne çıktı",
+     "key": "TMB Başkanı Erdal Eren, Türk müteahhitlerinin bu yıl üstlendiği uluslararası projelerde ulaştırma yatırımlarının ilk sırada yer aldığını bildirdi.",
+     "summary": "Türkiye Müteahhitler Birliği Başkanı Erdal Eren, sektörün 2026 yılındaki faaliyetlerini ve 2027 beklentilerini değerlendirdi. Türk müteahhitlerinin ocak-kasım döneminde 43 ülkede 8,5 milyar dolarlık 142 yeni proje üstlendiği açıklandı.",
+     "points": [
+      "Sektörün 1972'den bu yana üstlendiği toplam proje bedeli 572,7 milyar dolara ulaştı.",
+      "Suudi Arabistan, Libya, Polonya, Romanya ve Türkmenistan en çok iş üstlenilen 5 ülke oldu.",
+      "Kara yolu, tünel, köprü, havalimanı ve demir yolunu kapsayan ulaştırma projelerinin payı yüzde 58,4 oldu.",
+      "Suudi Arabistan'daki üç kara yolu projesinin toplam bedeli yaklaşık 1,5 milyar dolar olarak açıklandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://geoim.bloomberght.com/l/2026/12/28/ver1798464664/3799065/jpg/1280x720",
+     "time": "2026-12-28T16:29+03:00",
+     "sources": [
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/tmb-baskani-eren-ulastirma-projeleri-one-cikti-3799065"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/turk-muteahhitlerinin-yurt-disi-projelerinde-bu-yil-ulastirma-yatirimlari-one-cikti/4173041"
+      }
+     ]
+    },
+    {
+     "title": "2027-2031 Ulusal İş Sağlığı ve Güvenliği Politika Belgesi Yayımlandı",
+     "orig": "Bakan Işıkhan duyurdu: İŞKUR programlarındaki günlük ödeme yüzde 30 arttı",
+     "key": "Çalışma ve Sosyal Güvenlik Bakanı Işıkhan, iş sağlığı ve güvenliğini bir yaşam kültürü haline getirmeyi amaçladıklarını açıkladı.",
+     "summary": "Resmi Gazete'de yayımlanan 2027-2031 Ulusal İş Sağlığı ve Güvenliği Politika Belgesi'nin tanıtım töreninde konuşan Bakan Vedat Işıkhan, yeni dönemin hedeflerini paylaştı. Belgenin dört temel öncelik alanı ve on beş politika üzerine inşa edildiği belirtildi.",
+     "points": [
+      "Politika belgesinin vizyonu sorumlu işveren, bilinçli çalışan ve etkin otorite olarak belirlendi.",
+      "2031 sonuna kadar 100 bin çalışan başına ölümlü iş kazası sıklık oranının yüzde 30 azaltılması hedefleniyor.",
+      "Meslek hastalığı ön tanı oranının yüzde 100 artırılması amaçlanıyor.",
+      "Törende ayrıca İşgücü Uyum ve İŞKUR Gençlik programlarındaki günlük ödemenin 1.790 liraya yükseltildiği duyuruldu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2370000/isci-istihdam-ise-alim-getty-2371974.jpg",
+     "time": "2026-12-28T16:00+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-is-sagligi-ve-guvenliginin-bir-yukumlulukten-ote-bir-yasam-kulturu-haline-gelmesini-istiyoruz/4173579"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "futbol",
+   "name": "Futbol",
+   "color": "#3cae7a",
+   "pulse": [
+    4,
+    1,
+    4,
+    3,
+    5,
+    4,
+    6,
+    3,
+    0,
+    4,
+    2,
+    1,
+    2,
+    2,
+    4,
+    0,
+    7,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "stories": [
+    {
+     "title": "Galatasaray Kulübü Başkanı Dursun Özbek yeni yıl etkinliğinde konuştu",
+     "orig": "Galatasaray Başkanı Dursun Özbek: \"Bu sene kadın basketbolda çok iddialıyız\"",
+     "key": "Galatasaray Kulübü Başkanı Dursun Özbek, kadın basketbolda bu sene çok iddialı olduklarını ve Türkiye Kupası'nı müzelerine götürdüklerini söyledi.",
+     "summary": "Galatasaray Başkanı Dursun Özbek, 1905 GSYİAD'ın İstanbul'da gerçekleştirdiği yeni yıl gala yemeğinde basın mensuplarına açıklamalarda bulundu. Özbek, kadın basketbolda elde edilen Türkiye Kupası başarısına dikkat çekerek ligin ikinci yarısı ve Avrupa maçları için iddialı olduklarını belirtti. Organizasyonda konuşan 1905 GSYİAD Başkanı Murat Sancaktar ise 5 sene üst üste şampiyonluk hedeflediklerini ifade etti.",
+     "points": [
+      "Etkinlik 1905 GSYİAD tarafından İstanbul'da bir otelde düzenlendi.",
+      "Galatasaray Kadın Basketbol Takımı Halkbank Kadınlar Türkiye Kupası'nı kazandı.",
+      "Dursun Özbek, Trendyol Süper Lig ve Avrupa'da en iyisini yapacaklarını kaydetti.",
+      "1905 GSYİAD Başkanı Murat Sancaktar 'Yıl 2027, hedef 27' diyerek üst üste beşinci şampiyonluk hedeflediklerini belirtti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b32c2c2640bbb504c811277.jpg",
+     "time": "2026-12-28T23:13+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/dursun-ozbek-avrupada-ve-super-ligde-en-iyisini-yapacagiz-43430085"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/galatasaray-kulubu-baskani-ozbek-kadin-basketbolda-bu-sene-cok-iddialiyiz/4174007"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/basketbol/2026/12/28/galatasaray-baskani-dursun-ozbek-bu-sene-kadin-basketbolda-cok-iddialiyiz"
+      }
+     ]
+    },
+    {
+     "title": "Fenerbahçe Antalya kampı hazırlıklarına başladı ve eksikleri duyurdu",
+     "orig": "Fenerbahçe resmen açıkladı! Asensio ve Mimovic kamp kadrosuna dahil edilmedi",
+     "key": "Fenerbahçe, Süper Lig'in ikinci yarısı öncesi Antalya kampındaki ilk antrenmanını gerçekleştirdi ve kamp kadrosunda yer almayan futbolcuları açıkladı.",
+     "summary": "Süper Lig'in ikinci devre hazırlıkları kapsamında Antalya'da kamp yapan Fenerbahçe, ilk antrenmanını kamp yaptığı otelin sahasında teknik direktör Emre Belözoğlu yönetiminde yaptı. Sarı-lacivertli kulüp, tedavi süreçleri süren ve teknik heyet kararıyla kamp kadrosuna dahil edilmeyen futbolcuları resmi olarak duyurdu.",
+     "points": [
+      "Antalya kampındaki ilk idman koşu, ısınma, koordinasyon ve pas çalışmalarıyla yapıldı.",
+      "Marco Asensio, Alaettin Ekici ve Amara Diouf tedavi ve rehabilitasyon süreçleri nedeniyle kamp kadrosuna alınmadı.",
+      "Ognjen Mimovic teknik heyet planlaması doğrultusunda kadroya dahil edilmedi.",
+      "Kadroda yer almayan oyuncular çalışmalarını Samandıra Can Bartu Tesisleri'nde sürdürecek."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/e0c87d/1200/675/0/0/1600/900?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/fenerbahce-antalya-kampindaki-ilk-antrenmanini-yapti-1798481891492.jpg",
+     "time": "2026-12-28T21:18+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/28/fenerbahce-antalya-kampindaki-ilk-antrenmanini-yapti"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/fenerbahcede-marco-asensio-ve-ognjen-mimovic-antalya-kamp-kadrosuna-dahil-edilmedi/4173373"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-resmen-acikladi-asensio-ve-mimovic-kamp-kadrosuna-dahil-edilmedi-43429588"
+      }
+     ]
+    },
+    {
+     "title": "Ziraat Türkiye Kupasinda Son 16 Turu Mac Programi Aciklandi",
+     "orig": "Ziraat Türkiye Kupası'nda son 16 turu maçlarının programı açıklandı",
+     "key": "Ziraat Türkiye Kupası'nda son 16 turu maçlarının programı 12, 13 ve 14 Ocak 2027 tarihlerinde oynanacak şekilde açıklandı.",
+     "summary": "Türkiye Futbol Federasyonu, Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının takvimini duyurdu. Buna göre kupadaki karşılaşmalar 12, 13 ve 14 Ocak tarihlerinde gerçekleştirilecek.",
+     "points": [
+      "12 Ocak Salı maçları: Konyaspor-Erzurumspor FK (15.30), Amed SK-Samsunspor (18.00), Gaziantep FK-Galatasaray (20.30).",
+      "13 Ocak Çarşamba maçları: Gençlerbirliği-Başakşehir (15.30), Çorum FK-Trabzonspor (18.00), Fenerbahçe-Kocaelispor (20.30).",
+      "14 Ocak Perşembe maçları: Rizespor-Alanyaspor (17.00), Kasımpaşa-Beşiktaş (20.30)."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2134000/2134500.jpg",
+     "time": "2026-12-28T16:47+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/spor/turkiye-kupasinda-son-16-turu-heyecani-12-ocakta-baslayacak-968154.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-maclarinin-programi-aciklandi/4173640"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/ziraat-turkiye-kupasinda-son-16-turu-musabakalarinin-programi-aciklandi-43429846"
+      }
+     ]
+    },
+    {
+     "title": "Çaykur Rizespor'dan Mustafa Erhan Hekimoğlu transferi açıklaması",
+     "orig": "Çaykur Rizespor'dan Mustafa Erhan Hekimoğlu açıklaması!",
+     "key": "Çaykur Rizespor, Beşiktaşlı futbolcu Mustafa Erhan Hekimoğlu'nun transfer edileceği yönündeki iddiaların gerçeği yansıtmadığını açıkladı.",
+     "summary": "Karadeniz ekibi Çaykur Rizespor, son günlerde basın ve sosyal medyada yer alan Mustafa Erhan Hekimoğlu transferi iddiaları üzerine resmi bir açıklama yayınladı. Kulüp, genç futbolcuyla ilgili devre arası transfer döneminde herhangi bir girişimlerinin veya planlamalarının olmadığını duyurdu.",
+     "points": [
+      "İddiaların gerçeği yansıtmadığı vurgulandı.",
+      "Beşiktaş'ın genç yeteneği Mustafa Erhan Hekimoğlu için herhangi bir girişim veya planlama bulunmuyor.",
+      "Taraftarlardan yalnızca kulübün resmi hesaplarından yapılan duyurulara itibar etmeleri istendi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/58d8b5/1200/675/0/0/1500/844?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/1798489942502.jpeg",
+     "time": "2026-12-28T23:35+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/28/caykur-rizespordan-mustafa-erhan-hekimoglu-aciklamasi"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/rizespordan-mustafa-hekimoglu-iddialarina-yanit-43430068"
+      }
+     ]
+    },
+    {
+     "title": "Kayserispor'da Teknik Direktör Ömer Erdoğan ile 1.5 Yıllık Sözleşme İmzalandı",
+     "orig": "Ömer Erdoğan: Kayserispor’un bulunması gereken yer Süper Lig!",
+     "key": "Trendyol 1. Lig ekibi Kayserispor, teknik direktör Ömer Erdoğan ile 1,5 yıllık sözleşme imzaladı.",
+     "summary": "Sezon başında göreve gelen Atila Gerin ile yollarını ayıran Kayserispor, teknik direktörlük görevine Ömer Erdoğan'ı getirdi. Takımın Antalya Belek'teki kampına katılan yeni teknik direktör, camiaya şampiyonluk inancını vurgulayarak mücadele gücü yüksek bir futbol oynatmak istediğini belirtti.",
+     "points": [
+      "Ömer Erdoğan ile 1,5 yıllık sözleşme imzalandı.",
+      "Anlaşma başkan Ali Çamlı ve yönetim kurulu ile kısa sürede gerçekleşti.",
+      "Kayserispor ligin ilk yarısını geride bıraktıktan sonra Antalya'da kamp çalışmalarını sürdürüyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/e453e1/1200/675/0/0/1600/901?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/omer-erdogan-kayserisporun-bulunmasi-gereken-yer-super-lig-1798488520626.jpg",
+     "time": "2026-12-28T23:09+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2026/12/28/omer-erdogan-kayserisporun-bulunmasi-gereken-yer-super-lig"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/kayserisporda-omer-erdogan-donemi-resmen-basladi-43429924"
+      }
+     ]
+    },
+    {
+     "title": "Arda Güler Globe Soccer Ödülleri'nde Yılın Golü ve Maradona Ödülü'nü Aldı",
+     "orig": "Cristiano Ronaldo'dan Arda Güler'e övgü",
+     "key": "Real Madrid forması giyen Arda Güler, 2026 Küresel Futbol Ödülleri'nde Maradona Ödülü'nün sahibi oldu ve LaLiga'da yılın golünü attı.",
+     "summary": "Dubai'de düzenlenen 2026 Küresel Futbol Ödülleri töreninde milli futbolcu Arda Güler prestijli ödüllere layık görüldü. Elche maçında kendi yarı sahasından attığı 70 metrelik golle LaLiga'da yılın golünü seçilen Güler, aynı zamanda Maradona Ödülü'nü kazandı. Törende konuşan Cristiano Ronaldo da Arda Güler'i geleceğin en büyük yıldızları arasında gösterdi.",
+     "points": [
+      "Arda Güler, Real Madrid'in Elche'yi 4-1 yendiği maçta 70 metreden gol atmıştı.",
+      "Törende Kylian Mbappe yılın erkek oyuncusu, Lamine Yamal ise en değerli oyuncu (MVP) seçildi.",
+      "Cristiano Ronaldo, Arda Güler ve Lamine Yamal'ı geleceğin örnek alınan yıldızları arasında övdü."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b328a74640bbb504c811203.jpg",
+     "time": "2026-12-28T22:49+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/cristiano-ronaldodan-arda-gulere-ovgu/4174000"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/arda-gulere-prestijli-odul-laligada-yilin-golu-secildi-43429968"
+      }
+     ]
+    },
+    {
+     "title": "Halkbank Kadınlar Türkiye Kupası'nı Fenerbahçe'yi Yenen Galatasaray Kazandı",
+     "orig": "Halkbank Kadınlar Türkiye Kupası finali ertelendi!",
+     "key": "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Türkiye Kupası finalinde Fenerbahçe Tarfin'i 55-51 mağlup ederek şampiyon oldu.",
+     "summary": "Kocaeli'de oynanan ve taraftar olayları nedeniyle üçüncü çeyreğinde yarıda kalarak ertelenen Halkbank Kadınlar Türkiye Kupası finali, Turkcell Basketbol Gelişim Merkezi'nde seyircisiz olarak tamamlandı. Mücadeleyi 55-51 kazanan Galatasaray Çağdaş Faktoring kupanın sahibi olurken, 21 sayı kaydeden Natasha Howard maçın en iyi oyuncusu (MVP) seçildi.",
+     "points": [
+      "Final maçı ilk gün tribün olayları ve meşaleler nedeniyle 42-35'lik skorla ertelenmişti.",
+      "Karşılaşma Turkcell Basketbol Gelişim Merkezi'nde seyircisiz olarak kaldığı yerden devam etti.",
+      "Galatasaray'da Natasha Howard 21 sayıyla MVP ödülünü aldı.",
+      "Şampiyonluk kupasını Galatasaray'a TBF Başkanvekili Harun Erdenay takdim etti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3151889a08a601f67d708a.jpg",
+     "time": "2026-12-28T18:41+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/basketbol-halkbank-kadinlar-turkiye-kupasi-finalinde-galatasaray-cagdas-faktoring-sampiyon-oldu/4173813"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/halkbank-kadinlar-turkiye-kupasi-finali-ertelendi-43428942"
+      }
+     ]
+    },
+    {
+     "title": "Ziraat Türkiye Kupası Nedeniyle Süper Lig 17. Hafta Programı Değişti",
+     "orig": "Trendyol Süper Lig'in 17. hafta programında değişiklik",
+     "key": "Ziraat Türkiye Kupası son 16 turu maçları nedeniyle Trendyol Süper Lig'in 17. hafta programında değişikliğe gidildi.",
+     "summary": "Türkiye Futbol Federasyonu, kupadaki son 16 turu eşleşmelerini dikkate alarak Trendyol Süper Lig'in 17. hafta maç programında düzenleme yaptı. Yapılan açıklamaya göre bazı karşılaşmaların oynanacağı gün ve saatlerde değişiklik gerçekleştirildi.",
+     "points": [
+      "Değişiklik Ziraat Türkiye Kupası son 16 turu maç takvimi sebebiyle yapıldı.",
+      "17. hafta karşılaşmaları 15, 16, 17 ve 18 Ocak 2027 tarihlerinde oynanacak.",
+      "Gaziantep FK-Galatasaray maçı 15 Ocak Cuma günü saat 20.00'de yapılacak."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b32668b972beacfe6f5098d.jpg",
+     "time": "2026-12-28T18:03+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/trendyol-super-ligin-17-hafta-programinda-degisiklik/4173762"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/super-ligde-17-haftanin-programi-aciklandi-43429852"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siyaset",
+   "name": "Siyaset",
+   "color": "#5b8def",
+   "pulse": [
+    0,
+    0,
+    1,
+    1,
+    3,
+    2,
+    4,
+    1,
+    1,
+    1,
+    0,
+    3,
+    3,
+    7,
+    3,
+    11,
+    2,
+    4,
+    0,
+    0,
+    0,
+    5,
+    1,
+    0
+   ],
+   "stories": [
+    {
+     "title": "İçişleri Bakanlığı'ndan kimlik kartı uyarısı ve mesai saati uzatımı",
+     "orig": "Bakan Çiftçi'den geçerlilik süresi dolacak kimlik kartları için uyarı",
+     "key": "2026 yılı sonunda 10 yıllık geçerlilik süresi dolacak kimlik kartlarının yenilenmesi gerekiyor.",
+     "summary": "İçişleri Bakanı Mustafa Çiftçi, sosyal medya hesabından yaptığı açıklamada 2026 yılının sonuna yaklaşılırken 10 yıllık geçerlilik süresi dolmak üzere olan kimlik kartlarının yenilenmesi gerektiğini hatırlattı. Önümüzdeki yıl 8 milyon 655 bin 712 kimlik kartının süresinin sona ereceğini belirten Çiftçi, yıl sonu yoğunluğunu azaltmak için tüm nüfus müdürlüklerinde hafta içi mesai sürelerinin yıl sonuna kadar birer saat uzatıldığını bildirdi.",
+     "points": [
+      "Önümüzdeki yıl 8 milyon 655 bin 712 kimlik kartının geçerlilik süresi sona erecek.",
+      "Yenileme işlemleri randevu.nvi.gov.tr, e-Devlet veya ALO 199 üzerinden yapılabiliyor.",
+      "Ödemeler Dijital Vergi Dairesi, anlaşmalı bankalar, PTT ve vergi dairelerine yatırılabiliyor.",
+      "Başvurular biyometrik fotoğraf ve mevcut kimlikle ilçe nüfus müdürlüklerine şahsen gerçekleştiriliyor.",
+      "Tüm nüfus müdürlüklerinde hafta içi mesai süreleri yıl sonuna kadar birer saat uzatıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1740000/yeni-kimlik-aa-1740023.jpg",
+     "time": "2026-12-29T00:18+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/bakan-ciftciden-gecerlilik-suresi-dolacak-kimlik-kartlari-icin-uyari-968179.html"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/galeri-bakan-ciftciden-kimlik-karti-uyarisi-8-milyondan-fazla-kisiyi-ilgilendiriyor-1757685"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/bakan-ciftci-den-yurttaslara-uyari-gecerlilik-tarihini-kontrol-edin-dedi-4-adimi-anlatti-2568784"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2026/12/28/bakan-ciftciden-vatandaslara-kimlik-karti-uyarisi"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-kimlik-karti-uyarisi-43430049"
+      }
+     ]
+    },
+    {
+     "title": "AK Parti Sözcüsü Ömer Çelik'ten Küba'ya yönelik saldırılara tepki",
+     "orig": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+     "key": "AK Parti Sözcüsü Ömer Çelik, Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırıların kabul edilemez olduğunu belirtti.",
+     "summary": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, MYK toplantısının ardından düzenlediği basın toplantısında Venezuela ve İran'ın ardından Küba'ya gerçekleştirilen saldırıları eleştirdi. Bu tür müdahalelerin Birleşmiş Milletler Şartı'na ve uluslararası hukuka aykırı olduğunu vurgulayan Çelik, sorunların diplomasi ve müzakereyle çözülmesi gerektiğini ifade etti.",
+     "points": [
+      "Ömer Çelik, Küba'ya yönelik saldırıların ilkesel olarak karşısında olduklarını söyledi.",
+      "Hiçbir ülkenin rejim değiştirme veya potansiyel tehdit adı altında hedef alınamayacağını belirtti.",
+      "1 Ocak sabahı saat 08.30'da Galata Köprüsü'nde Gazze'ye destek yürüyüşü gerçekleştirileceğini açıkladı.",
+      "Terörsüz Türkiye sürecinin kendi ritmi içerisinde verimli yürüdüğünü ve yeni yılda önemli bazı iyi gelişmelerin duyulacağını kaydetti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b32c8fe052c311acfb620e6.jpg",
+     "time": "2026-12-29T07:00+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/omer-celik-kubaya-saldiri-kabul-edilemez-43430100"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-kubanin-egemenligine-ve-toprak-butunlugune-donuk-saldirilar-kabul-edilemez-968163.html"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/abdnin-kubaya-saldirisi-omer-celik-ilkesel-olarak-karsisindayiz-1757661"
+      }
+     ]
+    },
+    {
+     "title": "MHP Lideri Bahçeli'den Barış 2027 vizyon bildirisi ve Ankara vurgusu",
+     "orig": "MHP Genel Başkanı Bahçeli: Dünyanın barış ve adalet merkezi Ankara'dır",
+     "key": "MHP Lideri Devlet Bahçeli, dünyanın barış ve adalet merkezinin Ankara olduğunu belirtti.",
+     "summary": "MHP Genel Başkanı Devlet Bahçeli, Türkgün gazetesinde yayımlanan 'Barış 2027: Tam Not Ülke, Bölge ve Küresel Anlamda Barış Vizyon Belgesi'ni açıkladı. Ankara'nın sömürgeci geçmişin utancını taşımayan ve tarafları müzakere masasında buluşturan nadir diplomatik meşruiyet odaklarından biri olduğunu vurgulayan Bahçeli, 2027 yılını kalıcı barış seferberliğinin başlatılması için tarihi bir eşik olarak değerlendirdi.",
+     "points": [
+      "Barış vizyonu insani, çevresel, toplumsal, milli, bölgesel ve küresel barış olmak üzere altı temel unsurdan oluşuyor.",
+      "Batı merkezli uluslararası sistem ve güvenlik mimarisi ile BM, AB ve NATO eleştirildi.",
+      "Terörsüz Türkiye'nin Türk barışı tasavvurunun birinci halkasını oluşturduğu ifade edildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b32ca96052c311acfb620f9.jpg",
+     "time": "2026-12-29T07:00+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/bahceli-ankara-barisin-merkezi-43430103"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/yazarlar/ovur/2026/12/29/bahceliden-ezber-bozan-baris-cagrisi"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/mhp-genel-baskani-bahceli-dunyanin-baris-ve-adalet-merkezi-ankaradir-968143.html"
+      }
+     ]
+    },
+    {
+     "title": "Dışişleri'nin Küba açıklamasına YENİ Parti'den tepki geldi",
+     "orig": "Dışişleri Bakanlığı'ndan saatler sonra 'Küba' açıklaması: 'Kınama' ve 'ABD' yok",
+     "key": "Dışişleri Bakanlığı'nın Küba'daki gelişmeler üzerine yaptığı açıklamada ABD'yi kınamaması tepki çekti.",
+     "summary": "Dışişleri Bakanlığı, ABD'nin Küba'ya düzenlediği hava saldırısının ardından gelişmeleri yakından takip ettiklerini ve sorunların diyalog yoluyla çözülmesi gerektiğini bildiren yazılı bir açıklama yayımladı. Açıklamada saldırıyı düzenleyen ABD'nin adının geçmemesi ve kınama yapılmaması muhalefet partileri ve meslek örgütleri tarafından eleştirildi.",
+     "points": [
+      "Dışişleri Bakanlığı açıklamasında bölgesel istikrar ve uluslararası hukuka vurgu yapıldı.",
+      "Havana Büyükelçiliğinin Türk vatandaşlarıyla iletişimini sürdürdüğü belirtildi.",
+      "YENİ Parti Dış Politika Koordinatörü İlhan Uzgel, bakanlığın açıklamasını 'laf dolaştırıyorlar' diyerek kınadı.",
+      "ABD Dışişleri Bakanı Marco Rubio'nun Küba saldırılarına ilişkin 27 Ocak'ta Senato'da ifade vermesi planlanıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/58bfd49f-a758-477c-96a3-e1df6502e618.jpg",
+     "time": "2026-12-29T00:09+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/abd-nin-disisleri-bakani-rubio-kuba-saldirisina-iliskin-ifade-verecek-2568797"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/disislerinden-abdnin-kuba-saldirisi-sonrasi-uluslararasi-hukuk-vurgusu-1757670"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/disisleri-bakanligindan-abdnin-kubaya-saldirisina-iliskin-aciklama-43429982"
+      }
+     ]
+    },
+    {
+     "title": "Dışişleri Bakanı Hakan Fidan'dan Suudi mevkidaşıyla telefon görüşmesi",
+     "orig": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistanlı mevkidaşı Bin Ferhan ile görüştü",
+     "key": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Bin Ferhan ile telefonda görüştü.",
+     "summary": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal Bin Ferhan ile bir telefon görüşmesi gerçekleştirdi. Dışişleri Bakanlığı kaynaklarından edinilen bilgiye göre görüşmede bölgedeki son gelişmeler ele alındı.",
+     "points": [
+      "Görüşme, Türkiye ve Suudi Arabistan'ın da aralarında bulunduğu altı ülkenin Sudan'daki gelişmelere ilişkin ortak açıklamasının ardından yapıldı.",
+      "Fidan ve Bin Ferhan daha önce 18 Aralık'ta Berlin'deki Bölgesel Dörtlü Dışişleri Bakanları Toplantısı'nda bir araya gelmişti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/fidan-933387(3).jpg",
+     "time": "2026-12-28T22:18+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/bakan-fidan-suudi-arabistanli-mevkidasiyla-gorustu-1757684"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/disisleri-bakani-hakan-fidan-suudi-arabistanli-mevkidasi-al-suud-ile-gorustu-43430058"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-968171.html"
+      }
+     ]
+    },
+    {
+     "title": "Bakan Ersoy ve Bakan Çiftçi'den Körfez ve Avrupa vizeleri toplantısı",
+     "orig": "Bakan Ersoy ve Bakan Çiftçi’den vize zirvesi… Körfez ve Avrupa ülkelerine yönelik vize uygulamaları masaya yatırıldı",
+     "key": "Kültür ve Turizm Bakanı Ersoy ve İçişleri Bakanı Çiftçi vize uygulamalarını değerlendirdi.",
+     "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy ve İçişleri Bakanı Mustafa Çiftçi, İçişleri Bakanlığının ev sahipliğinde 'Körfez ve Avrupa Ülkeleri Vizeleri' konulu bir toplantı gerçekleştirdi. Toplantıda Türkiye'nin turizm hedefleri doğrultusunda mevcut vize uygulamaları ve kurumlar arası koordinasyon ele alındı.",
+     "points": [
+      "Toplantı, İçişleri Bakanlığının ev sahipliğinde düzenlendi.",
+      "Avrupa ve Körfez ülkeleriyle seyahat hareketliliğinin geliştirilmesi amaçlanıyor.",
+      "Görüşmede ülkenin güvenlik hassasiyetleri de göz önünde bulunduruldu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/AW864220_01-274793.jpg",
+     "time": "2026-12-28T21:55+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/bakan-ersoy-ve-bakan-ciftciden-vize-zirvesi-1757682"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi-968169.html"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-ve-bakan-ciftciden-vize-zirvesi-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalari-masaya-yatirildi-43430014"
+      }
+     ]
+    },
+    {
+     "title": "YENİ Parti lideri Özel'den cumhurbaşkanlığı adaylığı ve Küba açıklaması",
+     "orig": "Özel: Milletin oyları her şeyi düzene koyar",
+     "key": "YENİ Parti Genel Başkanı Özgür Özel, cumhurbaşkanlığı seçimi için en güçlü adayı çıkaracaklarını belirtti.",
+     "summary": "YENİ Parti Genel Başkanı Özgür Özel, Karar TV canlı yayınında cumhurbaşkanlığı adaylığına ilişkin değerlendirmelerde bulunarak geçmişteki hataları tekrarlamayacaklarını ve en güçlü adayla yola çıkacaklarını söyledi. İnönü Sergisi'nin açılışında da konuşan Özel, halkın ilk seçimde oylarıyla her şeyi düzene koyacağını ifade ederken, ABD'nin Küba'ya yönelik saldırısını da kınadı.",
+     "points": [
+      "Özel, 2023 seçimlerindeki aday tercihini eleştirerek ortak aday veya kazanacak isim etrafında birleşeceklerini vurguladı.",
+      "Adaylık sürecinde Ekrem İmamoğlu veya Mansur Yavaş gibi isimler için gerekirse fedakarlık yapılacağını belirtti.",
+      "ABD'nin Küba'ya yönelik saldırılarına tepki göstererek Trump yönetimini uluslararası hukuka uymaya davet etti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b32ea5f9a08a601f67d7635.jpg",
+     "time": "2026-12-29T07:00+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/ozel-milletin-oylari-her-seyi-duzene-koyar-43430140"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/ozgur-ozelden-cumhurbaskani-adayi-aciklamasi-en-guclu-aday-kimse-o-olacak-1757698"
+      }
+     ]
+    },
+    {
+     "title": "Milli Eğitim Bakanı Tekin: Ara tatilleri kaldırmak gündemimizde yok",
+     "orig": "Okullarda ara tatil tartışması sürüyor: ‘Çocuğun kendini geliştireceği şekilde düzenlenmeli’",
+     "key": "Milli Eğitim Bakanı Yusuf Tekin, ara tatillerin kaldırılmasına ilişkin bir gündemlerinin olmadığını açıkladı.",
+     "summary": "Milli Eğitim Bakanı Yusuf Tekin, bir televizyon programında yaptığı açıklamada velilerden gelen taleplere karşın şu an için ara tatilleri kaldırmayı düşünmediklerini belirtti. Eğitim-öğretim takviminin planlandığı gibi yürüyeceğini ifade eden Tekin, ikinci yarıyıldaki ara tatilin Ramazan Bayramı ile birleştirildiğini hatırlattı.",
+     "points": [
+      "Bakan Tekin, 2027'de Milli Eğitim Akademisi'ne 15 bin öğretmen adayının alınacağını bildirdi.",
+      "Öncelikli hedefin her okulda en az bir PDR öğretmeni görev yapması olduğunu belirtti.",
+      "LGS ve YKS sisteminde bir değişiklik olmadığını, sadece yeni müfredata uygun soru havuzu oluşturulacağını kaydetti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/5e558e18-5f43-4949-828b-227f6227f8f6.jpg",
+     "time": "2026-12-29T04:00+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/okullarda-ara-tatil-tartismasi-suruyor-cocugun-kendini-gelistirecegi-sekilde-duzenlenmeli-2568751"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/bakan-tekin-su-an-icin-ara-tatilleri-kaldirmak-gundemimizde-yok-968059.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim",
+   "name": "Bilim",
+   "color": "#9b6bdc",
+   "pulse": [
+    0,
+    0,
+    0,
+    7,
+    3,
+    0,
+    2,
+    0,
+    3,
+    3,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "stories": [
+    {
+     "title": "Claude'un masaüstü uygulamasında sistem bilgisi toplayan modül bulundu",
+     "orig": "Yapay zeka modeli Claude'un masaüstü uygulamasında bilgisayarları inceleyen \"yerleşik modül\" bulunduğu iddiası",
+     "key": "Anthropic ekibinden Addy Osmani, modülün hesap çiftlikleri ve politikaya aykırı erişimleri tespit etmek için bazı hesaplarda yapılan bir test olduğunu doğruladı.",
+     "summary": "ABD merkezli X platformundaki bir kullanıcının, Claude'un masaüstü uygulamasının Windows ve macOS versiyonlarında sistem bilgisi toplayan \"Umber Finch\" adlı yerleşik bir modül bulduğu öne sürüldü. İddiaların yayılmasının ardından Anthropic ekibinden Addy Osmani, bu modülün bazı Claude Masaüstü hesaplarında kurallara aykırı erişimleri tespit etmek amacıyla yapılan bir test olduğunu açıkladı.",
+     "points": [
+      "Modülün çevrim dışı testte 153 sistem sorgusu yaptığı ve 136 veri alanı hakkında rapor ürettiği iddia edildi.",
+      "Toplandığı öne  sürülen bilgiler arasında cihaz tanımlayıcıları, donanım özellikleri, yerel IP adresi, kullanıcı adları ve antivirüs ayarları yer alıyor.",
+      "Addy Osmani, modülün varlığını doğrulayarak test sırasında kullanıcı sohbetlerinin okunmadığını ve testin kapatıldığını belirtti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2504000/claude-2504989.jpg",
+     "time": "2026-12-28T23:10+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/bilim-teknoloji/claudeun-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi-968173.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-modeli-claudeun-masaustu-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi/4174006"
+      }
+     ]
+    },
+    {
+     "title": "5. Faz DENEYAP Takımlar Dönemi Final Sergisi 81 ilde yapıldı",
+     "orig": "Türkiye’nin genç teknoloji geliştiricileri projelerini 81 ilde sergiledi",
+     "key": "5. Faz DENEYAP Takımlar Dönemi Final Sergisi, 3 bin 361 takım ve 13 bin 906 öğrencinin katılımıyla 81 ilde eş zamanlı gerçekleştirildi.",
+     "summary": "Sanayi ve Teknoloji Bakanlığı, Gençlik ve Spor Bakanlığı, TÜBİTAK ve T3 Vakfı öncülüğünde yürütülen DENEYAP Türkiye kapsamında 5. Faz DENEYAP Takımlar Dönemi Final Sergisi düzenlendi. Öğrenciler takımlar dönemi boyunca geliştirdikleri projeleri 81 ilde jüri üyeleri ve ziyaretçilerle buluşturdu.",
+     "points": [
+      "Etkinliğe 3 bin 361 takım ve 13 bin 906 öğrenci katıldı.",
+      "İstanbul'daki sergiler Anadolu Yakası'nda Üsküdar Bağlarbaşı Kongre ve Kültür Merkezi'nde, Avrupa Yakası'nda Küçükçekmece Ata Sporları Merkezi'nde yapıldı.",
+      "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır Küçükçekmece'deki sergiyi ziyaret ederek projeleri inceledi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_648e0147293e902a2908a8a3843c5ee0.jpg",
+     "time": "2026-12-29T01:37+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiye-nin-genc-teknoloji-gelistiricileri-projelerini-81-ilde-sergiledi/4174083"
+      }
+     ]
+    },
+    {
+     "title": "Cahit Arf'ın Hayatı ve Matematiğe Katkıları",
+     "orig": "Cahit Arf Kimdir? Matematiğe Katkıları Nelerdir?",
+     "key": "Arf değişmezi, Hasse-Arf teoremi, Arf halkaları ve Arf kapanışı gibi temel kavramlar doğrudan Cahit Arf'ın adını taşımaktadır.",
+     "summary": "Osmanlı'nın son dönemindeki göçlerle şekillenen çocukluğunun ardından Fransa ve Almanya'da matematik eğitimi alan Cahit Arf, cebir ve sayılar kuramı alanındaki çalışmalarıyla uluslararası düzeyde tanınmıştır. 2009'dan beri 10 Türk lirasının arka yüzünde portresi ve bir formülü yer almaktadır.",
+     "points": [
+      "11 Ekim 1910'da Selanik'te doğdu, 26 Aralık 1997'de İstanbul'da vefat etti.",
+      "1938 yılında Helmut Hasse'nin danışmanlığında Göttingen'de doktorasını tamamladı.",
+      "Adı Arf değişmezi ve Hasse-Arf teoremi gibi dünya matematik literatüründeki kavramlarla anılmaktadır."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/65417252-6df3-452c-abc6-6feab477d738.jpeg",
+     "time": "2026-12-28T18:49+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/cahit-arf-kimdir-matematige-katkilari-nelerdir-24586"
+      }
+     ]
+    },
+    {
+     "title": "Aşık Atışması Geleneksel Özellikleri ve Tarihsel Kökeni",
+     "orig": "Aşık Atışması Nedir? Aşıklar Karşılıklı Nasıl Deyişir, Atışma Nasıl Dinlenir ve İzlenir?",
+     "key": "Aşık atışması, iki veya daha fazla aşığın saz eşliğinde dinleyici huzurunda doğaçlama olarak yürüttüğü şiirli karşılaşma biçimidir.",
+     "summary": "Aşıklık geleneğindeki karşılıklı deyişme, sıkı iç kurallara, yerleşik ezgi kalıplarına ve ustanın yanında geçirilen uzun eğitim süreçlerine dayanır. Türkiye'nin UNESCO adaylık dosyası bu geleneğin ortaya çıkışını 16. yüzyıla yerleştirmektedir.",
+     "points": [
+      "Karşılaşmalar Anadolu'da atışma, Azerbaycan'da deyişme, Kazaklarda aytıs ve Kırgızlarda aytış olarak adlandırılmaktadır.",
+      "UNESCO'nun 2009 kararında aşıklık, topluluğuna kimlik ve süreklilik kazandıran canlı bir gelenek olarak değerlendirilmektedir."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/11f96165-874e-4e0f-9ecb-bb2a61b88055.jpeg",
+     "time": "2026-12-28T16:00+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/asik-atismasi-nedir-asiklar-karsilikli-nasil-deyisir-atisma-nasil-dinlenir-ve-izlenir-24487"
+      }
+     ]
+    },
+    {
+     "title": "Deniz Bulutlarını Parlatmak İklim Değişikliğine Karşı Kullanılabilir mi",
+     "orig": "Deniz Bulutlarını Parlatmak İklim Değişikliği ile Mücadelemize Yardımcı Olabilir mi?",
+     "key": "Deniz bulutlarını parlatma yöntemi güneş ışığını uzaya yansıtabilir ancak büyük ölçekte uygulanması henüz önemli bilimsel ve pratik zorluklar barındırıyor.",
+     "summary": "Bilim insanları bulutlara ince deniz tuzu aerosolleri püskürterek su damlacığı yoğunluğunu artırmayı ve daha parlak bulutlar oluşturmayı öneriyor. Bu yöntem güneş ışığını uzaya yansıtarak iklim değişikliğiyle mücadeleye yardımcı olabilecek bir potansiyel taşısa da politika yapıcılar henüz yeterli kanıt görmediği için büyük ölçekte uygulanmıyor.",
+     "points": [
+      "Bulutlara püskürtülen aerosol parçacıkları yoğuşma çekirdeği işlevi görerek su buharının birleşmesini teşvik eder.",
+      "Kaliforniya'nın Alameda kentinde yürütülen bir bulut parlatma deneyi yerel yetkililerin haberdar olması üzerine durduruldu.",
+      "Kilauea Yanardağı çevresindeki incelemeler, volkanik patlamalarda açığa çıkan aerosollerin bulut örtüsünü yüzde 50 oranında artırdığını gösterdi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/057b7967-0b2b-4796-a447-53ba6d492f1e.jpeg",
+     "time": "2026-12-28T15:58+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/deniz-bulutlarini-parlatmak-iklim-degisikligi-ile-mucadelemize-yardimci-olabilir-mi-24526"
+      }
+     ]
+    },
+    {
+     "title": "Noel Jambonunun Hazırlanmasında Kimyasal Dönüşümler",
+     "orig": "Noel Jambonunun Ardındaki Kimya: Tuz, Duman, Baharat ve Isı Lezzeti Nasıl Yaratır?",
+     "key": "Noel jambonunun lezzeti ve dokusu; tuzlama, tütsüleme, karanfil aroması ve fırındaki Maillard tepkimesi gibi kimyasal süreçlerle oluşur.",
+     "summary": "Geleneksel ve modern yöntemlerle hazırlanan Noel jambonları; protein liflerini değiştiren tuz, bakterileri baskılayıp pembe renk veren sodyum nitrit ve lezzet katan tütsüleme aşamalarından geçer. Pişirme sıcaklığı ve yüzeye eklenen karanfildeki öjenol maddesi de yemeğin lezzetini ve aromasını doğrudan etkiler.",
+     "points": [
+      "Sodyum klorür, protein liflerini ayırarak etin su tutmasını ve daha sulu, esnek bir doku kazanmasını sağlar.",
+      "Sodyum nitrit, botulizm zehirlenmesine yol açan bakterileri baskılar ve miyoglobin ile tepkimeye girerek jambona pembe rengini verir.",
+      "Karanfildeki öjenol maddesi yağda çözünerek aromanın etin geneline yayılmasına yardımcı olur."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/279f28f2-f4f5-4867-a876-00148034bdc4.jpeg",
+     "time": "2026-12-28T15:45+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/noel-jambonunun-ardindaki-kimya-tuz-duman-baharat-ve-isi-lezzeti-nasil-yaratir-24532"
+      }
+     ]
+    },
+    {
+     "title": "Askeri Sırlar ve Gizli Teknolojilerin Perde Arkası",
+     "orig": "Bildiğimiz En Gizli Silah Hangisi?",
+     "key": "Haberde net bir bilgi yok.",
+     "summary": "Askeri projeler ve nükleer savaş başlığı malzemesi Fogbank gibi gizli teknolojiler, yıllar sonra ortaya çıkan raporlar ve belgeler sayesinde aydınlatılmaktadır. Pentagon'un yayımladığı UFO raporu ve uzay gözetleme uyduları gibi gelişmeler, askeri sırların ve testlerin geçmişteki izlerini gözler önüne sermektedir.",
+     "points": [
+      "Fogbank, ilk kez 1975-1989 yılları arasında üretilen ve nükleer savaş başlıklarında kullanıldığı tahmin edilen hafif ve gözenekli bir aerojeldir.",
+      "Pentagon'un UFO raporunda, 1950 ve 1960'lardaki ihbarların çoğunun yüksek irtifa balonları ile casus uçakları gibi gizli askeri testlerden kaynaklandığı belirlendi.",
+      "ABD Uzay Kuvvetleri, yörümdeki araçları izleyen Silent Barker uydusunun kabiliyetlerini Eylül 2023'teki fırlatmadan önce kamuoyuyla paylaştı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/0ed16546-bcc6-4554-b510-d0360fb73955.jpeg",
+     "time": "2026-12-28T15:39+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/bildigimiz-en-gizli-silah-hangisi-24552"
+      }
+     ]
+    },
+    {
+     "title": "2026 Dünya Risk Raporuna Göre Doğal Afet En Çok Hangi Ülkeleri Tehdit Ediyor",
+     "orig": "Doğal Afetlere Karşı En Savunmasız Ülkeler Hangileri?",
+     "key": "2026 Dünya Risk Raporu'na göre doğal afetlerden ağır hasar görme riski en yüksek ülke Filipinler olarak belirlendi.",
+     "summary": "2026 Dünya Risk Raporu, aşırı hava olayları ve doğal afetler karşısında ülkelerin risk seviyelerini, maruziyetlerini ve hazırlık kapasitelerini inceledi. Filipinler birden fazla tehlikenin üst üste binmesi nedeniyle listenin başında yer alırken, ABD batı dünyasında risk sıralamasında en üst sırada yer aldı.",
+     "points": [
+      "Filipinler'i tehdit eden unsurlar arasında fırtınalar, depremler, tsunamiler, kıyı taşkınları ve deniz seviyesinin yükselmesi bulunuyor.",
+      "ABD raporda 17. sırada yer alarak Batı dünyasında risk sıralamasının en üstündeki ülke oldu.",
+      "Çin, büyük nüfusu, aktif tektonik levhaları ve muson iklimi nedeniyle doğal tehlikelere maruziyet bakımından ilk sırada yer alıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/87e14544-c520-4744-8631-c6fad7f78d24.jpeg",
+     "time": "2026-12-28T15:33+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/dogal-afetlere-karsi-en-savunmasiz-ulkeler-hangileri-24537"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
