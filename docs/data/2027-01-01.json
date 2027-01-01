@@ -1,0 +1,1872 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T16:49+03:00",
+ "diag": {
+  "ai": "ok",
+  "notes": [],
+  "texts": "46/52",
+  "google": "0/11"
+ },
+ "topics": [
+  {
+   "id": "trabzonspor",
+   "name": "Trabzonspor",
+   "color": "#c4284f",
+   "pulse": [
+    3,
+    4,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    11,
+    8,
+    14,
+    17,
+    2,
+    11,
+    22,
+    21
+   ],
+   "stories": [
+    {
+     "title": "Trabzonsporun yeni transferi Richarlison Trabzona geldi",
+     "orig": "Trabzonspor Richarlison'a kavuştu!",
+     "key": "Trabzonsporun Tottenhamdan kadrosuna kattığı Brezilyalı futbolcu Richarlison özel uçakla Trabzona geldi.",
+     "summary": "Trabzonspor, İngiltere Premier Lig ekibi Tottenhamdan transfer ettiği Brezilyalı golcü Richarlisonu Trabzonda taraftarların coşkulu karşılamasıyla renklerine bağladı. Havalimanında üçlü çektiren futbolcunun 22 numaralı formayı giyeceği ve yarın imza töreni düzenleneceği açıklandı.",
+     "points": [
+      "Tottenham kulübüne 6 yıla yayılmış 12 taksit halinde 8 milyon Euro bonservis ve şarta bağlı bonuslar ödenecek.",
+      "Oyuncu ile 2,5+1 yıllığına anlaşma sağlanırken sonraki satıştan yüzde 20 pay verilecek.",
+      "2026-27 sezonu ikinci yarısı için 3 milyon Euro, sonraki sezonlar için 6şar milyon Euro garanti ücret alacak.",
+      "Havalimanına eşi ve çocuğuyla gelen Richarlison 22 numaralı formayı giyecek."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://im.haberturk.com/l/2027/01/01/ver1798808475/3939382/jpg/1920x1080",
+     "time": "2027-01-01T16:43+03:00",
+     "sources": [
+      {
+       "name": "Posta",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRS1pQlpiaHlWT0pKaE1ubDNVdG5zcGZSaTZVRG1zalBoU3U2SGVpOVBjbUJxaTNQZ3c1NWdpZ3dNRzBjRE9jNkQ1TFdrVjZUWl80dUdZay1oV1NxdGZOWVhkT1FzNWdBQ1VGTkVKMzBkWDVTVV9SV3BvREdZTmFKWEhicHZOaXNuYTZkZndmN0U4cTlCYmdfRWVsUU9OcE5u?oc=5"
+      },
+      {
+       "name": "Halk TV",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmNBVE5obFE4Z00yajA2Yk9Cd2ZQWk12SjFlX0l3UndHRUtzQ0kwUVZWZTBGeDJ4RDNrWWVIdWU2Q1RvOUpYNG1zSm81MWlnbG9QeDYtbkFRMnN0ZlFHYmVrTTA5MlBOdzFWeEJKNi1WLWZWQUcwRlpoOFpyZXFWQ21hOEJCM1FSdjlaNFpZNFYyZ0hQc3N3SFZ3T1ZpR1JBN3F0a3Y2eTI?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLVRGNlVGMnlhcVpKVVA1QU5wdFpqalBISFFVRTUyYUNRdDI2R003ZWVVdmIxY0k1Um01SWtZTlpWTVVubERES09CSy1jd3hhM3dWMnhMQ0s0UlAwcDdvazg5eGduLXpUYlZjdGI2bjNuR2JhN01SS1I3OG9YVnlwT3V3OGZFVFhHazhkUjVaamYtSENGM3hCSmxiNExBLXJVZTRMZGx4LVdKY0FlX3ZXaWlCTmNTUQ?oc=5"
+      },
+      {
+       "name": "Canlı Gaste",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWM4MUJTUzJFT3cwbU16dUIwS283M0ljc190bUgwSmVDMnRvbTJmUGxqRDFlYk9GNWNWUVllZFBUdHVxblE4NUh4bC1PUWdBOVg4NndIM3JlS3g0MjVXaG11aW5IX1dfcEhMZ2xRVmVfbktrUHFmZmFwVm1McFFIQnFLT0lDQ3NNNHByVVRyQXo?oc=5"
+      },
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObk14TEdoS3g0RzRPYWh0aTEzckdRdkVmN0xwUktpLVlIVnN4Z1c3TkZBZGRjZlh0RFNQZU5wUWlySDNDTndtM1ZpUDZhYW9jMGZQbllrc3cxOTNJTFlUYnRJODJTVlNjMWNxLXBmSWgyZl83VXM0a0JIR1dhbEg4QW9CNndjalVVeW1fcW5nRVZoN2NNMEVDMkVscnJXckV3RDY0N0l2N1Q0Vy1saFR3Ynltb3R0Wk5oazB5Qw?oc=5"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRW1Sb3NycEpDN1RqUVMtWXUzWUtVdVFxS0tmc0RRQkhNdlUySGVtcnRPb2Z2NVVCSlA0V19rNktOV0kzTXpQY0ZFc0xzOEhzbmc0X2Q1ajJvVEJVMXpIc3NWZGVndnNMWGtEVjREck9seGtEZkhMWXFFaExSVEdZOHpaQWZ5RzlVVThfMnBvWXlDTTlPYjVVX1JqU2ZzUW5nc2s5cm5abGJjOThac0FN?oc=5"
+      },
+      {
+       "name": "Gazete Pencere",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON1d2SE52bnd0SWVycENkaVNXVDVpdFFSRy1uVG5Ua3BmTkVhb0xFLXdGMlEtTGhYT1hpYm1GZ0FIVGQ2aEVzV0xqcWxkbTZwRlBXY1NEVzJuM0NEQ2NMN0IyRzRfTjluS3FDZE5ZV0tIWmJVLVp6QWwwd0twM1pJM1BjNkFFdHF2VUstYk1qTUpUMzRFdkl5QUVjNW9QaDJfdmlZSg?oc=5"
+      },
+      {
+       "name": "Son Dakika",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTFZZQm1sbXVSY2laOGFwemwyTkJzLU12bzU5VE1BWWFHbGtodWUtVHhZSUdxVTdSRnFrN3BOUHp6YXhMR2VyeHNYQXA4SFZ2ZXdlVEtpam9mX1FGWWZJZGhJcEF0Y1c4bFJhTGpVNF9OdEdCMFczSGpfdnhfSXBWTktvYjRCbkJSSXg2S0dpdzZabWhPYkRlcS11UnVnZ9IBnAFBVV95cUxPdi16R19HeXhUQWVqaXp6ckRhd1Fwa1NMY3JwOTBMb1lKTDNrMlJyLWdvNkxBUWxDTHE4MlQtQnltSnNPYUhVcWdFTXVIcVdBOG9CRzNTMWV0M0hIaHdrdS1tZ3Nyd3NyMXFhUTNmaG5LZW1qLTZJSTFwemdSNDhwdzdXV1FWOXZzTU5GTDZENzhBSHhtdkQyQlZzZzQ?oc=5"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWNGLWZNekg5aFlpdlFBZERGN2lGY0M3azdWOGZPZ2tlOWNXOWFWZWxfWWZwaC1Yc09MVGZXVkwzVXlWXzVnZktlT0lvWlJnZjVDUDRtR3VsSmtqa2lHa1hpZHhfZWduNTd5WnJlUTRLbWVjQ1NpZmNRV216YnY1SlBzRUtKMHQyanhsbHlfV2tSX3F3S21OX19UWHZmZ2FD?oc=5"
+      },
+      {
+       "name": "Haberler",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3p1N0FMODhheFFmeThta3BpMFB4NWRKTnZLVVN2cVpoVllXZWo2UTBhblJITHVHVkZ6bkhTc2JtaEEwakRqa25pU3NDY3F4UEpBOGV2RW9tekw2TENoeGk2U3lzTlA1T0EteHFlY2UzMDFGUDBfbDJzNXZkaXdDLU9KZVhUaUxFQzk4NXdsWHF5T3lCaF9mZWdIRdIBmgFBVV95cUxNLXFqbEJiS05VQXJhQ3VFT0JDV042dGl6eDg1SmFSOXg4VHZMc3V5RWJYMmFZelhHaUJ4Z2JHWnI5dXJJTnlyNnhBc1dzSUFGRlFZX1o5czVpbFZIaDFFbzl5WHBUOGxVeVdQeF9PcE10TzJSeExnOXJCQ0tOdUVDbXI1SkFCYTR3YXlPUkw0OFZZaFU0ellRUEZR?oc=5"
+      },
+      {
+       "name": "Türkiye Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY3M4WWkwVkhPUFFmZHVPUXV3dXlmblp1eG9KSzZ3QnRWMjk5SUgwdUVuR2IwdXdPU0JzT1RrZEl0cFBnWWRLOGRLeTZhOTRSdnA4NFNwMjVOZ19XTXZ1TGJreEtMaHQyMDhScE4tdVlhaDBTa09wS0d4ZnNQNWJtaElpRlAxOE5BY3NseEVMdW1KQXhSR2ZXSWdiYWxuSERubWlZV3dLZnotUjFZcHdF?oc=5"
+      },
+      {
+       "name": "Saray Medya",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSHJMcjZQcXJoeGFQLVE4Y3EzVUh2ampVS01ZTnU0VEtEN1RLQlFmdHo3dnpCaGlsdHlWU1lDbnY1eUNsVHVtdnpDc25QeXpiRXA0TXoyZXlKZkRKX0liMkIya2FaRldRdkFjT2tXMW1FYW9ySTMyWTVfYVZFX0N0VWE5QnpUbXBZb2NxUmJ6ZVotZDlTbnB3WA?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXhhcmoyQ19fd3F5VC1vRThYOWp5WGZqaWtHYmxWUHRMQndTaFpkZEpKam9acjBnRTBFa3VPSFhUSElhZ2w1QXNYUlVsOVNnNVhxYnpUUU9IT2UtR0pyQ2t6VGZNTVRGUFJMbXB3d3JJdTBaM1lpdE1xOE9abGF3TzlzdVlINHpNS3BhYUV3bElCU0N2dVlleDRMb0Q5bnfSAaQBQVVfeXFMT3dtdVdOenFoakkwSl9NT3E3dFp4V19nN2VKWkR5UVNlWmx3azFQeG9qNXAyd1I4ejhncmkyZWZLaXVzZVBwUnh2alNyUVF5MkZjWWFITUhQdVUxenhGTUZkTUo2OFg3Wmh6U2E0ZE10bDUwVkFXeHdlUFpSbEVBLTlMVEhXTWxfQXJQUTZuYV95T2NiMXFPOVVORHowS0RtNWZrbXQ?oc=5"
+      },
+      {
+       "name": "beinsports.com.tr",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTXFGd0dpRnlVdWVMT2JPaUdTOU1TNjRkZ0J6amg3Q1hUbi1kYUx2OTBLbTc0OXQ4SmtKQTRUTmZnUVRwbVFGRG1kaHhkXzJSSERxQnNzTEdxZF9FbTJsQk5DdkhISlBfanRGRVFJQU1EUGU4a3hpQnJ6OFBseU82RlduLXBjWjNQRW1idlRNRmJheDVt0gGkAUFVX3lxTE9KQi0yc2NQN2NpelgwT3ptRWhtT1BmSlZXUTNFNF84YTZUejlmQ0ZMc2lzSWJGVlV2bllPNzhSNWF3bmtHWTJVV2tRX2VHcnVQTzJhTVoyN0xCaFpRZWhPZUF6X1lNWEpaSm92dEtNQmFRYXB2TGFCMGZrMlk0bllwZjNsVDNtN3lUUDQxZ1YydXEwRGxYWGExNEdqMjFpQ1hEY1dT?oc=5"
+      },
+      {
+       "name": "A Haber",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2Roa21KVzdBUDFGeVQ2YUFndEJ2UUNjcEpKeUpVZGZ2andDTzhTRXdQeC1TY0ZUVTlHdnE3Z2k1Ynl3M2wyUU53NlVqTzhaa2toVllreDVqWUlJTGdtaDIyRDhZN0Z2MmdqcmVlcTNOUEtiMWM4SUtXVGFqZzdsMTQ1TWQzbVVtRXdObmYyamZTR2l3YXJoT1ltdHlPMm93U2oxenB2dThHYWM?oc=5"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREtVU1NDbFdRc2VuVFpMWks2UHotWDd5Q3hkNEtpZ3kyLTgxN1dueUJNYWpSdjZYSFFpdGZVUGVkNF81WFdJcFU1a3dTR21wWTNvSWY0eFMtUG9RQ1pUTTZEOWl2UlV0Z0dJRmJNM0hrOVQxcDFRRm9vR0FaWmNSRGR6WTMyenhIdm5IUk9kdmhSdUhPN3M1Znc4RnVKODh1NnpabE9VNA?oc=5"
+      },
+      {
+       "name": "CNN Türk",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcGN2RFB0M1gxT19aZGFMUlNONFhWdXZaMUo5RkMwTWNzUlUtVzUteXJGSGhOU3l2blpTb3VVMDBrTGdRalgxMzFQVnFLWVhhQ0ppdnVkbENMMEdjVUZnLS1mTzU4X0hsS3loMFAyTnZSVTdJYUMwNU05THNzTk1jZG1lOUo0Y205NTlfWHFEUzU2OUVWMGZDa2VicnAyWTZWYmxLZkYyek9lcGxXT0Nz?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwZG02M3MyTW5NcDZacjBYSzA0TVZWdXc1R3pkWEpiTUctQ3RUc2UzWDNXdF9sSVRXODZUTUxGN1JPSXN4bDRFMms4dzR5OVRlZzBPX2xPZ2RfRDE5ZjNjTzJnVW5pdTlXVU1aWExnWC1oXzdLbXFJRzVDTzZndw?oc=5"
+      },
+      {
+       "name": "Nefes Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2Mk01bkd4S1ZVb0o4VHNBSFpiQWNpT0dkNmNRS1JmTFk1UG91bnJvTDR5QkctMU9ORFhnbTZXdXI2SHVtb0xjei1ZVlNJWkhxWk5GZi1HMGJCREZIdzJlc2lhdlFGay01ZS1zWXJYcUdMQmFoZ09wZzRaWjVzdw?oc=5"
+      },
+      {
+       "name": "TRTSpor",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUpFa1Z5bmRxb3JpOVdQVEJMV2UwWjNiblhhZ1JXSjJLSVRNUHN2dnRkdTJxcm9BY3VHWFFDM184VVA5ZS1MSmUwaTI3c2pkX0FQTjVjNkhOUkVYb1NRTU5SM0VaMTJvTWpCNmt5ZGZncE9Cd01kbUNGMWhmT2ZNOUZtZDJHTkhp?oc=5"
+      },
+      {
+       "name": "NTVSpor",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORV9zWkRvcHBUbUlQWmhvcGVQUlNJYkUxQ0ZKTlRPQUtaTEdJcE5ZdndxUVV0alI3cE1VaXZYYWYwaTk1NC1CMFE5UFREdjFnUnhFRHlkN0hlaHlfS2tIbjFCX0pRUDVwN0ViRzRxSUZKLXBHZzV1U0d3T1FkTXRRa1otMXpmVUJRUVExSWNkQjVxQlBzY1dpYzBIdmZiQk1D0gGmAUFVX3lxTFBzdS1GMFFmVG8wVW93SEZjYUVsODFHR0hWUHd1QnRDR29BYXUwdHJWNmZIUl9YYlVBeWhSd2V1R1BiNmFfTE1POGlGRTNlVGk3V0draDlPYUFMVHlKMzE4Sy1JV1UxZDVFRHlUaXFpazI4OWlweEJ2Rjk5UzJUUmxETWVMdHQtOEg5YlQtWVBZWDlvT3pSVFJUMHNUWTRQSm5XSUFJTnc?oc=5"
+      },
+      {
+       "name": "Odatv",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTc3bjh2cDBtWEdxNmhxWHlsYTVGSDNTVVVQbkt3SnBUeUNaTWxzWURCaHlvN05QaGVTa2hlQ3A0eTItd2lVZjNkdEhjeXZtR1Fla2V0NmZHMUtaY29yelYtQ1JqRVFEcndnZW8yRGVOc3NqUnVMVnA3Q21WbWhQX0hnenFOcWFQSVQ3LTBWWUdyR3dCNEZZc3dR?oc=5"
+      },
+      {
+       "name": "KARAR",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNHNBTWR1VHJCNFNGT09MMEhzQ3poLXNJdEFMQjVBU19tMXVOS1VqSU9XQ2lpdUJ2ZS1tcEwwOXg5c1QzX0JoUk9Ra1JLVlV3UHpvclM2dmZHd3VMOUNvdkI0cjRtMXdMb2lIWG9CUkw4OWhJMHZnTVc5Qi1PSDFyZ2QwRDNORmlHU1IxS1BLSHROa19JY0lRZmdkYw?oc=5"
+      },
+      {
+       "name": "Fotospor",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoUkpBZXZwOEZHamloMG5UY1B4VzRKNUppSGxDdkNTS3dUS0FXbVNLcVNqZnEtODBDb0hWZDdweDdIMGdjc2tkdUcwdkxCaUZrTVJKLXVKYW9vaVM2bk5fbDJCZS1YdWVQYi1rTkxGdFZTeGxETzRINjE5N0VXdw?oc=5"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2027/01/01/richarlison-formayi-giydi-yola-cikti-trabzonspor-yeni-golcusune-kavusuyor"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor Chibuike Nwaiwu icin yapilan 40 milyon euroluk teklifi reddetti",
+     "orig": "Trabzonspor Türk futbol tarihine geçecek dev teklifi reddetti! Yıldız futbolcu için servet önerdiler",
+     "key": "Trabzonspor, Chibuike Nwaiwu için gelen bonuslarla birlikte 40 milyon euroluk dev teklifi geri çevirdi.",
+     "summary": "Sergilediği performansla Avrupa kulüplerinin radarına giren Trabzonsporun savunma oyuncusu Chibuike Nwaiwu için tarihi bir teklif yapıldı. Özellikle Fulham başta olmak üzere Premier Lig ekiplerinin ilgilendiği genç oyuncuyu yönetimin satmama kararı aldığı bildirildi.",
+     "points": [
+      "Bonuslarla birlikte 40 milyon euroluk teklif yapıldı ancak Trabzonspor yola devam etmek istediği için reddetti.",
+      "23 yaşındaki Nijeryalı stoperin sözleşmesi 2030 yılına kadar devam ediyor.",
+      "Oyuncu 5.5 milyon euroya Wolfsbergerden transfer edilmişti.",
+      "Nwaiwu bu sezon 19 maçta 1 gol ve 2 asist kaydetti, güncel piyasa değeri 25 milyon euro."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/trabzonsporreisilekayipsizilerliyor486133media3jpg-VTsaw7klSEejJOTFZnGc9g.jpg",
+     "time": "2027-01-01T16:19+03:00",
+     "sources": [
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNEVtUTg5YVdpb0tRbnN4bjVTYWZrVUJsNUNTaFctekIteDhNUG84XzlvMlFMdlBRc0NhN0dmVUVCeF9VQklmUlRrUGV5RlNlTWdzUy1pVTVDX050SlUtZXVvZ1k5anVQV1B4d21hdU9uX1psUDhjREdrUUR1bGJOaU9JMGlYUDhGWmR2YmJnMFlBMmx4UDRzRk5taTBMdGd6UC1ORjE2ZUlyalZGOHNpNld0ZDRodmRIS2c4R1RvbFJVN3lZbXdjWnJtcjI?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/trabzonspor-turk-futbol-tarihine-gececek-dev-teklifi-reddetti-yildiz-futbolcu-icin-servet-onerdiler-p395495"
+      },
+      {
+       "name": "Nefes Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTEptTVNCUnoxOVZhR2VvYU5vQjR0b0pFdE0zcTJPalRpbTNia0RudC16aE9uVkxfbmlKOUduLU8yUjhzcGRYZlhqR3V5ejEwY0ZRWWxMTW0xYjhteFNjTktaTFZTY1BFd0NIOVppMnhlaDZnbk5mZnAzVlVhcWNoMjZpa2Y?oc=5"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMTQ5dm1vM0hiNldIbk9vcVZZMThMVjR5eWNGUW5oVnZfVmFiYUlZcEFZWFdrUXN5YVFXVEZYUTEyUGdKU1lCWjdpRTVfMFZDVWNrcVRYVHVLaGNFV2x1MTJVNWVnc01Jc0NIOWJUdjkySFpJZUZNWlY0NzQ4azNjSWVYSF8zVWZDMkM5NFhTU2dneGJUaklNS1RFZnVmMFZfS001Z1E0Wk1YQ3UwX0ljY3UzbnY5UQ?oc=5"
+      },
+      {
+       "name": "NTVSpor",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY0tJdjZVbGg5NGJzbWJoVVFmNDBFTHRNNE5PWWJzQ09yLTlSOTFyems4RUd5Z1BPSXVmZnFjY1ZGMGFKVl9TWkxjQkFXcW9naHdVMXBPUm5TYmEwd3gxNkZuNWxBTEE3ME9PVVNKaUtzTEk1M0k2SHdIcmVDTEtMYllqOFFJaVlhY1hPTkl1YUhVVkExT2NNVEE4S1NkU19ucVJXemliQ0FNc1dwdldCdtIBtgFBVV95cUxQQXI5N1dzOWNGSm1QZHdYRjJHSFB1bzVzRGN4UUt6Vy1hV3V3V2NzcVRWc3dac3BJMTN0M0l5T3NhcF9xanV6N0JtTmx0MFE3UGplcU5jQ0dTUGJrLTBFQjNZRkV5TWRyS3AxM2xTQzFxZVQ1Y0xwMzFycl85MjNEOE05UWh2NzNXeU1iTGRHRHA5VTJXaklYbG9TZU5CVVQwbE4xano1Z0Jpald5S2p3NzlwZ3IyUQ?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2027/01/01/firtinanin-yildizina-tarihi-teklif-bonservis-rekoru"
+      },
+      {
+       "name": "Haber61",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWl8tRkVUeFppdmUzOElTdXlQZEY2TDlXamJCd2k4RkZocklEWWJ3YzJ2SGxhTmgzcXgyUnZUUDF2QXFxN0N3cnR0Vi1xX2F1aksxcGhjbDBrVXc4Y29ta1FQREJxSVM1ZC1GV0lvN0MxREE3UzItQ2QzaG4xZjgwbnpTN0xpR1dsY1hkbkFuMVQ5Ul8yMHE2Q29EVGw1RGZ3bWU4NW5Fdm9lc3lMSE9KM1ZtQ0g?oc=5"
+      },
+      {
+       "name": "Halk TV",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPemlxeDg1eU1vU09FZThxWFJCSURPejBRNWNFeGdDYS10UGhqbWFMcThfTlVKTWVadXlidElrMUFDNUVIeUhVQUV3bDlnTFozU0tiUkMyMU1HcUNnekdaS3N0RzgwYzBlSWFqOTd6WC1EMFJKakplNzRYQ05KeTRRSGhrbHNVYTRwNlRRLUlnd1FxMk1Wc2swakNHM2RTVjJQbVJBZjAwczJ0RUllU1o0eEJTcVg?oc=5"
+      },
+      {
+       "name": "Son Dakika",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWExqU1IxbmRDQnplMHJtQXgxRF94aDAwT0llS0ZNbzVsd2FIR0pZRmJ4X3ZLX0JqXzhlcS1nVEJVbTB3U2JVWnNiWS1RQ2lMUHVyUDdmTTd5Y0VJN3pxNWRCLXdLNV9iYjdCTWZ0QzhQdE5EME1GeWlqTWRrRTd6dFZ5OVNVUzZ3azQ5NWVGalczUGPSAZIBQVVfeXFMUDU0WTk5S0N4MzhHbzNYRTc1RlQ2NnFSV2Z1OVVHcGtaOFg2c2tyU3BMUmhsbXNEQkl4ZTJ6a0xkOHljeUxiWmtfaFJIR2Q0TlZueHp6eVZ5b0loZnRyUnlJalJLXzdsd3RzdlpISGRuTVBQRmc1S2ZjSGFEVjBZTVVKcC1VOXpXS19pZVNrTndjelE?oc=5"
+      },
+      {
+       "name": "Sporx.com",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGRYUXV4UldueEpRd1RzOExEMFJJQV80VTRmeVBubThVTEJ4YjZ0aGRvVXBXTWd0MGVWZTdmd1RwZ1VLRGlVanhDYW1ROGF4aDhCVWF5dWRUWEpQRUFLMVpLRkhOTS1IU3FoU08wX2o2RFJhT043dTBZWVZ5ZHFKTtIBgwFBVV95cUxQaVBibTg1T0lqM195OGZ2X01fVXdPQjdSRFF5amswUElDNVN0ZG9BWnNDMHZGSmNPQW1HVzMtVEFEQXlBcm5xWjB1T3JTWTFoTXl6b01mSHpCbzRMSGpIak90ZkJjNzBEa0pMbnpiVVFFR3pKTkZCSzM4aHltNVdsZkw0MA?oc=5"
+      },
+      {
+       "name": "CNN Türk",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVB5RXR6ZWY2NHRmcDJUWVVIQ1BDbU9TaEZ2bUZGQ1VrVFJWNUtxaGt5bkZuLWZwdnM1UURrc1pTSkY1OHRBa2VldmZFUDUxYU9IMDFEb0diMWRUVlAwVFJ2VDFYQjR4OGlmcVlhMlhieXZWdkpHQm1iNk1SWUxoenR2MlpJUklVYlRZNEV5azA2TjMyc1hVVjNMNGJFUjQ?oc=5"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbFJONUE1Wld4NDA5Z3hmeFBtWXRZQ3NuUk12M0NrMjJKTkptNUoxOGR0LXRSdF9RZTVSbnpUenhFMEZmamRuRjYxNEZscXQ5NWlnX094bmZ0MlVXeVp4eTY2ZW1QUVdDRlpKSzI0RWFMUUEtczZ2LXFyQndnazRwOVFGbWo3ZURmbnVsWFpKZzJ0U3VWMWF2SXA5eGhyWFVIQU5ieFZ3?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonsporun yeni transferi Richarlison Trabzona geldi",
+     "orig": "Trabzonspor'da Richarlison'un geliş saati belli oldu!",
+     "key": "Trabzonsporun Tottenhamdan transfer ettiği Richarlison Trabzon Havalimanına iniş yaptı.",
+     "summary": "Ara transfer döneminde kadroya katılan Brezilyalı yıldız Richarlison, Trabzona gelerek taraftarlarla buluştu. Sağlık taramasından geçen ve 22 numaralı formayı giyecek olan futbolcunun lisans işlemlerinin ardından Fenerbahçe maçına hazırlanması bekleniyor.",
+     "points": [
+      "Richarlison için Tottenham kulübüne 8 milyon euro bonservis 12 taksitle ödenecek.",
+      "Oyuncu 2,5+1 yıllık sözleşmeye imza attı ve bu sezonun ikinci yarısı için 3 milyon euro alacak.",
+      "İngiltere'deki sağlık taramasında herhangi bir sakatlık bulgusuna rastlanmadı.",
+      "Lisans işlemlerinin hemen yapılması ve Süper Kupadaki Fenerbahçe maçının kadrosuna dahil edilmesi bekleniyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://im.haberturk.com/l/2026/12/31/ver1798795991/3939232/jpg/1920x1080",
+     "time": "2027-01-01T12:41+03:00",
+     "sources": [
+      {
+       "name": "Odatv",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGhsdnFyUHAxT1o3TkVYLXh5NHZTQTR3VHhQakhJaFdEc3RtcUU3TUhnQ0JtcUpYbE1OSVNjWVM1OF9fNXdjcTVoaUszbmFnTGNZUFFhVTA0TE5MUDVsbGc2a3pCQTY2Zm4xYzU0UW51UVh1UkxHN29Lc0p4X09YU3RXdjgxZmVCdlNneUp5TnU4NDdMU0VEdjROSjRRQkVYcG5Kdk5UZGFsbEpB?oc=5"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://www.haberturk.com/spor/son-dakika-trabzonspor-da-richarlison-un-gelis-saati-belli-oldu-3939232"
+      },
+      {
+       "name": "Fotospor",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTmtlcWVOVk9IRUxweWR2d1BHc0lwZm1lS01uTDU3MURSdVVoUlBXLWZEWGRiYnR4c04xMWJNSl8yVWFvUXJ2MUxibi1PenB4WHNHaWs5cHZGU1RjNUs1MENZMzlRY000OVBhV1lOcHA3dVZKbFYxa2U5WXFka1FPdkQzSEJEUU9rZ1RIbWtSbTdxTnJSbVc0?oc=5"
+      },
+      {
+       "name": "Haber 7",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlNrTTVXTDY3cHZnRWdiV0dkQ2VONXRyZjllNDU3dVBFRU1PeUpMZDhCNEpCZU15dHBwR2FudENWdWsxamZOc0piOWM5RklfOVVpS19NWTUwLXF4OFllMmR4bmkybHZvMmNzLUl5NkxmUEZPN3ZJR3JPVmlvYWlIRUlIRjVIVVBESExJTVdYNGRNQ19kSDREdGF3elZTblRBenNz0gGqAUFVX3lxTFBtTTFrQWd1ZzlVVVlrdndmVlRpMHRSc0NveGoxU3NudXVwY1phSW95QkVlcmplUmVlWHgwUVVRMDltcXctYVhyVXFPdDVOT3RwTU9UT05FWDhybFhYcW5kbGxMb294RHpDYmVHZ0owa0NJWk1jSkozcnRteXVHM2hoTkNxOVo4N042RUw5dFRLLXRQLVhuZ0NNTmt2MW1od1JkakFWdTN3UFlR?oc=5"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZUhjQkZManlFWkh4THdVSld4YS1WRG1qQWV4ekYxZVQ0bFNTU25Qb2EwOHU4SU9fd1Z6dXpGQnRoajRzb0dIeTFWOGN3c1g2bEc4RTVkQ0xRYkNpMExrUWVnTktkVkx2NmxQSUVwVFFXMlQxcXlQeE5KSThXaHNpd3ZPQW1hRGpxOUk5RGNfc2ppM2dvWG5fOTN4TjRmVnpJamc?oc=5"
+      },
+      {
+       "name": "Haberler",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2lrVklNRVFfS2NvOWRWa2Q3ZFJiRGZOUTN3d0RXVm1LUldlbmhMb3dGNVhoYmFBdUFFdGJxSXJxcEdVMmtUQzA1WFYtVHBPRS02V0NQQzdTaWhZaUhiVzlfWWdxc21YTk1nTWdPaDM5RFQ4VW9vYy1Mamc0WDZMTTNrX3pmY2xBRFl6NGJPTUlnZnpVVU9RMVpVOWh1dXkyMU9r0gGmAUFVX3lxTE1QRUtGb2pNN3BISUlxSWtDMjhnazFkSjNfdWtQYUxyUDdGVm9jT0NsTzdBeVJPYlVPVkdFM0hRVk83QXN0VkFNdHJlYWpkbGZ3NVdNN3JXb0QzU0wtdGJHemZwTEE4SVJLWEZ2OGlBZVZ2cW5iQlF4VkRINkVWOUVMQ3RNR3dzTkpJal9teEtpWDNqMmY0eHFxM1FnQl9sRU85NVZjLXc?oc=5"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/trabzonspor-richarlisona-kavusuyor-43433803"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/trabzonspor-richarlison-a-kavusuyor-turkiye-ye-gelis-tarihi-belli-oldu-p395271"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/31/firtina-yeni-yildizina-kavusuyor-iste-trabzona-gelis-saati"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonsporun yeni transferi Richarlison Trabzona doğru yola çıktı",
+     "orig": "Trabzonspor'un yeni yıldızı Richarlison formayı giydi yola çıktı! İşte geliş saati",
+     "key": "Richarlison, Trabzonspor formasıyla Trabzona gitmek üzere yola çıktı.",
+     "summary": "Trabzonspor, Tottenham forması giyen Brezilyalı golcü Richarlison ile 2,5+1 yıllık anlaşma sağladı. Bordo-mavili formayı giyen futbolcunun Trabzona varacağı saat kulüp tarafından duyuruldu.",
+     "points": [
+      "Brezilyalı futbolcu 22 numaralı formayı giyecek.",
+      "Transfer maliyeti olarak Tottenhama 12 taksitte 8 milyon euro ödenecek.",
+      "Sonraki satıştan yüzde 20 pay verilecek.",
+      "Oyuncuya ödenecek yıllık garanti ücretler kademeli olarak belirlendi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iaaspr.tmgrup.com.tr/00cb83/1200/1200/0/0/900/900?u=https://iaspr.tmgrup.com.tr/2027/01/01/trabzonsporun-yeni-yildizi-richarlison-formayi-giydi-yola-cikti-iste-gelis-saati-1798793537141.jpeg",
+     "time": "2027-01-01T13:58+03:00",
+     "sources": [
+      {
+       "name": "A Spor",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV1Z4R2JIT25JeDY2U0VDUndNUW1NcVU0Tm5JSGNDUnFXR2hFb2lKTjhRaEdfMVhYYjlIUXUyUE44U0lreWRLd1o1UXI5TzRZOVNad3NuQmpJTU5LLVA0Ym5WRkxyalAzckFXVjdsdGpnb3dZX2xGclc0UXQ4N1BHRXFJTmR5WkJSc1AxWk0wYWRkMUptMUgxTUh6eFFhb0t0NkNNMG9HRElTQ2FUVWNBSFgySXFSQktOcTJmcHliMGYyd19xNlJvQXBRYXlsQmxVVDEyMNIB2gFBVV95cUxNdXNSQTBhbzMyaC0ycWRWRjFhVkozMW1NVzdjNHRJRmt0Qjk4YVg5WUhjWTRibnMxZEZsMno5bmxna19oSHNlNzAyMDNoVGV5X2dBc3p1S05OWFI2eWVpQTBiYWFHM3BXbEUyN0hlX1R4b3dGTzl2cUUtZWI1UmZhNmZjWHFKcS1QS0R4M3NiQVB4c3lnLWNhVTU4TXhNaTBlTV9WS0dLbWhOZk80a1Q3UjRqOGUtMFR6d0lTckJPU2RBWGp1dUJTY0xXMzVPRThDdUF2NmV2blFfZw?oc=5"
+      },
+      {
+       "name": "A Haber",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYU5yaWpsbXg0ZjlzamRSc1Z0cHAyMmV1My0zbGRjYkFWYThNbDM0NnNJZkJyMlhfcFF0MndoaVc0bW1xN0hJX3U4TFBPVWhyQlZCMS00VGFQX0FhbGxTV2tZMm5tcVpzLWJOSHItZW04VTJYTmJZZmlhY0dTbGRFU2RGc0s0b0lXR01QbEtHODk4WWZPdDdPMTFyN3pHMlc1LXhSOTJ0NmpyeXNxYmloV1ZaQ2dNcWFoaThidDFSMlFxSnpZUUV6V1JQZw?oc=5"
+      },
+      {
+       "name": "KARAR",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPamwtVnJHMG0wZkV6czRiQWdNLUp5NFY1SWRkQmRVbUsxb0lyQ2tSSVYwSXFMSGxPTzFXMk1UVUZDV19kTWtUNmlyejduZ3NFalFuNDlGcm9kQ2MxSkpidEhpcnVEeXlzeno2MDdaN3Q2LW92bGJlNjkyUjVCM3lCa1hjUXdkdUdWemJidXRZRkxoWTQzdUpwVFpIQzB2aWhNUGdYRTdfbjQ?oc=5"
+      },
+      {
+       "name": "EHA Medya",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOemxpclVmTTNIdWd5SDdvcTBaQXA2NTA3d0p3dmhCZVliejV2c1pGV255VWpSY0tmREJ6aUQxY0VQeU40aVloQ1BtM21lRV83YjlyRVRXb2thVUx1R0hleW9qYklVOVlMRjI3UENiOXZtWmc1SHMtRkxBX0lMVUdxZ29LX0tzanFLUVc2d3NHdkVuMTBoVU84a2JXcG5yekFvOHBocHN3?oc=5"
+      },
+      {
+       "name": "Son Dakika",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmVVa0lSVFNsVERKNW81LVhrb0IyRU4wZjJYTGZaNk9lYnhyTUppUFZKb2l6bnJFcmxHYlo2QWtPRmxLUG5ORWh6YktRZnZGUWZmQU1oc1kwYVpGVFl0ZHIxRk5iZmw3Zm1RSG1BbDJNMmlWU0FvSHJxeWF5MGRPVjhyUnpHVU9saTA4NHM3NEhwM0RBN0NkQWxOR1nSAZsBQVVfeXFMUG5Rb09hb1VZandheTFnVXVvQ2VaaExSbFYzclBDWE1OWVJZZm1GdHloNDhDVU52azR3TW1pMjJhclpaMW9NSnRkTlZZS0xkVU9fRmZCcDRxVE14R0hQZFdXNlBBU3lyTGVwdEpySm5LV05uM3VuRVMxOXZTV2FhSnRqMHFXTC05aENYR3NZQ1hpNm9XRXFGOHBmUms?oc=5"
+      },
+      {
+       "name": "Nefes Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTDI2Wm82X0YzUU1nd1c5VFNfM0VWaW5wWkItcUtla2gwZk9PS2dKRUVpaDBFLW1sQlJGcGJJR2puRTBHSEs1SzJKcDdRVXFpZ2xJOTdPZnZYLWhNVEFiM0Q2MkVWbUpGLXBOSV9NMFZmYmpCQkN1ZFZOQll6MDQxLS12WVYyaElob0JaTXZQbjRBZjYwcHVtbA?oc=5"
+      },
+      {
+       "name": "Fanatik",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDZtMWlfOFpZNUdZZzNieDhpb0JyX0twcTNldUplMWlLby01NU9fWnlkQTZrR2ZyMFUwaVdrVHBVLU9GTHhzX1BOU1ZqekloWlAwbkdHWFFyRUU1U2pYWGVoSmxBUjhoNFZhZ0VSV3F6VWF0NXlueXc1aWVkM3FyWTJfTDN1bHRLVkJOTXRZY2ZFVUQxWkUxeGlJWGpDODN4N1FYSDRpLWRPUjRWb2t0eC1jV3c4aVpCOXVFWG9sZ1llUQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor Umut Nayir ile yollarını ayırdı",
+     "orig": "Trabzonspor, Umut Nayir'in Gençlerbirliği'ne transferini açıkladı! İşte bonservis bedeli",
+     "key": "Trabzonspor, Umut Nayirin Gençlerbirliğine transfer olduğunu açıkladı.",
+     "summary": "Geçen sezonun devre arasında kadroya katılan 33 yaşındaki forvet Umut Nayir, Gençlerbirliği ile anlaşarak takımdan ayrıldı. Karadeniz temsilcisi transferin mali detaylarını kamuoyuyla paylaştı.",
+     "points": [
+      "Gençlerbirliği kulübü Trabzonspora sözleşme fesih bedeli olarak KDV dahil 19.800.000 TL ödeyecek.",
+      "Umut Nayir kariyerinde Ankaragücü, Beşiktaş, Fenerbahçe gibi takımlarda forma giydi.",
+      "Ayrılık kulüp tarafından resmi olarak duyuruldu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://im.haberturk.com/l/2026/12/31/ver1798729804/3939262/jpg/1920x1080",
+     "time": "2026-12-31T18:19+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/trabzonspor-mehmet-umut-nayir-ile-yollarini-ayirdi/4177241"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://www.haberturk.com/spor/trabzonspor-umut-nayir-in-genclerbirligi-ne-transfer-oldugunu-acikladi-3939262"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjFJdEQxSVQ5a2l2R2xlc25hN3o5cFdxQUVLcmJaMzM3TF9fUUNXbm1NeDFGczBtQXljU3p0VS1aZTkyVy1NUlYzX1pONUNvNkhXVFg1U2JKUjVEVDNHaFF0QzI4clBRbE1FTzF4c21xTmZJWHNtVFpQRFlLRk9uMkF2TUFsVWxXQzNMazFrYm5kWFdYbXRZLVItQ3dKTG1yNDZxVWNuWXJ4QUN2Mjc4R0dRdDZOc194?oc=5"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/trabzonspor-transferi-resmen-duyurdu-umut-nayir-in-yeni-takimi-belli-oldu-p395273"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/trabzonspor-umut-nayirin-sozlesmesini-feshetti-43433537"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/31/trabzonspor-umut-nayirin-genclerbirligine-transferini-acikladi-iste-bonservis-bedeli"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor Ernest Muciyi satmayı düşünmüyor",
+     "orig": "Trabzonspor'dan flaş Ernest Muçi kararı! İtalyan ekibi o rakamı gözden çıkarmıştı",
+     "key": "Trabzonspor, Lazio'nun transfer etmek istediği Ernest Muçi için gelen 15 milyon euro üzerindeki teklifleri reddetti.",
+     "summary": "İtalya Serie A ekiplerinden Lazio'nun radarındaki Ernest Muçi için Trabzonspor yönetimi net bir karar aldı. Arnavut 10 numara için yapılan yüksek tekliflere rağmen oyuncunun satılması düşünülmüyor.",
+     "points": [
+      "Lazio teklifini yükselterek 15 milyon euro barajını aştı.",
+      "Ernest Muçi'nin sözleşmesi 30 Haziran 2029'a kadar devam ediyor.",
+      "Oyuncu bu sezon 20 maçta 4 gol ve 7 asistle oynadı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iaaspr.tmgrup.com.tr/d0b90d/1200/1200/99/0/633/534?u=https://iaspr.tmgrup.com.tr/2027/01/01/trabzonspordan-flas-ernest-muci-karari-italyan-ekibi-o-rakami-gozden-cikarmisti-1798809638709.jpeg",
+     "time": "2027-01-01T16:29+03:00",
+     "sources": [
+      {
+       "name": "Fotomaç",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanhiYzdhTGFkSW5uVklBcUxJMEtKVVJtNENZZURnNy1LYVZiVnMwbERvcWNsbWJOakEtNmdrQmgzNEVReDI3SndIVE5wSVVZaWEzQWxfRlo1Q19ETjhxejlWVlh6dmhIMGEybExsTEVTaWVDUkZjNGI5LVQ5aFVFV0szWkNRXzdjb2RGN2M3RjI3TnpF0gGaAUFVX3lxTE5tNUd5U1UzUjN4SUsydEJ3RFdPWUtsRGhGSGhXLVJYWGRuVl9jYTV6V0RuaS1xc2tPdnBGeEtlaXNaOU5ta3VUWklXbzJCY3NLWTZjNnNvWklYcl9YRHJwaUxsNzVoZkIyeWRCZE9VYmYtb2lORFg0MnRGWjRMZ21OY2VCZFJDalZyT2VUVlhfbWNwV2VYTGgwUFE?oc=5"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2027/01/01/trabzonspordan-flas-ernest-muci-karari-italyan-ekibi-o-rakami-gozden-cikarmisti"
+      },
+      {
+       "name": "Sporx.com",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRFUzMl9KSm1nanVfVnRkODM2MXFDU2lCNzdVWWgySTZjSDV2QzNUdWxmeXNlRjVWOEhicWNZR0xmOHQ2VWJ5bXpERjhTVkFOOXBmcXNNQVY1a2s3SWc5cHBISlBSMGg2eTZLQ0JTdm9BVzZoeHNRRktfVllCWU05YklGVdIBhgFBVV95cUxNTjVVQVZXTTBndjVTZlNFTDBURnB0QU5FSVRiVGdNVFVFTjlyZXRncE11eXZ5alh5S0tyaHpnZ1lQcGF5UEU3Q0ZkNFcwclNpTEIzdWFCeXBBMmEtNmtJY2NkaWFsQklqTTdmd0xrZmYyczJoQVpIMzFVMWhGTkhWSFVabkd6dw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonspor Başkanı Ertuğrul Doğan yeni yıl mesajı yayımladı",
+     "orig": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan'dan yeni yıl mesajı",
+     "key": "Trabzonspor Başkanı Ertuğrul Doğan, kulüp sitesinden yeni yıl mesajı yayımlayarak taraftarlara teşekkür etti.",
+     "summary": "Başkan Ertuğrul Doğan yayımladığı mesajda, her koşulda takıma destek olan taraftarlara teşekkür etti. 2027 yılının hedeflere ulaşılan bir yıl olmasını dileyen Doğan, Filistin başta olmak üzere dünyada barış ve adalet temennisinde bulundu.",
+     "points": [
+      "Başkan Doğan kulübü sportif ve ekonomik anlamda güçlü geleceğe taşımak için çalıştıklarını belirtti.",
+      "2027 yılının başarı ve sevinç getirmesini diledi.",
+      "Filistin ve dünyadaki savaşların son bulması temenni edildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/aa202411153620446936204466trabzonsporkulububaskanidogantrabzonbuyuksehirbelediyemeclisitoplantisinda-CQMll-cjzUWA7EM6yec0Wg.jpg",
+     "time": "2026-12-31T22:48+03:00",
+     "sources": [
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/trabzonspor-kulubu-baskani-ertugrul-dogan-dan-yeni-yil-mesaji-p395312"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/trabzonspor/2026/12/31/trabzonspor-baskani-ertugrul-dogandan-yeni-yil-mesaji"
+      },
+      {
+       "name": "Trabzonspor Kulübü Resmi Web Sitesi",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0Rsek53d0QtSFBWekFwS1BzS0FURDI3NUdlV3U5T3JEOXJ4UWtkVFNUdGFtQm9EOV9ZbFFQcVBDU2w1Wlk5ZXFmei1ObVNOTWh0WTc3M2NweXJjcW1sZ2V2ZXY2YUlCUGFYX01NaHFWUjZxZGFkUGtQRnN2LTFtNDNJNmVfemZ1OFNDck85X2l1eENWMEpv?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trabzonsporun 2026 yılı bilançosu",
+     "orig": "Trabzonspor’da 2026’nın bilançosu",
+     "key": "Haberde net bir bilgi yok.",
+     "summary": "Trabzonsporun 2026 yılı bilançosuna dair yalnızca Bölgenin Sesi Gazetesinin manşet bilgisi bulunmaktadır, metin içeriğine ulaşılamamıştır.",
+     "points": [
+      "Sadece manşet başlığı mevcuttur, detaylı veri yer almamaktadır."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "",
+     "time": "2027-01-01T16:33+03:00",
+     "sources": [
+      {
+       "name": "Bölgenin Sesi Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1V2w4STI0b1RlRHIwY0tORGNNaE1kNWllaWI3QU5QRkVFZW83d1lPMHhWaC15d2lKMFA2MTktVWZRSlpSYW11M3dFbEx1T0lTQWNyMlZ1MkV1RURkdDVtZVd3VFBEWlJjUTFSSS1UZThiRlpzcVJhcVJzaw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "name": "Dünya Gündemi",
+   "color": "#e8743b",
+   "pulse": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    16,
+    19,
+    22,
+    22,
+    23,
+    13,
+    15,
+    18
+   ],
+   "stories": [
+    {
+     "title": "İstanbul'da Gazze'ye destek yürüyüşü düzenlendi",
+     "orig": "İstanbul'da Gazze'ye destek yürüyüşü",
+     "key": "İstanbul'da yeni yılın ilk gününde Gazze'ye destek amacıyla yüz binlerce kişinin katıldığı bir yürüyüş gerçekleştirildi.",
+     "summary": "İstanbul'da yeni yılın ilk sabahında Galata Köprüsü'nde Gazze'ye destek yürüyüşü düzenlendi. TÜGVA, Millî İrade Platformu ve İnsanlık İttifakı çatısı altında gerçekleştirilen etkinliğe yaklaşık 670 bin kişinin katıldığı açıklandı. Yürüyüşe hükümetten çok sayıda bakan, siyasetçi ve çeşitli isimler katıldı.",
+     "points": [
+      "Etkinlik öncesinde katılımcılar Ayasofya, Sultanahmet, Fatih, Süleymaniye ve Yeni Cami'de sabah namazı kıldı.",
+      "Yürüyüşe Adalet Bakanı Akın Gürlek, Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Gençlik ve Spor Bakanı Osman Aşkın Bak, Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Ticaret Bakanı Ömer Bolat ve Tarım ve Orman Bakanı İbrahim Yumaklı katıldı.",
+      "Galatasaray Teknik Direktörü Okan Buruk, eski futbolcu Mesut Özil, Taha Akgül ve Göksel Gümüşdağ da yürüyüşte yer aldı.",
+      "TGTV Mütevelli Heyeti Başkanı Bilal Erdoğan mitingde bir konuşma yaptı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/2027-01-01T121001Z_312985071_RC2LJPA4622J_RTRMADP_3_ISRAEL-PALESTINIANS-TURKEY-PROTEST-634636.jpg",
+     "time": "2027-01-01T16:41+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/dunya/galeri-istanbul-bir-kez-daha-gazzenin-sesi-oldu-yuz-binlerin-katildigi-yuruyus-dunya-basininda-1758299"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/dunya/galatadaki-filistin-yuruyusu-siyonistleri-rahatsiz-etti-turkiye-2027ye-israil-karsiti-dev-eylemle-basladi-tel-avive-karsi-govde-gosterisi-7734289"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://tr.euronews.com/2027/01/01/istanbulda-yilin-ilk-gununde-gazzeye-destek-yuruyusu"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/galata-koprusundeki-filistin-bulusmasi-dunya-basininda-yuz-binlerce-kisi-tek-yurek-oldu-43434420"
+      },
+      {
+       "name": "BBC Türkçe",
+       "url": "https://www.bbc.com/turkce/articles/cw4gg70d0x59o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "title": "İngiltere'de 2009 ve sonrasında doğanlara sigara satışı yasaklandı",
+     "orig": "Avrupa'da bir ilk! Ömür boyu yasak başladı",
+     "key": "İngiltere'de 1 Ocak 2009 ve sonrasında doğan kişilere ömür boyu sigara satışı yasaklandı.",
+     "summary": "İngiltere'de yürürlüğe giren Tütün ve Elektronik Sigara Yasası ile 1 Ocak 2009 ve sonrasında doğanlara hayat boyu sigara satışı yasaklandı. Bu düzenlemeyle İngiltere, Avrupa'da bu uygulamayı hayata geçiren ilk ülke oldu. Hükümet bu yasayla sigara kullanımını ve buna bağlı ölümleri azaltmayı hedefliyor.",
+     "points": [
+      "31 Aralık 2008'de doğanlar yasal olarak sigara alabilirken, bir gün sonra doğanlar bu ürünlere erişemeyecek.",
+      "İngiltere'de sigara kullanımı yılda yaklaşık 75 bin ölüme neden oluyor.",
+      "Yasanın ihlal edilmesi durumunda satıcılara 200 sterlin para cezası verilebilecek ve bu ceza 2 bin 500 sterline kadar çıkabilecek.",
+      "Maldivler bu yasağı uygulayan ilk ülke olurken, İngiltere Avrupa'da ilk oldu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b37a51f201735047a86ed71.jpg",
+     "time": "2027-01-01T16:05+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/dunya/avrupada-bir-ilk-omur-boyu-yasak-basladi-43434569"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://tr.euronews.com/2027/01/01/ingilterede-2009-ve-sonrasinda-doganlara-sigara-satisi-yasaklandi"
+      },
+      {
+       "name": "BBC Türkçe",
+       "url": "https://www.bbc.com/turkce/articles/c6233m8l4mpxo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Milliyet",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdllSdHRLQlVKX2Z5bEQtc0l5NTVaWTg0dGRFRER6MkxuMFFWLXBPaGZ6c2ZNeU54ZDFaT1hnWWdITUZRSWM3SXFuVDA3UTE5Q2VGbWN4bUtGX3c2YmJMbWthYmlyUlRyN3V4VGZQSnhZSzJTVUhEbW1kR1VYbWpNRVdQa1ZlQ3llQWF0WWVnVFZXMGtGdzQ5c09DOXBfX256SFU5enVpV1JmVlpDSVpRemdUcw?oc=5"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/dunya/ingilterede-dumansiz-nesil-yasasi-yururlukte-omur-boyu-sigara-alamayacaklar-1758220"
+      }
+     ]
+    },
+    {
+     "title": "Yunanistan'da 15 yaş altı çocuklara sosyal medya yasağı getirildi",
+     "orig": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
+     "key": "Yunanistan, 1 Ocak itibarıyla 15 yaşından küçük çocukların sosyal medyaya erişimini yasaklayan ilk AB ülkesi oldu.",
+     "summary": "Yunanistan'da çocukları sosyal medyanın olumsuz etkilerinden korumak amacıyla getirilen 15 yaş altı sosyal medya yasağı yürürlüğe girdi. Facebook, Instagram ve TikTok gibi platformları kapsayan düzenlemede ebeveyn izni istisna sağlamıyor. Şirketler yaş doğrulaması yapmakla yükümlü tutulurken, uymayan platformlara yüksek para cezaları kesilebilecek.",
+     "points": [
+      "Yasak 2013 ve sonrasında doğan çocukları kapsıyor.",
+      "Meta ve TikTok, yaş sınırını karşılamayan hesapları şubat ayı sonuna kadar devre dışı bırakmayı taahhüt etti.",
+      "Kuralları ihlal eden platformlara yıllık küresel cirolarının yüzde 6'sına kadar para cezası uygulanabilecek.",
+      "Yaş doğrulama için Kids Wallet ve Gov.gr Wallet uygulamaları kullanılabilecek."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2496000/sosyal-medya-yasaklari-2497476.jpg",
+     "time": "2027-01-01T15:44+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/dunya/abde-ilk-yunanistanda-15-yas-altina-sosyal-medya-yasagi-basladi-968792.html"
+      },
+      {
+       "name": "Sözcü Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR2EtcGxveWJJVGMxV0UwTkQzdW8zM1hJVllickdGSnZNYk9FcS04eUQxNFpidmk0T3dySGI2bGZUV09IM3hadEZucGN4bS1sdzFwc1ZFQ1NTTG9LYkFDTDFSdm9KNjF4enotdHlXWERfMmtLN0d4RkJTSXoxTDRldHR4RFNpeXdTQVhsRFV1ajg?oc=5"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://tr.euronews.com/2027/01/01/abde-ilk-yunanistan-15-yas-altina-sosyal-medya-yasagi-getirdi"
+      },
+      {
+       "name": "DW Türkçe",
+       "url": "https://www.dw.com/tr/yunanistan-da-çocuklara-sosyal-medya-yasağı-yürürlüğe-girdi/a-80329881?maca=tur-rss-tur-all-1495-rdf"
+      }
+     ]
+    },
+    {
+     "title": "İsrail'in Gazze'ye düzenlediği saldırılarda 15 kişi hayatını kaybetti",
+     "orig": "Katil İsrail Gazze’ye yeni yılın ilk saatlerinde saldırdı: 12 Filistinli yaşamını yitirdi",
+     "key": "İsrail ordusunun yeni yılın ilk gününde Gazze'ye düzenlediği saldırılarda 15 Filistinli yaşamını yitirdi.",
+     "summary": "İsrail ordusu yeni yılın ilk gününde ateşkes rejimine rağmen Gazze Şeridi'ne yönelik saldırılarını sürdürdü. Düzenlenen topçu ve İHA saldırılarında aralarında kadın ve çocukların da bulunduğu 15 kişi hayatını kaybetti. Hamas saldırıları kınayarak uluslararası topluma çağrıda bulundu.",
+     "points": [
+      "Gazze kentinin doğusundaki Tuffah Mahallesi'nde bir evin vurulması sonucu sağlık görevlisi Velid el-Halili ve iki çocuğunun da aralarında olduğu 8 kişi öldü.",
+      "Nusayrat Mülteci Kampı'nda sivil bir aracın hedef alınması sonucu 3 kişi hayatını kaybetti.",
+      "Deyr el-Belah ve Cibaliya kentlerindeki saldırılarda da ölümler gerçekleşti.",
+      "İsrail Başbakanı Gadi Eisenkot, Gazze ve Lübnan'daki saldırıların süreceğini belirtti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/RRGR5GUDBRMJZADJML2O3QHI4Q-391610.jpg",
+     "time": "2027-01-01T13:39+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/dunya/galeri-ateskese-ragmen-saldirilar-devam-etti-gazzede-bir-gunde-15-kisi-oldu-eisenkot-tehdit-etti-1758214"
+      },
+      {
+       "name": "DW Türkçe",
+       "url": "https://www.dw.com/tr/gazze-yeni-yıla-saldırılarla-girdi-12-ölü/a-80330460?maca=tur-rss-tur-all-1495-rdf"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVNOaXhTYzJYWjJFS2k3MWZJLUx3Ql8tUGNfWGJOeVR0OGVSUGpfeUxGQzluNWpDWTd3dkhPa2hiMFlCZjZUa1M1NVZWbVJ5ek5QNDl5Mk1Sckpkc0pWalRSS21DdUdCVzRsZjlwOU1CUG1HZEd5UlNxNHAyV3d1UGVWVEdseVRMakVzNk9NaU1WbVB1YVlTeTdpUHM0cEU5bXh3dHhJZmx1YWdxQ1BYTlhyRTlRd2gzTC00?oc=5"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/dunya/katil-israil-gazzeye-yeni-yilin-ilk-saatlerinde-saldirdi-12-filistinli-yasamini-yitirdi-7734181"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teknoloji",
+   "name": "Teknoloji",
+   "color": "#22b8cf",
+   "pulse": [
+    12,
+    9,
+    10,
+    6,
+    7,
+    8,
+    5,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    2,
+    3,
+    2,
+    8,
+    9,
+    5,
+    4,
+    8,
+    7,
+    6,
+    4
+   ],
+   "stories": [
+    {
+     "title": "Yapay zeka devlerinde sızıntı alarmı: Anthropic siber saldırıları engelledi",
+     "orig": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
+     "key": "Anthropic, sistemlerine yönelik siber saldırı girişimlerinin engellendiğini ve veri ihlali tespit edilmediğini açıkladı.",
+     "summary": "Google'ın Gemini modellerine ait kodların çalındığını duyurmasının ardından Anthropic de benzer siber saldırıların hedefi oldu. Şirket, saldırıların engellendiğini ve hassas verilerin güvende olduğunu belirtirken, son dönemdeki gizlilik ihlalleri nedeniyle veri toplama yöntemlerini denetleme kararı aldı.",
+     "points": [
+      "Anthropic CEO'su Dario Amodei, güvenlik yatırımlarının artırılması gerektiğini vurguladı.",
+      "Şirket sistemlerinde kaynak kodların veya müşteri verilerinin ele geçirildiğine dair bulguya rastlanmadı.",
+      "Teknoloji Direktörü Rahul Patil, kullanıcı gizliliği incelemesinde bazı hatalar bulduklarını ve özür dilediklerini açıkladı.",
+      "Anthropic, tedarikçi ilişkilerini denetleme ve gereksiz verileri silme kararı aldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/2026-12-21T130002Z_2104864521_RC2CCPA6SOIA_RTRMADP_3_ANTHROPIC-IPO-139874.JPG",
+     "time": "2027-01-01T10:31+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/teknoloji/yapay-zeka-devinde-sizinti-alarmi-anthropic-bazi-hatalar-bulduk-1758226"
+      },
+      {
+       "name": "BirGün Gazetesi",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXduSXFTRE1yUl9OMUFwY1h1bXItUHRTaXYyN0hZSGx4WkR2bk10b3JRR0RoejN1eDFWeTZPSUxuenZXUlZXVXp5VHdoa0lXOEotcnZXb1lhVk1UZDZ3cktFSHM3WGdrSUxvNmF3S3dzX2RUVHBaOGtwQUFrLXIyc3pLUGhSSjMzOEsyOHdyQ2J6N0JlRkZGV2UyaXVIN0xlVzBCYUh6UQ?oc=5"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/anthropic-savunmalari-da-asilmaya-calisildi-h231640.html"
+      }
+     ]
+    },
+    {
+     "title": "2027 Yılı Köprü, Otoyol Geçiş ve Vergi Ücretleri Belli Oldu",
+     "orig": "Resmi Gazete'de yayımlandı: 2027'de IMEI, MTV ve yurt dışı çıkış harcı ne kadar oldu?",
+     "key": "Resmi Gazete'de yayımlanan kararla 2027 yılı köprü, otoyol, MTV, IMEI ve yurt dışı çıkış harcı ücretleri açıklandı.",
+     "summary": "Yeniden değerleme oranına göre belirlenen yeni tarifede boğaz köprüleri otomobil geçişi 75 TL, araç muayene ücreti 4.202 TL ve yurt dışı çıkış harcı 1.590 TL oldu. Vergi tutarları yeniden değerleme oranında artırıldı.",
+     "points": [
+      "Boğaz köprülerinde otomobil geçişi 75 TL, Osmangazi ve 1915 Çanakkale köprülerinde 1.290 TL oldu.",
+      "Araç muayene ücreti otomobiller için 4.202 TL olarak belirlendi.",
+      "Yurt dışı çıkış harcı 2027 yılında 1.590 TL'ye yükseldi.",
+      "Yeni hat vergisi 890 TL oldu."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/kopru-otoyol-2027-1915-canakkale-kapak.jpg",
+     "time": "2027-01-01T13:06+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/kopru-ve-otoyol-gecis-ucretleri-2027"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/2027-de-imei-mtv-ve-yurt-disi-cikis-harci-ne-kadar-oldu--214911"
+      },
+      {
+       "name": "Son Dakika",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGRNQzUtU0FDR2VWYnBXNkxiaHE2a25tS2doQWRKWlMtVWdHV3E4TDdqcl92ZXV1WjhoWmxzNEpUdXpYWWpRVmxhQ1M4VWFPb08yWWctQmRMVE1mZFRSRFJlRWdLRnlxSl9rOU1qSjE5bGIzS00wX21sNGFUaFE1TzY0ek1DeklYa1Ntc0stdFNtWUxoTlpubjNDRVZpUdIBmwFBVV95cUxQY211Z0dRYzl0MGdyOVNxWWhnNFQ1dDB1V3k2X190YTdpV21DSmN5XzdRWEJ3Y1FZOFNSSWtZZWg5SGtqeUt6WldQWjNELW9CR1dGVlhDejFZT3RHRXMtdVMtRERkbXp3cDlacFlPQnljTlI3cDNVeGpYdGVQRGZVUC1GMERzNWVPeXNLMHhmNjJ3VGhKUGJtVndCMA?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Honor, Yeni Telefonunu 300 Kez Düşürerek Guinness Rekoru Kırdı",
+     "orig": "BU TELEFONU KIRMAK ÇOK ZOR - HONOR X9e Pro!",
+     "key": "Honor, X90 Pro Max modelini 300 kişinin granit zemine düşürdüğü testle Guinness Dünya Rekoru kırdı.",
+     "summary": "Honor X90 Pro Max modeli ile 'Telefon Düşürme Bayrak Yarışındaki En Fazla Kişi' rekoru kırıldı.",
+     "points": [
+      "Test 28 Aralık 2026 tarihinde 300 katılımcıyla gerçekleştirildi.",
+      "Telefon granit zemine bayrak yarışı düzeninde düşürüldü.",
+      "Cihaz MediaTek Dimensity 7550 Elite işlemci ve 13.500 mAh silikon karbon batarya taşıyor.",
+      "Honor daha önce de farklı pil ve düşürme testleriyle rekorlar kırmıştı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214876/1200x675bu-telefonu-kirmak-cok-zor-honor-x9e-pro.jpg",
+     "time": "2027-01-01T09:22+03:00",
+     "sources": [
+      {
+       "name": "İnternet Haber",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTZHcl9hWHgxVi14NVVPNGJ0VEV3cW5sekZpaHBMNXhUcEs5N0ZxTFRhajNLUkJZRHY4REpPd3VuWFFSWTd5SFZRX09TZ3ZGdTdEOV9hRUgtMEt0NlFobHNxbzBhU19xLVlUd1hjcUJWdElWOHZpbzc3eGY0VUhWMlBaSlB4U0dNeXNYVDBOYXF4VjAwMGVxbHZkV2RVMkJyajl4T3hFdDlIVUFHbW5r?oc=5"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/bu-telefonu-kirmak-cok-zor-honor-x9e-pro--214876"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/honor-yeni-telefonu-guinness-dunya-rekoru-kirdi-h231634.html"
+      }
+     ]
+    },
+    {
+     "title": "Huawei Nova 17 SE, 12.100 mAh Batarya Kapasitesiyle Tanıtılıyor",
+     "orig": "Huawei’den 12.100 mAh Bataryalı Telefon Geliyor: Şimdiye Kadarki En Büyük Batarya!",
+     "key": "Huawei, 12.100 mAh kapasiteli dev bataryaya sahip Nova 17 SE modelini duyurdu.",
+     "summary": "Huawei'nin Çin mağazasında ortaya çıkan Nova 17 SE, şirketin bugüne kadarki en büyük telefon bataryasını sunuyor. 5 Ocak 2027'deki resmi lansman öncesinde ön kayda açılan cihaz, tasarımı ve devasa piliyle dikkat çekiyor.",
+     "points": [
+      "Nova 17 SE modeli 12.100 mAh tipik kapasiteli bataryayla geliyor.",
+      "Cihazın resmi Çin lansmanı 5 Ocak 2027 tarihinde yapılacak.",
+      "Telefon 256 GB ve 512 GB depolama seçenekleri sunuyor.",
+      "Kasa renk seçenekleri arasında koyu kırmızı, siyah ve yer alıyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214893/1200x675huawei-nin-yeni-telefonu-12-100-mah-bataryayla-geliyor.jpg",
+     "time": "2026-12-31T16:35+03:00",
+     "sources": [
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/huawei-nin-yeni-telefonu-12-100-mah-bataryayla-geliyor--214893"
+      },
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/huawei-nova-17-se-12100-mah-batarya-on-siparis"
+      },
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/huawei-nova-17-se-12100-mah-batarya-ozellikleri-h231616.html"
+      }
+     ]
+    },
+    {
+     "title": "Tesla Optimus Gen 3 İnsansı Robotlar Futbol Oynadı",
+     "orig": "Tesla Optimus Gen 3 sahaya çıktı: İnsansı robotlar futbol oynadı",
+     "key": "Tesla, Optimus Gen 3 robotlarının uzaktan kontrol olmadan futbol oynadığı yeni görüntüleri paylaştı.",
+     "summary": "Tesla, yeni nesil insansı robotu Optimus Gen 3'ün yeteneklerini gösteren futbol maçına ait videolar yayımladı. Robotların tüm hareketleri harici bir müdahale olmaksızın tamamen kendi yapay zeka sistemleriyle gerçekleştirdiği belirtildi.",
+     "points": [
+      "Görüntüler Tesla tarafından kamuoyuyla paylaşıldı.",
+      "Maçtaki tüm hareketler robotların kendi sensörleri ve yapay zeka sistemleriyle yapıldı.",
+      "Süreçte uzaktan insan kontrolü kullanılmadı."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214921/1200x675tesla-optimus-gen-3-sahaya-cikti-insansi-robotlar-futbol-oynadi.jpg",
+     "time": "2027-01-01T16:00+03:00",
+     "sources": [
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/tesla-optimus-gen-3-sahaya-cikti-insansi-robotlar-futbol-oynadi--214921"
+      },
+      {
+       "name": "Onedio",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU1RtNlI0MDJjSmxXcXFJSXlMeE9tTnZ3M3Q1LTVCc1NXMGFuaU5WQlY4R3FCZGRNamp0SE5lQWpxSDN2NmxieG5uSEY3NnJRSUtXUmVMclZNVWZsLTMxZDhCYmhmY1hpNG5tUjc3WjNTYV9iMkhrRHdSb1RoOUl2V3NCQ0t2bl9TM0VkaUtiNk5wdWVHbUZKMkhYQVh5Uy1OYWFWMGt2R0R3WGtua2c?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "ABD'de Çin Bağlantılı Otomobillerin Satışı 2042 Yılına Kadar Yasaklandı",
+     "orig": "Trump imzayı attı: Çinli otomobillerin ABD'de satışı 2042'ye kadar yasaklandı",
+     "key": "ABD Başkanı Donald Trump, Çin bağlantılı otomobillerin ülkedeki satışını 2042'ye kadar yasaklayan yasayı imzaladı.",
+     "summary": "Otomotiv sektörünü etkileyen yeni bir gelişmeyle birlikte ABD, Çin bağlantılı araçların satışını uzun vadeli olarak durdurdu. Bu karar kapsamında Çinli markalar, yazılımlar ve belirli tedarik zincirleri yasak kapsamına alındı.",
+     "points": [
+      "Yasa ABD Başkanı Donald Trump tarafından imzalandı.",
+      "Yasak en az 2042 yılına kadar geçerli olacak.",
+      "Düzenleme Çin bağlantılı otomobilleri ve ilgili yazılımları kapsıyor."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://www.donanimhaber.com/images/images/haber/214891/1200x675cinli-otomobillerin-abd-de-satisi-2042-ye-kadar-yasaklandi.jpg",
+     "time": "2027-01-01T15:13+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOFBoVEZ4YWo1X19nX3FzdS1PY283OVNzaUtvY1BDZmtGZG1RMDFzVnZYdlA4VU9lWkp2VXVyc05hSlI4ZjRxVm1CWVhFa0JmcldkMDQ5d0dYQVVqX0Z5VmtUb0NNZW9xaWxJdm9ocXE4LWJpWTIzbENubDFmbnpoZWFqUmpLRzh5ZE9UcGFmWmRJdHNjTmk5M1dPRjByNmEzeGt1cHllTjljT0h1MXlEeXp1YnI3NHl5bU1vZ0ZOZVNFUU16WkRaTUloREExUW9WRGdkbUxxbElyMDg?oc=5"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/cinli-otomobillerin-abd-de-satisi-2042-ye-kadar-yasaklandi--214891"
+      }
+     ]
+    },
+    {
+     "title": "Apple'ın iPhone Modellerinde Kamera Düğmesi ve Özellikleri Değişiyor",
+     "orig": "iOS 27.4 ile ortaya çıktı: iPhone'un kamera tuşu değişiyor",
+     "key": "iOS 27.4 beta kodları ve render görüntüleri, gelecek iPhone modellerinde önemli değişiklikler olacağını gösterdi.",
+     "summary": "Apple'ın gelecekteki iPhone serisi için hazırladığı yenilikler sızdırıldı. iOS beta kodlarında kamera düğmesine yönelik iki önemli değişikliğin test edildiği görülürken, yeni tasarımlara ait render görselleri de ortaya çıktı.",
+     "points": [
+      "iOS 27.4 beta kodlarında kamera düğmesiyle ilgili yenilikler keşfedildi.",
+      "Sızan görsellere göre iki kamera doğrudan arka cama yerleşiyor.",
+      "Standart modelin 9 GB RAM ile geleceği iddia ediliyor."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/iphone-18-render-kapak-0101.jpg",
+     "time": "2027-01-01T15:01+03:00",
+     "sources": [
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/iphone-18-render-goruntuleri-dynamic-island-9-gb-ram"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/ios-27-4-ile-ortaya-cikti-iphone-un-kamera-tusu-degisiyor--214895"
+      }
+     ]
+    },
+    {
+     "title": "Bilimsel ve Teknolojik Projeler İçin Gümrük Kolaylığı Başladı",
+     "orig": "Ar-Ge amaçlı ithalatta gümrük kolaylığı başladı",
+     "key": "Bilimsel ve teknolojik projelerde kullanılacak küçük gönderiler için basitleştirilmiş gümrük uygulaması hayata geçirildi.",
+     "summary": "Ticaret Bakanlığı tarafından belirlenen Ar-ge amaçlı ithalatlar için yeni bir gümrük kolaylığı getirildi. Bu kapsamda yurt dışından getirilecek küçük gönderiler tek bir vergi oranıyla ve basitleştirilmiş beyanla ülkeye sokulabilecek.",
+     "points": [
+      "Uygulama bilimsel ve teknolojik projeler için geçerli olacak.",
+      "Küçük gönderiler basitleştirilmiş beyanla getirilebilecek.",
+      "Kapsamdaki ürünler Ticaret Bakanlığı tarafından belirlenecek."
+     ],
+     "ai": true,
+     "thin": true,
+     "alts": [],
+     "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/raspberry-pi-5-m2-hat-modul-arge-ithalat-0101.jpg",
+     "time": "2027-01-01T14:23+03:00",
+     "sources": [
+      {
+       "name": "Onedio",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV0w4LUpTRTZQUDdvN2Nnb09DUW14X3F1REZTS3ZyU3Y4dWVqdnk3UllCbGptSDhPS0hiamhZY3F4T0xSajFERGpCekR3MHItNzlNSDZDSk1vNG9Tc1VpMUpnVmpVcV9kZTdnbTR0c1lJVEQ3Y3dtZ0xhUTBHWGhmbGhBdVNObENNcTJEbm9WbmdBZ2ZLY0FBM0k4TGlqeEwzLXVRRXlNNTg2Wjk3QVNXcw?oc=5"
+      },
+      {
+       "name": "ShiftDelete",
+       "url": "https://shiftdelete.net/ar-ge-amacli-ithalat-gumruk-kolayligi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomi",
+   "name": "Ekonomi",
+   "color": "#d9a21b",
+   "pulse": [
+    5,
+    9,
+    19,
+    6,
+    9,
+    2,
+    6,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    3,
+    3,
+    16,
+    7,
+    4,
+    6,
+    6,
+    4
+   ],
+   "stories": [
+    {
+     "title": "Bakan Şimşek 2027 yılı ekonomik önceliklerini açıkladı",
+     "orig": "Bakan Şimşek 2027 önceliklerini sıraladı",
+     "key": "Bakan Şimşek, 2027 yılında emeklilerin alım gücünü iyileştirmeyi, sosyal konut projelerini hızlandırmayı ve genç istihdamını artırmayı öncelik olarak belirlediklerini açıkladı.",
+     "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2026 yılındaki ekonomik görünüme ve 2027 yol haritasına ilişkin sosyal medya hesabından açıklamalarda bulundu. Küresel şoklara rağmen makro-finansal istikrarın korunduğunu belirten Şimşek, 2027'de büyümenin kademeli artacağını, enflasyonun düşeceğini ve ekonomik kazanımların vatandaşların refahına daha güçlü yansıyacağını bildirdi.",
+     "points": [
+      "2026 yılında büyüme yavaşlarken işsizlik tek hanede kaldı.",
+      "2026 bütçe hedefleri tutturuldu ve Eşel mobil uygulamasıyla petrol fiyat artışlarının vatandaşa yansıması sınırlandi.",
+      "2027 yılı öncelikleri arasında emeklilerin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak ve gençlerin istihdamını artırmak yer alıyor.",
+      "Uluslararası kuruluşlar küresel büyümenin toparlanmasını ve emtia fiyatlarının gerilemesini bekliyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://geoim.bloomberght.com/l/2027/01/01/ver1798809232/3799423/jpg/1280x720",
+     "time": "2027-01-01T16:12+03:00",
+     "sources": [
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/bakan-simsek-2027-onceliklerini-siraladi-3799423"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/emeklilere-cifte-zam-sonrasi-yeni-adim-bakan-simsek-refahi-artiracak-2027-yol-haritasini-acikladi-7734291"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/mehmet-simsek-emeklilerin-alim-gucunu-iyilestirecegiz-kazanimlar-refaha-yansiyacak-968791.html"
+      }
+     ]
+    },
+    {
+     "title": "TEİAŞ kasım ayı elektrik santrali kapasite ödemelerini açıkladı",
+     "orig": "14 elektrik santraline 1,08 milyar liralık kapasite ödemesi",
+     "key": "TEİAŞ, kapasite mekanizmasından yararlanan 14 doğal gaz yakıtlı elektrik üretim santraline kasım ayı için toplam 1 milyar 87 milyon 800 bin lira ödeme yapacak.",
+     "summary": "Türkiye Elektrik İletim AŞ (TEİAŞ), elektrik sisteminde sürdürülebilirliği desteklemek ve arz güvenliğini sağlamak amacıyla kapasite mekanizması ödemelerini duyurdu. Yayımlanan listeye göre, kasım ayı için 14 santralin her birine eşit tutarda aktarım yapılacak.",
+     "points": [
+      "Ödeme yapılacak toplam tutar 1 milyar 87 milyon 800 bin lira olarak belirlendi.",
+      "Kapasite mekanizmasından yararlanan 14 doğal gaz yakıtlı elektrik üretim santralinin her birine 77 milyon 700 bin lira ödenecek.",
+      "Ödemelere ilişkin liste TEİAŞ'ın internet sitesinde yayımlandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/447fe2/1200/675/0/0/1200/675?u=https://isbh.tmgrup.com.tr/sbh/2027/01/01/14-elektrik-santraline-108-milyar-liralik-kapasite-odemesi-1798807112875.png",
+     "time": "2027-01-01T15:38+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/14-elektrik-santraline-108-milyar-liralik-kapasite-odemesi-7734282"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/elektrik-santrallerine-kasimda-109-milyar-liralik-destek-968784.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/elektrik-santrallerine-kasimda-1-09-milyar-liralik-kapasite-mekanizmasi-destegi/4177973"
+      }
+     ]
+    },
+    {
+     "title": "Gümüş 2026 yılında son 45 yılın en sert yıllık düşüşünü yaşadı",
+     "orig": "Gümüşte tarihi zirvenin ardından sert düşüş! 2027'ye hangi seviyeden başladı?",
+     "key": "Gümüş, ocak ayında 121,7 dolarla tarihi zirvesini görmesine rağmen 2026 yılını yüzde 40,54 değer kaybıyla tamamlayarak son 45 yılın en sert düşüşünü kaydetti.",
+     "summary": "2026 yılına güçlü bir yükselişle başlayarak ocak ayında ons başına 121,7 dolara ulaşan gümüş, küresel ekonomik gelişmeler ve sıkı para politikaları nedeniyle yıl genelinde sert bir düşüş yaşadı. Yılı yaklaşık 42,2 dolar seviyesinde kapatan değerli metal, 1981'den bu yana en kötü yıllık performansını sergiledi.",
+     "points": [
+      "Ocak ayında 121,7 dolara ulaşan ons gümüş, kasım ayında 38,2 dolara kadar geriledi.",
+      "Yıl genelindeki değer kaybı yüzde 40,54 (veya 40,6) olarak gerçekleşti.",
+      "Düşüşte yüksek enflasyon, artan faiz oranları, dolar endeksinin güçlenmesi ve küresel büyümenin yavaşlaması etkili oldu.",
+      "ABD/İsrail-İran Savaşı'nın ardından petrol fiyatlarının yükselmesi merkez bankalarının sıkı para politikalarına yönelmesine yol açtı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/b5954e/1200/675/0/0/1280/720?u=https://isbh.tmgrup.com.tr/sbh/2027/01/01/gumuste-45-yil-sonra-bir-ilk-rekorla-basladi-tarihi-kayipla-bitirdi-1798798333653.jpg",
+     "time": "2027-01-01T13:16+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/gumuste-tarihi-zirvenin-ardindan-sert-dusus-2027ye-hangi-seviyeden-basladi-7734238"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/gumus-2026yi-son-45-yilin-en-sert-dususuyle-kapatti-968746.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/gumus-2026yi-son-45-yilin-en-sert-dususuyle-kapatti/4177758"
+      }
+     ]
+    },
+    {
+     "title": "Türkiye enerji diplomasisi faaliyetlerini dört kıtaya taşıdı",
+     "orig": "Berat Albayrak'ın vizyonu Türkiye'yi 2040'a taşıyor! Enerji diplomasisi 2026'da dört kıtaya uzandı",
+     "key": "Türkiye, 2026 yılında enerji ve madencilik alanında Avrupa, Asya, Afrika ve Kuzey Amerika'da uluslararası işbirlikleri ve anlaşmalar gerçekleştirdi.",
+     "summary": "Türkiye Petrolleri Anonim Ortaklığı (TPAO) ve BOTAŞ öncülüğünde yürütülen çalışmalarla, günlük 1,7 milyon varil petrol eşdeğeri üretim hedefi doğrultusunda küresel ortaklıklar kuruldu. Tedarik kaynaklarının çeşitlendirilmesi ve arz güvenliğinin güçlendirilmesi amacıyla hidrokarbon arama, LNG ticareti ve yenilenebilir enerji alanlarında önemli anlaşmalara imza atıldı.",
+     "points": [
+      "TPAO; ExxonMobil, Chevron, bp, Shell, TotalEnergies, KazMunayGas ve OMV gibi küresel şirketlerle ortaklık ve arama anlaşmaları imzaladı.",
+      "Libya ve Umman'da arama ve üretim ruhsatları alınırken, Kerkük'teki sahalar için bp ile anlaşıldı.",
+      "BOTAŞ, Edison, SOCAR, ADNOC, Mitsui ve Mercuria gibi kurumlarla doğal gaz, LNG ticareti ve boru hattı projelerine yönelik anlaşmalar yaptı.",
+      "Suudi Arabistan ile toplam 5 gigavatlık yenilenebilir enerji projelerine ilişkin hükümetler arası anlaşma imzalandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2448000/trt-enerji-2449841.jpg",
+     "time": "2027-01-01T12:32+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/enerji-diplomasisinde-dort-kitada-turkiye-imzasi-968760.html"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/berat-albayrakin-vizyonu-turkiyeyi-2040a-tasiyor-enerji-diplomasisi-2026da-dort-kitaya-uzandi-7734220"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-enerji-diplomasisi-2026da-dort-kitaya-uzandi/4177783"
+      }
+     ]
+    },
+    {
+     "title": "2027 yılı gelir vergisi dilimleri ile vergi ve harç tutarları açıklandı",
+     "orig": "2027 gelir vergisi dilimleri belli oldu",
+     "key": "Gelir İdaresi Başkanlığı tarafından yayımlanan tebliğe göre, 2027 yılında uygulanacak gelir vergisinin ilk dilimi 240 bin liraya yükseltildi.",
+     "summary": "Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı, 2026 yılı için belirlenen yüzde 27,83'lük yeniden değerleme oranı doğrultusunda 2027 vergi, harç ve istisna tutarlarını güncelledi. Yeni tarifeyle birlikte mükellefler daha geç üst dilimlerden vergi ödeyecek ve yemek, ulaşım ile kira istisnaları artırıldı.",
+     "points": [
+      "Gelir vergisi ilk dilimi 240 bin lira, ikinci dilimi 500 bin lira, üçüncü dilimi 1 milyon 270 bin lira ve dördüncü dilimi 6 milyon 700 bin lira olarak belirlendi.",
+      "Günlük yemek bedeli istisnası 380 liraya, günlük ulaşım bedeli istisnası 200 liraya ve konut kira gelirleri istisnası 74 bin liraya çıkarıldı.",
+      "Binek otomobiller için aylık kira gider sınırı 58 bin lira, amortisman sınırı ise 3 milyon 300 bin lira oldu.",
+      "Engellilik indirimi tutarları birinci derece için 15 bin lira, ikinci derece için 8 bin 900 lira, üçüncü derece için 3 bin 800 lira olarak güncellendi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1634000/memur-vergi-odeme-aa-1635518.jpg",
+     "time": "2026-12-31T21:17+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/2027nin-gelir-vergisi-dilimleri-belli-oldu-968682.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/yeni-yilda-uygulanacak-gelir-vergisi-tarifesi-ile-vergi-ve-harc-tutarlari-aciklandi-/4177386"
+      },
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/2027-gelir-vergisi-dilimleri-belli-oldu-3799399"
+      }
+     ]
+    },
+    {
+     "title": "Basit usul ve işletme hesabı mükelleflerinin e-arşiv fatura zorunluluğu ertelendi",
+     "orig": "E-arşiv fatura zorunluluğuna erteleme",
+     "key": "Ticari kazançları basit usulde belirlenen ve işletme hesabı esasına göre defter tutan mükelleflerin tüm faturalarını e-arşiv fatura olarak düzenleme zorunluluğu 1 Ocak 2028'e ertelendi.",
+     "summary": "Gelir İdaresi Başkanlığı tarafından hazırlanan Vergi Usul Kanunu Genel Tebliği'nde Değişiklik Yapılmasına Dair Tebliğ Resmi Gazete'de yayımlandı. Yeni düzenlemeye göre söz konusu mükellefler 2027 yılı boyunca yalnızca 5 bin lirayı aşan faturalarını elektronik ortamda düzenleyecek.",
+     "points": [
+      "Basit usule tabi ve işletme hesabı esasına göre defter tutan mükellefler için e-arşiv fatura zorunluluğu 1 Ocak 2028'e ertelendi.",
+      "Bu mükellefler 1 Ocak - 31 Aralık 2027 tarihleri arasında vergiler dahil toplam tutarı 5 bin lirayı aşan faturalarını e-arşiv fatura olarak düzenleyecek.",
+      "5 bin liranın altındaki faturalar 2027 yılı boyunca kağıt ortamında düzenlenebilecek.",
+      "Mükellefler e-arşiv faturalarını GİB portalı, özel entegratörler veya yeni nesil ödeme kaydedici cihazlar üzerinden oluşturabilecek."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://geoim.bloomberght.com/l/2026/12/31/ver1798736758/3799402/jpg/1280x720",
+     "time": "2026-12-31T20:05+03:00",
+     "sources": [
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/e-arsiv-fatura-zorunluluguna-erteleme-3799402"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi-968676.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/bazi-mukelleflerin-elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi-/4177309"
+      }
+     ]
+    },
+    {
+     "title": "Ulaştırma Bakanı Uraloğlu 2026'da tamamlanan tünel ve köprüleri açıkladı",
+     "orig": "Geçen yıl 21 tünel ve 161 köprü tamamlandı",
+     "key": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026 yılında toplam 62,8 kilometre uzunluğunda 21 tünel ile 28,7 kilometre uzunluğunda 161 köprünün yapımının tamamlandığını bildirdi.",
+     "summary": "Ulaştırma ve Altyapı Bakanlığı tarafından yapılan açıklamaya göre, Türkiye'nin farklı bölgelerinde zorlu coğrafi koşullara sahip güzergahlarda ulaşım altyapısını güçlendirme çalışmaları sürdürüldü. 2026 yılı içerisinde önemli tüneller hizmete sunulurken, cumhuriyet tarihinden bu yana tünel, köprü ve viyadük ağının toplam uzunluğu artırıldı.",
+     "points": [
+      "2026'da 62,8 kilometre uzunluğunda 21 tünel ve 28,7 kilometre uzunluğunda 161 köprü tamamlandı.",
+      "Yıl içinde Kırkdilim Tünelleri, Alacabel Tüneli, Ayder Yolu Çamlıhemşin Geçişi ve Tüneli, Dallıkavak Tüneli ile Geminbeli Tüneli hizmete sunuldu.",
+      "2002 yılında 50 kilometre olan toplam tünel uzunluğu 909 kilometreye, tünel sayısı ise 559'a yükseldi.",
+      "Türkiye genelindeki toplam tünel, köprü ve viyadük uzunluğu 1756 kilometreye ulaştı.",
+      "2026 yılında ayrıca 20 tarihi köprüyle ilgili çalışmalar tamamlandı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/alacabel-tuneli-2514372.jpg",
+     "time": "2027-01-01T14:33+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/ekonomi/2026da-21-tunel-ve-161-kopru-tamamlandi-968780.html"
+      }
+     ]
+    },
+    {
+     "title": "Memur ve emekliler için aralık ayı enflasyon verisi bekleniyor",
+     "orig": "Memur ve emeklilerin gözü 4 Ocak'ta! Maaş zammı için geri sayım başladı",
+     "key": "Türkiye İstatistik Kurumu, memur ve emekli maaş zammının belirlenmesinde etkili olacak aralık ayı enflasyon verilerini 4 Ocak Pazartesi günü açıklayacak.",
+     "summary": "Asgari ücretin açıklanmasının ardından gözler 4 Ocak Pazartesi günü saat 10.00'da duyurulacak aralık ayı enflasyon rakamlarına çevrildi. Temmuz-kasım döneminde tüketici fiyatlarındaki yüzde 9,49'luk artışla toplu sözleşme zammı aşılırken, ocak ayında memurlara enflasyon farkı yansıtılması kesinleşti.",
+     "points": [
+      "TÜİK, aralık ayı enflasyon verilerini 4 Ocak Pazartesi günü saat 10.00'da açıklayacak.",
+      "Temmuz-kasım dönemindeki 5 aylık enflasyon yüzde 9,49 olarak gerçekleşti.",
+      "Memur ve memur emeklilerine 2027'nin ilk 6 ayı için belirlenen yüzde 5'lik toplu sözleşme zammına ilaveten enflasyon farkı ödenecek.",
+      "AA Finans'ın beklenti anketine göre aralık ayı enflasyon ortalaması yüzde 0,75, yıllık enflasyon beklentisi ise yüzde 29,89 oldu.",
+      "Emekli aylıklarındaki artışı içeren düzenlemenin ocak ayında TBMM gündemine gelmesi bekleniyor."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/3a10f7/1200/675/0/0/1536/864?u=https://isbh.tmgrup.com.tr/sbh/2027/01/01/memur-ve-emeklilerin-gozu-4-ocakta-maas-zammi-icin-geri-sayim-basladi-1798799084331.jpeg",
+     "time": "2027-01-01T13:30+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/ekonomi/memur-ve-emeklilerin-gozu-4-ocakta-maas-zammi-icin-geri-sayim-basladi-7734240"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/ekonomi/memurun-gozu-aralik-ayi-enflasyonunda/4177778"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "futbol",
+   "name": "Futbol",
+   "color": "#3cae7a",
+   "pulse": [
+    4,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    2,
+    3,
+    6,
+    3,
+    2,
+    5,
+    4,
+    1
+   ],
+   "stories": [
+    {
+     "title": "Kasımpaşa teknik direktörlük için Nicky Hayen ile görüşmelere başladı",
+     "orig": "Kasımpaşa'da Nicky Hayen dönemi başlıyor!",
+     "key": "Kasımpaşa, teknik direktörlük görevi için Belçikalı çalıştırıcı Nicky Hayen ile resmi görüşmelere başladı.",
+     "summary": "Süper Lig ekiplerinden Kasımpaşa, Alfred Schreuder ile yolların ayrılmasının ardından yeni teknik direktörünü buldu. Kulüp, Belçikalı çalıştırıcı Nicky Hayen ile resmi görüşmelere başlandığını ve Hayen'in nihai anlaşma için İstanbul'a geleceğini duyurdu.",
+     "points": [
+      "Alfred Schreuder Club Brugge'a imza attı.",
+      "Kasımpaşa, Nicky Hayen ile resmi görüşmelere başladı.",
+      "Nicky Hayen nihai anlaşma için İstanbul'a gelecek."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/7eb94a/1200/675/0/0/960/540?u=https://isbh.tmgrup.com.tr/sbh/2027/01/01/kasimpasada-nicky-hayen-donemi-basliyor-1798803642276.jpg",
+     "time": "2027-01-01T14:41+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2027/01/01/kasimpasada-nicky-hayen-donemi-basliyor"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/kasimpasa-nicky-hayen-ile-gorusmelere-basladi-43434445"
+      }
+     ]
+    },
+    {
+     "title": "Melissa Vargas Fenerbahçe'de kupalar kazanmaya odaklandığını söyledi",
+     "orig": "Melissa Vargas'ın \"evi\" İstanbul, \"ailesi\" Fenerbahçe",
+     "key": "Fenerbahçe'nin yıldız voleybolcusu Melissa Vargas, sarı-lacivertli kulüpte kupalar kazanmaya odaklandığını belirtti.",
+     "summary": "2026'nın en iyi kadın voleybolcusu seçilen A Milli Takım ve Fenerbahçe'nin pasör çaprazı Melissa Vargas, AA muhabirine açıklamalarda bulundu. Fenerbahçe'yi ailesi gibi gördüğünü belirten milli voleybolcu, Türkiye Ligi ve CEV Şampiyonlar Ligi dahil her kupaya odaklandıklarını ifade etti.",
+     "points": [
+      "Melissa Vargas, Volleyball World tarafından yılın en iyi 10 kadın voleybolcusu listesinin zirvesinde yer aldı.",
+      "27 yaşındaki oyuncu 2026 yılının en iyi kadın voleybolcusu seçildi.",
+      "Hedeflerinin Türkiye Ligi ve CEV Şampiyonlar Ligi dahil her kupayı kazanmak olduğunu söyledi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b376811703e955cfaebc168.jpg",
+     "time": "2027-01-01T11:47+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/melissa-vargas-fenerbahcede-yapacagimiz-daha-cok-sey-var-43434286"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/melissa-vargasin-evi-istanbul-ailesi-fenerbahce/4177759"
+      }
+     ]
+    },
+    {
+     "title": "Futbolda 2026-2027 sezonu ara transfer dönemi başladı",
+     "orig": "Futbolda ara transfer dönemi başladı",
+     "key": "Futbolda 2026-2027 sezonu ikinci transfer ve tescil dönemi başladı.",
+     "summary": "Türkiye Futbol Federasyonu Yönetim Kurulunun aldığı kararla futbol liglerinde ara transfer dönemi resmen başladı. Sezonun ikinci transfer ve tescil dönemi 5 Şubat Cuma günü tamamlanacak.",
+     "points": [
+      "Ara transfer dönemi bugün başladı ve 5 Şubat Cuma günü sona erecek.",
+      "Sezonun birinci transfer ve tescil dönemi 22 Haziran'da başlayıp 4 Eylül'de sona ermişti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2168000/futbol-topu-trt-spor-2169936.jpg",
+     "time": "2027-01-01T10:55+03:00",
+     "sources": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/spor/futbolda-ara-transfer-donemi-basladi-968741.html"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/futbolda-ara-transfer-donemi-basladi/4177695"
+      }
+     ]
+    },
+    {
+     "title": "TFF Süper Lig'de ikinci transfer dönemi öncesi harcama limitlerini açıkladı",
+     "orig": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
+     "key": "TFF Kulüp Lisans Kurulu, Süper Lig'de ikinci transfer dönemi öncesi takım harcama limitlerini yeniden düzenledi.",
+     "summary": "Türkiye Futbol Federasyonu Kulüp Lisans Kurulu, 2026-27 sezonu ikinci transfer ve tescil dönemi öncesinde Süper Lig kulüplerinin harcama limitlerini güncelledi. Yapılan açıklamaya göre en yüksek harcama limitine sahip takım Galatasaray olurken, en düşük limit Kasımpaşa'nın oldu.",
+     "points": [
+      "Galatasaray: 11 milyar 694 milyon 928 bin 886 lira ile en yüksek limite sahip kulüp oldu.",
+      "Fenerbahçe: 11 milyar 410 milyon 37 bin 657 lira.",
+      "Beşiktaş: 7 milyar 38 milyon 828 bin 697 lira.",
+      "Trabzonspor: 4 milyar 469 milyon 192 bin 551 lira.",
+      "Kasımpaşa: 925 milyon 655 bin 669 lira ile en düşük harcama limitine sahip kulüp oldu."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b366875201735047a86e998.jpg",
+     "time": "2026-12-31T17:37+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/tff-super-ligde-guncellenen-takim-harcama-limitlerini-acikladi-43433535"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/tff-super-ligde-guncellenen-takim-harcama-limitlerini-acikladi/4177179"
+      }
+     ]
+    },
+    {
+     "title": "Emma Meesseman üç ay boyunca ABD'nin Project B Ligi'nde forma giyecek",
+     "orig": "Fenerbahçe Tarfin'de Emma Meesseman, üç ay ABD'de oynayacak",
+     "key": "Fenerbahçe Tarfin'in oyuncusu Emma Meesseman, sözleşmesindeki proje kapsamında üç ay ABD'de oynayacak.",
+     "summary": "Fenerbahçe Tarfin Kadın Basketbol Takımı'nın Belçikalı uzun forveti Emma Meesseman, sözleşmesinde yer alan Project B projesi nedeniyle önümüzdeki üç ay boyunca takımda yer almayacak. Babasının sağlık durumundan dolayı kulüpten izin isteyen oyuncunun sezonun final bölümünde İstanbul'a dönmesi bekleniyor.",
+     "points": [
+      "Emma Meesseman önümüzdeki üç ay ABD'nin Project B Ligi'nde oynayacak.",
+      "Oyuncu, babasının sağlık durumu için kulüpten izin istedi ve bu talep kabul edildi.",
+      "Meessean sezonun final bölümünde Fenerbahçe formasına geri dönecek."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b365998703e955cfaebbbf4.jpg",
+     "time": "2026-12-31T16:34+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfinde-emma-meesseman-uc-ay-abdde-oynayacak-43433450"
+      },
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/spor/fenerbahceli-basketbolcu-emma-meesseman-uc-ay-abdde-oynayacak/4177020"
+      }
+     ]
+    },
+    {
+     "title": "Fenerbahçe'den yerli orta saha hamlesi: Demir Ege Tıknaz listede",
+     "orig": "Fenerbahçe'den yerli orta saha planı! Demir Ege Tıknaz listede...",
+     "key": "Fenerbahçe, devre arası transfer çalışmaları kapsamında Braga forması giyen Demir Ege Tıknaz'ı radarına aldı.",
+     "summary": "Antalya'da kamp hazırlıklarını sürdüren Fenerbahçe, transfer çalışmalarına devam ediyor. Kadrosunu santrfor, sol kanat ve on numara pozisyonlarıyla güçlendirmek isteyen sarı-lacivertliler, 6-8 numara rotasyonu için yerli adaylar arasında yer alan Demir Ege Tıknaz'ı listesine ekledi.",
+     "points": [
+      "Demir Ege Tıknaz Braga'da forma giyiyor.",
+      "22 yaşındaki oyuncu Beşiktaş altyapısından yetişti.",
+      "Demir Ege bu sezon çıktığı 23 maçta 2 asist kaydetti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/23d367/1200/675/0/0/800/449?u=https://isbh.tmgrup.com.tr/sbh/2027/01/01/fenerbahceden-yerli-orta-saha-plani-demir-ege-tiknaz-listede-1798810389661.jpeg",
+     "time": "2027-01-01T16:34+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2027/01/01/fenerbahceden-yerli-orta-saha-plani-demir-ege-tiknaz-listede"
+      }
+     ]
+    },
+    {
+     "title": "Beşiktaş'ta Semih Kılıçsoy kiralık ayrılmak istiyor, Yasin Özcan'a talip var",
+     "orig": "Beşiktaş'ta 2 veda: Yıldız isim ayrılığı kafasına koydu! Son karar Italiano'nun...",
+     "key": "Beşiktaş'ta Semih Kılıçsoy kiralık olarak ayrılmayı düşünürken, Yasin Özcan için iki kulüp talip oldu.",
+     "summary": "Süper Lig'in ilk yarısını 2. sırada tamamlayan Beşiktaş'ta kadro planlaması sürerken bazı ayrılıklar gündeme geldi. Bu sezon yeterli süre bulamayan Semih Kılıçsoy kiralık gitmeyi düşünürken, Yasin Özcan için Amed ve Çorum FK devrede.",
+     "points": [
+      "Semih Kılıçsoy bu sezon 8 maçta 164 dakika süre alıp 1 gol attı.",
+      "Semih Kılıçsoy'un Transfermarkt piyasa değeri 5 milyon Euro.",
+      "Yasin Özcan'a Amed ve Çorum FK talip oldu, oyuncu hakkındaki son kararı Vincenzo Italiano verecek.",
+      "Yasin Özcan'ın piyasa değeri 4 milyon Euro."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/407a1d/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2027/01/01/besiktasta-2-veda-yildiz-isim-ayriligi-kafasina-koydu-son-karar-italianonun-1798807547456.jpg",
+     "time": "2027-01-01T15:47+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/spor/futbol/2027/01/01/besiktasta-2-veda-yildiz-isim-ayriligi-kafasina-koydu-son-karar-italianonun"
+      }
+     ]
+    },
+    {
+     "title": "Hull City Teknik Direktörü Jakirovic: Robinio Vaz kayıplara karıştı",
+     "orig": "Sergej Jakirovic açıkladı! Hull City'de Robinio Vaz kayıplara karıştı",
+     "key": "Hull City Teknik Direktörü Sergej Jakirovic, kiralık oyuncuları Robinio Vaz'ı 19 Aralık'tan bu yana görmediğini açıkladı.",
+     "summary": "Hull City'nin Roma'dan kiraladığı 19 yaşındaki Robinio Vaz'ın takımdaki durumu belirsizliğini koruyor. Teknik Direktör Sergej Jakirovic, genç futbolcunun antrenmanlara katılmadığını ve nerede olduğunu bilmediklerini belirterek durumu Roma ile çözeceklerini söyledi.",
+     "points": [
+      "Robinio Vaz Roma'dan satın alma opsiyonuyla kiralandı.",
+      "Teknik Direktör Sergej Jakirovic oyuncuyu 19 Aralık'tan bu yana görmediğini belirtti.",
+      "Vaz son olarak 25 Ekim'deki Brentford maçında forma giydi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b379f82703e955cfaebc244.jpg",
+     "time": "2027-01-01T15:43+03:00",
+     "sources": [
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/sporarena/sergej-jakirovic-acikladi-hull-cityde-robinio-vaz-kayiplara-karisti-43434547"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siyaset",
+   "name": "Siyaset",
+   "color": "#5b8def",
+   "pulse": [
+    0,
+    2,
+    3,
+    0,
+    3,
+    2,
+    3,
+    2,
+    0,
+    1,
+    2,
+    1,
+    0,
+    0,
+    3,
+    0,
+    1,
+    1,
+    5,
+    8,
+    7,
+    1,
+    10,
+    2
+   ],
+   "stories": [
+    {
+     "title": "Cumhurbaşkanı Erdogan'dan Bahçeli'ye doğum günü için 79 gül",
+     "orig": "Başkan Erdoğan Bahçeli'nin doğum gününü kutladı",
+     "key": "Cumhurbaşkanı Erdoğan, MHP lideri Devlet Bahçeli'nin doğum günü nedeniyle 79 adet kırmızı gül gönderdi.",
+     "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, 79 yaşına giren MHP Genel Başkanı Devlet Bahçeli'ye doğum günü dolayısıyla 79 adet kırmızı gülden oluşan çiçek göndererek tebrik etti. Öte yandan MHP lideri Bahçeli de yeni yıl dolayısıyla Cumhurbaşkanı Erdoğan ile bir telefon görüşmesi gerçekleştirdi.",
+     "points": [
+      "Cumhurbaşkanı Erdoğan, Devlet Bahçeli'ye 79 adet kırmızı gül gönderdi.",
+      "Erdoğan, Bahçeli'ye sağlıklı ve bereketli ömürler diledi.",
+      "Bahçeli, dün Erdoğan ile telefon görüşmesi yaptı.",
+      "Bahçeli görüşmede yeni yıl tebliğinde bulunarak 2027 yılı için barış ve huzur temennisini iletti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/bahçeli-347553(5).jpg",
+     "time": "2027-01-01T17:00+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/mhpden-devlet-bahceliye-dogum-gunu-kutlamasi-1758253"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/erdogan-dan-bahceli-ye-dogum-gunu-jesti-79-kirmizi-gul-gonderdi-2569842"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2027/01/01/baskan-erdogan-bahcelinin-dogum-gununu-kutladi"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-mhp-lideri-bahcelinin-dogum-gununu-kutladi-43434546"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-mhp-genel-baskani-bahcelinin-dogum-gununu-kutladi-968786.html"
+      }
+     ]
+    },
+    {
+     "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de valilik ve belediyeyi ziyaret etti",
+     "orig": "Başkan Erdoğan, Rize Valiliği'ni ziyaret etti",
+     "key": "Cumhurbaşkanı Erdoğan, Rize'de İl Koordinasyon Toplantısı'na başkanlık etti ve belediyeyi ziyaret etti.",
+     "summary": "Yeni yılı memleketi Rize'de karşılayan Cumhurbaşkanı Recep Tayyip Erdoğan, Sahil Camisi'nde kıldığı cuma namazının ardından Rize Valiliği'ni ve Rize Belediyesi'ni ziyaret etti. Valilik binasında İl Koordinasyon Toplantısı'na başkanlık eden Erdoğan, kentteki yatırımlar hakkında bilgi aldı.",
+     "points": [
+      "Cumhurbaşkanı Erdoğan Rize Valiliği'nde Vali İhsan Selim Baydaş tarafından karşılandı.",
+      "Erdoğan Valilikte İl Koordinasyon Toplantısı'na başkanlık etti.",
+      "Toplantıda Rize'deki devam eden ve planlanan yatırımlar ele alındı.",
+      "Valilik ziyaretinin ardından Rize Belediyesi'ne geçen Erdoğan, anı defterini imzaladı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/erdogan-valilik-toplantı-510416.jpg",
+     "time": "2027-01-01T17:00+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-rizede-valilikteki-toplantiya-baskanlik-etti-1758298"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2027/01/01/baskan-erdogan-rize-valiligini-ziyaret-etti"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-rize-valiligini-ziyaret-etti-43434531"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-memleketi-rizede-968778.html"
+      }
+     ]
+    },
+    {
+     "title": "Yunanistan Basbakani Miçotakis İstanbul'da Fener Rum Patrikhanesi'ni ziyaret etti",
+     "orig": "Yunanistan Başbakanı Miçotakis'ten A Haber'e özel açıklama! İstanbul'da dostluk mesajı verdi",
+     "key": "Yunanistan Başbakanı Miçotakis, Fener Rum Patrikhanesi'ndeki yılın ilk ayinine katıldı ve A Haber'e açıklamalarda bulundu.",
+     "summary": "Yunanistan Başbakanı Kiryakos Miçotakis, yeni yılın ilk gününde İstanbul'a gelerek Fener Rum Ortodoks Patrikhanesi'nde Patrik Bartholomeos'un yönettiği yılın ilk ayinine katıldı. Ziyaret kapsamında A Haber'e özel açıklamalarda bulunan Miçotakis, Türk halkının yeni yılını kutlayarak iki ülke arasındaki dostluk mesajları verdi.",
+     "points": [
+      "Miçotakis, Fener Rum Patrikhanesi'ndeki ayine eşi Mareva Grabowski ile katıldı.",
+      "Miçotakis'i din görevlileri ve Türkiye'deki Yunanistan vatandaşları karşıladı.",
+      "A Haber'e konuşan Miçotakis Türk halkına barış, sağlık ve refah diledi.",
+      "Miçotakis 2027 yılı ve Türk-Yunan dostluğu konusunda iyimser olunması gerektiğini belirtti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://iasbh.tmgrup.com.tr/09a445/1200/675/0/0/1200/675?u=https://isbh.tmgrup.com.tr/sbh/2027/01/01/yunanistan-basbakani-micotakisten-a-habere-ozel-aciklama-istanbulda-dostluk-mesaji-verdi-1798806825414.jpeg",
+     "time": "2027-01-01T15:33+03:00",
+     "sources": [
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/gundem/2027/01/01/yunanistan-basbakani-micotakisten-a-habere-ozel-aciklama-istanbulda-dostluk-mesaji-verdi"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/gundem/micotakis-fener-rum-patrikhanesinde-yilin-ilk-ayinine-katildi-43434379"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/yunanistan-basbakani-micotakis-istanbul-da-fener-rum-patrikhanesi-ndeki-ayine-katildi-2569785"
+      }
+     ]
+    },
+    {
+     "title": "İstanbul'da Galata Köprüsü'nde binlerce kişi Gazze için toplandı",
+     "orig": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+     "key": "İstanbul Galata Köprüsü'nde, İsrail'in saldırılarına tepki ve Filistin ile dayanışma amacıyla yüz binlerce kişi toplandı.",
+     "summary": "TÜGVA öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında düzenlenen yürüyüş için yüz binlerce kişi Galata Köprüsü'nde bir araya geldi. Soğuk havaya rağmen yoğun katılımın olduğu eylemde 670 bin kişinin yer aldığı açıklandı.",
+     "points": [
+      "Yürüyüş \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla düzenlendi.",
+      "Eyleme 670 bin kişinin katıldığı açıklandı.",
+      "Etkinlikte TGTV Mütevelli Heyeti Başkanı Bilal Erdoğan ve TÜGVA Genel Başkanı İbrahim Beşinci konuşma yaptı.",
+      "Bilal Erdoğan konuşmasında Gazze'deki zulmün tüm insanlığa yapıldığını belirtti."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/AA-20270101-43509836-43509831-FILISTINE_DESTEK_ICIN_GALATA_KOPRUSUNDE_DUZENLENEN_EYLEM_BASLADI-351838.jpg",
+     "time": "2027-01-01T17:00+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/galeri-istanbuldan-dunyaya-gazze-mesaji-yuz-binlerce-kisi-galata-koprusunde-1758193"
+      }
+     ]
+    },
+    {
+     "title": "2026 yılında demir yollarında yaklaşık 294 milyon yolcu taşındı",
+     "orig": "2026'da en yoğun hat Marmaray oldu",
+     "key": "Ulaştırma Bakanı Uraloğlu, 2026 yılında demir yollarında yaklaşık 294 milyon yolcunun seyahat ettiğini açıkladı.",
+     "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, TCDD Taşımacılık A.Ş.'nin 10'uncu kuruluş yıl dönümü dolayısıyla 2026 yılı demir yolu taşımacılığı verilerini paylaştı. Açıklamaya göre yıl boyunca demir yollarında toplam 294 milyon yolcu taşınırken, 12 milyondan fazla yolcu hızlı trenleri tercih etti.",
+     "points": [
+      "2026 yılında demir yollarında 26,2 milyon ton yük taşındı.",
+      "Hızlı trenlerle 12 milyondan fazla yolcu seyahat etti; en yoğun hat 6,2 milyon yolcu ile Ankara-İstanbul YHT oldu.",
+      "Kent içi raylı sistemlerde yaklaşık 273 milyon yolcu taşındı, bunun 223 milyonunu Marmaray oluşturdu.",
+      "Biletlerin yüzde 47'si mobil uygulama üzerinden satıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2027-01-01131953-258252.png",
+     "time": "2027-01-01T17:00+03:00",
+     "sources": [
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/turkiye/2026da-en-yogun-hat-marmaray-oldu-1758262"
+      }
+     ]
+    },
+    {
+     "title": "Isparta'daki 11 yıllık kayıp soruşturmasında 2 kişi tutuklandı",
+     "orig": "'11 yıllık kayıp' dosyasında yeni gelişme: 2 kişi tutuklandı",
+     "key": "Atilla Hakan Vural'ın 11 yıl önce kaybolmasına ilişkin soruşturmada gözaltına alınan 5 şüpheliden 2'si tutuklandı.",
+     "summary": "Isparta'da 6 Haziran 2016'da kaybolan Atilla Hakan Vural dosyası yeniden ele alındı. Burdur Cumhuriyet Başsavcılığı'nın soruşturması kapsamında gözaltına alınan 5 şüpheliden Menderes Güllü ve Ayhan Akpınar cinayet şüphesiyle tutuklandı.",
+     "points": [
+      "Atilla Hakan Vural 6 Haziran 2016'dan beri kayıp ve cansız bedeni bulunamadı.",
+      "Soruşturma kapsamında geçen hafta sonu 1'i kadın 5 şüpheli gözaltına alındı.",
+      "Şüpheliler 30 Aralık'ta Burdur Adliyesi'ne sevk edildi.",
+      "Menderes Güllü ve Ayhan Akpınar tutuklanırken, diğer 3 şüpheli serbest bırakıldı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/6e1eba76-cd7e-4c3a-92d7-9c99860f2098.jpg",
+     "time": "2027-01-01T16:31+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/11-yillik-kayip-dosyasinda-yeni-gelisme-2-kisi-tutuklandi-2569855"
+      }
+     ]
+    },
+    {
+     "title": "Ekrem İmamoğlu'ndan 2027 yılı için adalet ve sandık çağrısı",
+     "orig": "İmamoğlu’ndan 2027 için seferberlik çağrısı! 87 milyona seslendi: 'Korkma, unutma!'",
+     "key": "Ekrem İmamoğlu, yeni yıl mesajında 2027 yılını adil seçim ve temiz sandık için seferberlik yılı ilan etti.",
+     "summary": "Silivri'de tutuklu bulunan İBB Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu, sosyal medya hesabından yeni yıla ilişkin açıklamalarda bulundu. İktidarın ekonomi ve yargı politikalarını eleştiren İmamoğlu, cumhuriyetin yaşatılması ve demokrasinin güçlendirilmesi için çağrı yaptı.",
+     "points": [
+      "İmamoğlu mesajında \"Geleceği 2027'de kurma zamanı geldi\" ifadelerini kullandı.",
+      "Kurultay ve butlan davalarına tepki gösterdi.",
+      "50 milyon insanın açlık sınırının altında yaşadığını belirtti.",
+      "2027 yılının adil seçim ve temiz sandık için seferberlik yılı olması gerektiğini vurguladı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/434e63a4-fd54-4d1a-b81d-6fbf7c41813e.png",
+     "time": "2027-01-01T16:08+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/imamoglu-ndan-2027-icin-seferberlik-cagrisi-87-milyona-seslendi-korkma-unutma-2569846"
+      }
+     ]
+    },
+    {
+     "title": "Ümit Özlale'den SPK'ye fon soruşturması ve IEYHO hisseleri çağrısı",
+     "orig": "Fon soruşturmasında 8,5 milyar TL’lik kâr iddiası! YENİ Parti'den SPK'ye çağrı: 'Emir eşleşmelerini açıklayın'",
+     "key": "Ümit Özlale, IEYHO hisselerindeki kârın yüzde 55'inin iki isme ait olduğunu öne sürerek SPK'ye emir eşleşmelerini açıklama çağrısı yaptı.",
+     "summary": "YENİ Parti İzmir Milletvekili Ümit Özlale, fon soruşturması sürerken Işıklar Enerji ve Yapı Holding AŞ hisselerindeki işlemlere ilişkin iddiaları gündeme taşıdı. Özlale, toplam pozitif kârın büyük kısmının belirli isimlere ait olduğunu belirterek Sermaye Piyasası Kurulu'na sorular yöneltti.",
+     "points": [
+      "IEYHO hisselerindeki toplam 8,5 milyar TL'lik pozitif kârın yüzde 55'i Nusret Altınbaş ve Alnus Yatırım'a ait.",
+      "Kârın 2,82 milyar TL'si gerçekleşmiş, 5,68 milyar TL'si kâğıt üzerindeki kârdan oluşuyor.",
+      "Özlale, hisse satışlarında karşı tarafta Altınbaş'ın sahibi olduğu Atlas Portföy fonlarının olup olmadığını sordu.",
+      "Özlale, SPK'ye emir eşleşmelerini açıklama çağrısı yaptı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://media.cumhuriyet.com.tr/Archive/e53c851d-8f0b-4595-816f-a22cc73c1a75.png",
+     "time": "2027-01-01T15:20+03:00",
+     "sources": [
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/siyaset/fon-sorusturmasinda-8-5-milyar-tl-lik-kar-iddiasi-yeni-parti-den-spk-ye-cagri-emir-eslesmelerini-aciklayin-2569834"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim",
+   "name": "Bilim",
+   "color": "#9b6bdc",
+   "pulse": [
+    0,
+    4,
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "stories": [
+    {
+     "title": "Anthropic, kullanıcı verisi ve dolandırıcılık sistemlerindeki hatalar nedeniyle özür diledi",
+     "orig": "Anthropic, kullanıcı verilerinin korunmasına ilişkin yaşanan sorunlar nedeniyle özür diledi",
+     "key": "Anthropic, kullanıcı verilerinin korunması ve dolandırıcılığın önlenmesine yönelik sistemlerinde tespit edilen hatalar nedeniyle özür diledi.",
+     "summary": "ABD merkezli yapay zeka şirketi Anthropic, sistemlerinde tespit edilen hatalar ve kullanıcıların bilgilendirilmesinde geç kalınması nedeniyle özür diledi. Şirket yöneticisi Rahul Patil, veri toplama uygulamalarının gözden geçirileceğini ve şeffaflık sağlanacağını bildirdi.",
+     "points": [
+      "Açıklama ABD merkezli X platformundaki hesap üzerinden yapıldı.",
+      "Açıklamayı Anthropic'in mühendislikten sorumlu yöneticisi Rahul Patil paylaştı.",
+      "Son bir haftada kullanıcı verilerinin gizliliğine ilişkin iki olay kamuoyuna açıklandı.",
+      "İhtiyaç duyulmayan verilerin toplanmasına son verileceği belirtildi."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2027/01/01/thumbs_b_c_20bbf3a2468803bf1999ea2d461e68ab.jpg",
+     "time": "2027-01-01T10:06+03:00",
+     "sources": [
+      {
+       "name": "AA",
+       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-kullanici-verilerinin-korunmasina-iliskin-yasanan-sorunlar-nedeniyle-ozur-diledi/4177689"
+      }
+     ]
+    },
+    {
+     "title": "Hastayken duş almak hastalığı kötüleştirir mi",
+     "orig": "Hastayken Duş Almak İyi Gelir mi? Yoksa Hastalığı Kötüleştirir mi?",
+     "key": "Hastayken ılık duş almanın soğuk algınlığı veya gribi kötüleştirdiğini gösteren doğrudan bir klinik kanıt bulunmamaktadır.",
+     "summary": "Soğuk algınlığı ve grip virüslerden kaynaklanır ve ılık bir duş hastalığı doğrudan tedavi etmese de rahatlama sağlayabilir. Uzmanlar, ateşli ve kırılgan yaşlıların sıcak küvet banyolarından kaçınması gerektiğini belirtmektedir.",
+     "points": [
+      "Ilık duşun soğuk algınlığı veya gribi kötüleştirdiğine dair klinik çalışma bulunamadı.",
+      "Buhar tıkalı burunda geçici konfor sağlayabilir ancak virüsü yok etmez.",
+      "Ateşi olan kırılgan yaşlılarda küvet banyosu dikkat gerektirir."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/7227aae9-5655-44c9-a8e6-3e4f88059d56.jpeg",
+     "time": "2027-01-01T10:00+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/hastayken-dus-almak-iyi-gelir-mi-yoksa-hastaligi-kotulestirir-mi-24558"
+      }
+     ]
+    },
+    {
+     "title": "Ceres nasıl keşfedildi ve neden gezegen sayılmıyor",
+     "orig": "Ceres Nasıl Keşfedildi? Neden Artık Gezegen Sayılmıyor?",
+     "key": "Ceres, yörünge bölgesinde kütleçekimsel baskınlık sağlayamadığı için günümüzde gezegen değil, cüce gezegen olarak sınıflandırılmaktadır.",
+     "summary": "Ceres, 1 Ocak 1801'de Giuseppe Piazzi tarafından keşfedilmiş ve uzun süre gezegen olarak kabul edilmiştir. Mars ile Jüpiter arasındaki asteroit kuşağının en büyük cismi olan Ceres, yörüngesini temizleyemediği için günümüzde cüce gezegen statüsündedir.",
+     "points": [
+      "Keşif 1 Ocak 1801 akşamı Boğa takımyıldızında gerçekleştirildi.",
+      "Keşfi yapan gökbilimci Giuseppe Piazzi'dir.",
+      "NASA'nın Dawn uzay aracı 2015-2018 yıllarında Ceres'te gözlemler yaptı."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/2f2eb126-f0c6-47ce-b34f-9e36b0edae77.jpeg",
+     "time": "2027-01-01T09:00+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/ceres-nasil-kesfedildi-neden-artik-gezegen-sayilmiyor-24592"
+      }
+     ]
+    },
+    {
+     "title": "Türkiye'de kışın güneş en geç hangi ilde doğuyor",
+     "orig": "81 İlde Kışın Güneş En Geç Kaçta Doğuyor?",
+     "key": "Türkiye'de kış aylarında en geç gün doğumu 4 Ocak 2027 tarihinde saat 08:41 ile Edirne'de gerçekleşmektedir.",
+     "summary": "81 il merkezinin kış dönemi gün doğumları karşılaştırıldığında en geç Edirne'de, en erken ise 6 Ocak'ta saat 07:20 ile Hakkari'de doğmaktadır. Bu durum batıdan doğuya boylam farkından kaynaklanmaktadır.",
+     "points": [
+      "Edirne'de en geç gün doğumu 4 Ocak 2027'de 08:41'dir.",
+      "Hakkari'de en geç gün doğumu 6 Ocak'ta 07:20'dir.",
+      "Edirne ile Hakkari arasındaki gün doğumu farkı yaklaşık 81 dakikadır.",
+      "Edirne'de 55 ders gününde Güneş saat 08:00'den sonra doğmaktadır."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/d8e93951-d986-4f7d-897f-809a0dd43250.jpeg",
+     "time": "2026-12-31T19:53+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/81-ilde-kisin-gunes-en-gec-kacta-doguyor-24648"
+      }
+     ]
+    },
+    {
+     "title": "Can sıkıntısı nedir ve neden ortaya çıkar",
+     "orig": "Can Sıkıntısı Nedir? Neden Sıkılırız ve Sıkılmak Ne İşe Yarar?",
+     "key": "Can sıkıntısı, değer verilen hedeflerle uyumlu bir etkinliğe dikkati başarıyla yöneltememenin doğurduğu duygusal bir haldir.",
+     "summary": "Psikoloji araştırmaları can sıkıntısının yalnızca basit bir uyaran eksikliğinden kaynaklanmadığını göstermektedir. Zihnin mevcut etkinliğe dikkat verememesi veya yapılan işi anlamsız bulması bu duygunun ortaya çıkmasına neden olur.",
+     "points": [
+      "Can sıkıntısını açıklayan modellerden biri 2018'de geliştirilen MAC modelidir.",
+      "Yetersiz uyarım kadar aşırı karmaşık ve bunaltıcı görevler de can sıkıntısına yol açabilir.",
+      "2014 yılında yapılan bir laboratuvar çalışmasında katılımcıların bir kısmı sıkıntı giderici olarak hafif elektrik şokunu tercih etmiştir."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/63a5178e-8c94-4cd3-bb9c-286f56f8120c.jpeg",
+     "time": "2026-12-31T19:34+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/can-sikintisi-nedir-neden-sikiliriz-ve-sikilmak-ne-ise-yarar-24647"
+      }
+     ]
+    },
+    {
+     "title": "Dünya nüfusu ne kadar ve gelecekte nasıl değişecek",
+     "orig": "Dünya Nüfusu Çok mu Fazla, Çok mu Az? Nüfus Artışı, Doğurganlık Düşüşü ve Nüfusun Geleceği Nasıl Olacak?",
+     "key": "Birleşmiş Milletler verilerine göre 2024 yılında dünya nüfusu 8,2 milyara ulaşmıştır ve artış hızı yavaşlamaktadır.",
+     "summary": "Birleşmiş Milletler tahminlerine göre dünya nüfusu 15 Kasım 2022'de 8 milyara ulaşmıştır.",
+     "points": [
+      "2024 yılı itibarıyla küresel nüfus 8,2 milyardır.",
+      "Nüfusun 2080'lerde 10,3 milyarla zirve yapması öngörülmektedir.",
+      "Dünya nüfusu 1804'te 1 milyara, 1927'de 2 milyara ve 1974'te 4 milyara ulaşmıştır."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/bee03dee-c634-41e4-8741-f21cdfd469eb.jpeg",
+     "time": "2026-12-31T19:32+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/dunya-nufusu-cok-mu-fazla-cok-mu-az-nufus-artisi-dogurganlik-dususu-ve-nufusun-gelecegi-nasil-olacak-24646"
+      }
+     ]
+    },
+    {
+     "title": "Hobbit olarak bilinen Homo floresiensis nasıl yok oldu",
+     "orig": "Hobbitler (Homo floresiensis) Nasıl Yok Oldu? Flores Adası'nın Küçük İnsanları Kuraklık Yüzünden mi Ortadan Kalktı?",
+     "key": "Homo floresiensis türünün yok oluş nedeni kesin olarak bilinmemekle birlikte şiddetli kuraklığın bu süreçte etkili olduğu değerlendirilmektedir.",
+     "summary": "Endonezya'nın Flores Adası'nda yaşamış küçük bedenli insan türü Homo floresiensis'in yok oluşunda, yaklaşık 61 bin yıl önce başlayan şiddetli yaz kuraklığının su ve besin kaynaklarını daraltması rol oynamış olabilir.",
+     "points": [
+      "Türün tip örneği olan LB1 iskeleti Eylül 2003'te Liang Bua mağarasında keşfedildi.",
+      "Liang Bua'daki son iskelet bulguları yaklaşık 61 bin yıl öncesine tarihlendirilmektedir.",
+      "Türe atfedilen son taş aletler yaklaşık 50 bin yıl öncesine aittir.",
+      "LB1 iskeletinin yaklaşık 30 yaşında ve 1,06 metre boyunda bir dişi olduğu tahmin edilmektedir."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/7755bff1-53c3-4883-a774-0ea807d1b224.jpeg",
+     "time": "2026-12-31T19:19+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/hobbitler-homo-floresiensis-nasil-yok-oldu-flores-adasinin-kucuk-insanlari-kuraklik-yuzunden-mi-ortadan-kalkti-24645"
+      }
+     ]
+    },
+    {
+     "title": "Cırcır böcekleri neden ve nasıl ötüyor",
+     "orig": "Cırcır Böceği Nedir? Cırcır Böcekleri Neden ve Nasıl Öter?",
+     "key": "Öten erkek cırcır böcekleri seslerini ön kanatlarını birbirine sürterek çıkarır.",
+     "summary": "Gryllidae familyasına ait cırcır böceklerinin erkek bireyleri eş çekme, kur yapma ve rakiplerle iletişim kurmak amacıyla ötmektedir. Doğadaki her erkek cırcır böceği ötmemekte olup bazı popülasyonlarda parazit baskısıyla sessiz kanat biçimleri yaygınlaşabilmektedir.",
+     "points": [
+      "Cırcır böcekleri Orthoptera takımının Ensifera alttakımında yer alır.",
+      "Ötüş sesleri ön kanatların birbirine sürülmesiyle üretilir.",
+      "Dişiler sesleri ön bacaklarındaki kulaklarla algılar.",
+      "Dişilerin karnının arka bölümünde yumurta bırakmayı sağlayan ovipozitör adı verilen kılıç biçimli bir organ bulunur."
+     ],
+     "ai": true,
+     "thin": false,
+     "alts": [],
+     "image": "https://storage.evrimagaci.org/content/2cdb0039-dcbf-44c3-9d57-f1919780f94b.jpeg",
+     "time": "2026-12-31T19:17+03:00",
+     "sources": [
+      {
+       "name": "Evrim Ağacı",
+       "url": "https://evrimagaci.org/circir-bocegi-nedir-circir-bocekleri-neden-ve-nasil-oter-24644"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
